@@ -59,4 +59,3 @@ Use video instruction UI testing ( Write testing scripts ) + Run test
 
 _(В xml файл с локаторами, который находится в папке pages - имеется возможность вызывать нужный компонент footer и header с помощью тега <include>_
 
-![](/Users/user/wiki.wiki/e2e-testing-tool – scenario.xml [e2e-testing-scenarios] 2022-05-31 11-15-25.png)
