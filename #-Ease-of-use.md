@@ -59,7 +59,7 @@ Use video instruction UI testing ( Write testing scripts ) + Run test
 
 _(В xml файл с локаторами, который находится в папке pages - имеется возможность вызывать нужный компонент footer и header с помощью тега <include>_
 
-<img alt="img.png" src="img.jpeg"/>
+![img.png](img.jpeg)
 
 
 
