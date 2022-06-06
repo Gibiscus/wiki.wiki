@@ -60,8 +60,7 @@ Use video instruction UI testing ( Write testing scripts ) + Run test
 _(В xml файл с локаторами, который находится в папке pages - имеется возможность вызывать нужный компонент footer и header с помощью тега <include>_
 
 
-[test](https://ru.files.fm/u/8zst3bk52)
-
+[a](https://ibb.co/2dBVkRR)
 
 
 
