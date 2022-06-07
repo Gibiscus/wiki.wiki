@@ -117,5 +117,15 @@ global-config.xml - файл имеет в себе набор автомати�
 * false ( при запуске нескольких или одного тестового сценария, и обнаружении exception, стартер не будет остановлен, все сценарии и шаги будут выполняться до завершения работы стартера, с дальнейшим выводом exception для всех сценариев которые были пройдены, и получили exception.
 
 
+ `   <http comment="Re-login to get a new JWT token" alias="SHOPIZER">`
+        `<post url="/api/v1/customer/login">`
+            `<response code="200" file="expected_28.json"/>`
+            `<body>`
+                `<from file="request_28.json"/>`
+            `</body>`
+        `</post>`
+    `</http>`
+
+
 
 
