@@ -127,5 +127,9 @@ global-config.xml - файл имеет в себе набор автомати�
     `</http>`
 
 
+<span style="color:blue">some *blue* text</span>.
+
+
+
 
 
