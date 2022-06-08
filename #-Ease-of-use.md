@@ -128,6 +128,4 @@ global-config.xml - файл имеет в себе набор автомати�
 
 
 
-<span style="color:red">text in red</span>
-
-
+<span style="color:blue">some *This is Blue italic.* text</span>
