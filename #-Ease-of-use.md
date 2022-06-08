@@ -297,7 +297,7 @@ Hello Hello Hello Hello <sub>This is subscript!</sub>
 
 
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+end2end+testing+tool)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+end2end+testing+tool)](https://github.com/Gibiscus/wiki/wiki/%23-About-end2end-testing-tool)
 
 ***
 
