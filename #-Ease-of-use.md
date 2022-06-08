@@ -116,7 +116,7 @@ global-config.xml - файл имеет в себе набор автомати�
 
 * false ( при запуске нескольких или одного тестового сценария, и обнаружении exception, стартер не будет остановлен, все сценарии и шаги будут выполняться до завершения работы стартера, с дальнейшим выводом exception для всех сценариев которые были пройдены, и получили exception.
 
-
+```sh
  `   <http comment="Re-login to get a new JWT token" alias="SHOPIZER">`
         `<post url="/api/v1/customer/login">`
             `<response code="200" file="expected_28.json"/>`
@@ -125,7 +125,128 @@ global-config.xml - файл имеет в себе набор автомати�
             `</body>`
         `</post>`
     `</http>`
+```
+
+
+- ✨Magic ✨
+
+
+| Plugin | README |
+| ------ | ------ |
+| Dropbox | [plugins/dropbox/README.md][PlDb] |
+| GitHub | [plugins/github/README.md][PlGh] |
+| Google Drive | [plugins/googledrive/README.md][PlGd] |
+| OneDrive | [plugins/onedrive/README.md][PlOd] |
+| Medium | [plugins/medium/README.md][PlMe] |
+| Google Analytics | [plugins/googleanalytics/README.md][PlGa] |
+
+
+```sh
+<karma test>
+```
 
 
 
-<span style="color:blue">some *This is Blue italic.* text</span>
+```sh
+cd dillinger
+```
+
+```sh
+cd
+```
+
+
+`${package.json.version}`
+
+
+```sh
+<youruser>
+```
+
+```sh
+<546537576456>
+```
+
+
+
+```sh
+<ui>
+<tag>
+<magrate>
+<auth>
+<click>
+<input>
+<assert>
+<http>
+```
+
+
+```sh
+"blue:color"
+'blue'
+"{
+html}"
+```
+
+
+```sh
+{
+  "id": 2,
+  "emailAddress": "vaishali.kanjariya@gmail.com",
+  "billing": {
+    "postalCode": "364240",
+    "countryCode": null,
+    "firstName": "vaishali",
+    "lastName": "kanjariya",
+    "bilstateOther": null,
+    "company": "2018-12-12",
+    "phone": "8888888888",
+    "address": "123 street",
+    "city": "Toronto",
+    "stateProvince": null,
+    "billingAddress": false,
+    "latitude": null,
+    "longitude": null,
+    "zone": "QC",
+    "country": "AL"
+  },
+  "delivery": {
+    "postalCode": "364240",
+    "countryCode": null,
+    "firstName": "vaishali",
+    "lastName": "kanjariya",
+    "bilstateOther": null,
+    "company": "2018-12-12",
+    "phone": "8888888888",
+    "address": "123 street",
+    "city": "Toronto",
+    "stateProvince": null,
+    "billingAddress": false,
+    "latitude": null,
+    "longitude": null,
+    "zone": "QC",
+    "country": "AL"
+  },
+  "gender": null,
+  "language": null,
+  "firstName": "vaishali",
+  "lastName": "kanjariya",
+  "provider": null,
+  "storeCode": null,
+  "userName": "testuser",
+  "rating": 0,
+  "ratingCount": 0,
+  "password": "Qwerty12@",
+  "attributes": null,
+  "groups": [
+    {
+      "name": ""
+    }
+  ]
+}
+
+```
+```sh
+
+> Note: `--capt-add=SYS-ADMIN` is required for PDF rendering.
+```
