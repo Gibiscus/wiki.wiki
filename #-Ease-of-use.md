@@ -127,7 +127,7 @@ global-config.xml - файл имеет в себе набор автомати�
     `</http>`
 
 
-Some Markdown text with <span style="color:blue">some *blue* text</span>
+<Some Markdown text with <span style="color:blue">some *blue* text</span>>
 
 
 
