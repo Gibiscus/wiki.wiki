@@ -250,3 +250,78 @@ html}"
 
 > Note: `--capt-add=SYS-ADMIN` is required for PDF rendering.
 ```
+
+> [!div class="op_single_selector"]
+> - [Universal Windows](../articles/notification-hubs-windows-store-dotnet-get-started/)
+> - [Windows Phone](../articles/notification-hubs-windows-phone-get-started/)
+> - [iOS](../articles/notification-hubs-ios-get-started/)
+> - [Android](../articles/notification-hubs-android-get-started/)
+> - [Kindle](../articles/notification-hubs-kindle-get-started/)
+> - [Baidu](../articles/notification-hubs-baidu-get-started/)
+> - [Xamarin.iOS](../articles/partner-xamarin-notification-hubs-ios-get-started/)
+> - [Xamarin.Android](../articles/partner-xamarin-notification-hubs-android-get-started/)
+
+
+
+
+
+Hello Hello Hello Hello <sub>This is subscript!</sub>
+
+
+
+
+
+|This is   |a simple   |table header|
+|----------|-----------|------------|
+|table     |data       |here        |
+|it doesn't|actually   |have to line up nicely!|
+
+
+
+
+
+
+<h1 align="center">Hi there, It's <a href="https://daniilshat.ru/" target="_blank">Open sourse</a> 
+<img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32"/></h1>
+<h3 align="center"> IT news writer from Ukraine🇺🇦</h3>
+
+
+
+
+
+
+😃
+
+
+
+
+
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+end2end+testing+tool)](https://git.io/typing-svg)
+
+***
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=Welcome+to+end2end+testing+tool)](https://git.io/typing-svg)
+
+
+
+
+
+
+
+
+
+
+
+```json
+{
+  "Имя": "Robert",
+  "фамилия": "Salles",
+  "возраст": 25
+}
+```
+
+
+
+
+
