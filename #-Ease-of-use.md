@@ -1,5 +1,6 @@
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gibiscus&theme=solarized_dark)
 
+![Jokes Card](https://readme-jokes.vercel.app/api)
 
 
 
