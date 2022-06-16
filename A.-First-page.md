@@ -1,3 +1,3 @@
-<h1 align="center">Hi there, Welcome <a href="https://daniilshat.ru/" target="_blank">to COTT</a> 
+<h1 align="center">Hi there, Welcome <a href="https://www.figma.com/proto/ealqwdXi8IyCYnD6J1OaGG/COTT-%3C%3E-OnePager?node-id=263%3A15&scaling=min-zoom&page-id=0%3A1" target="_blank">to COTT</a> 
 <img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32"/></h1>
 <h3 align="center"> IT news writer from Ukraine🇺🇦</h3>
