@@ -3,3 +3,12 @@
 <h3 align="center">Let's get to know each other better 🤝 </h3>
 
 ***
+
+
+In this documentation, you will learn about:
+
+* 👐🏻 Convenience and ease of use of COOT
+* 🎯 Features COTT
+* 📁 How to write your first test script
+* 🔗 Unlimited integration COTT
+* ⚙️  How to easily set up COTT with your project
