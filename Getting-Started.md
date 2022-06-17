@@ -1,3 +1,11 @@
+#  Setting up a configuration file to get started with COTT
+
+
+
+
+
+
+
 # Create UI test-script
 
 
