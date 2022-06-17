@@ -43,7 +43,7 @@ _Cost Optimization Testing tool_:
 
 End2End Testing Tool - можем запускать тестовые скрипты в таких браузерах как:
 
-Any Browser
+### Any Browser
 * Google Chrome
 * Firefox
 * Safari
