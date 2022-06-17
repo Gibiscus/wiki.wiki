@@ -5,7 +5,7 @@
 
 _Cost Optimization Testing tool_:
 ***
- доступный и функционально неограниченный фреймворк для разработки автоматизированных тестов, который легко интегрируется с инструментами CI/CD разработки, и умеет в рамках одного тестового сценария тестировать UI / REST - API с возможностью взаимодействия с несколькими базами данных и API одновременно.
+ Доступный и функционально неограниченный фреймворк для разработки автоматизированных тестов, который легко интегрируется с инструментами CI/CD разработки, и умеет в рамках одного тестового сценария тестировать UI / REST - API с возможностью взаимодействия с несколькими базами данных и API одновременно.
 
 Мы разрабатываем продукт - который будет максимально покрывать ваши потребности, работая с проектами любых сложностей. Ни для кого ни секрет что качественное ПО - это продукт который максимально покрыт тестированием.  С помощью нашего тестового фреймворка для end2end - тестирования, вы продвинетесь еще на несколько шагов вперед к разработке совершенного ПО.
 
@@ -23,7 +23,7 @@ _Cost Optimization Testing tool_:
 ## Main functions
 
 
-* Run test scripts in any browser
+* High level of cross-browser compatibility with the ability to run a test script ( Local, Remote and Docker )
 * Run scenario by `<Tag>`
 * Take screenshots and other artifacts on exeptions
 * Consistent and clear tag structure out of the box
@@ -34,7 +34,7 @@ _Cost Optimization Testing tool_:
 
 End2End Testing Tool - можем запускать тестовые скрипты в таких браузерах как:
 
-
+Run test scripts in any browser
 * Google Chrome
 * Firefox
 * Safari
