@@ -12,7 +12,7 @@ In this documentation, you will learn about:
 * 🎯 Features COTT
 * 📁 How to write your first test script
 * 🔗 Unlimited integration COTT
-* ⚙️  How to easily set up COTT with your project
+* ⚙️  How to easily configure COTT for your project
 
 ***
 
