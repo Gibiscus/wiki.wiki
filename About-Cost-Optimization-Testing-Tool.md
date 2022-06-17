@@ -53,7 +53,7 @@ Compatibility with the ability to run a test script ( Local, Remote and Docker )
 * Opera
 
 
-
+### ```Screenshots```
 
 
 За визуализацию прохода тестового сценария отвечает режим под названием `<headless>` - который имеет флаг `true`, `false`.
