@@ -34,9 +34,13 @@ _Cost Optimization Testing tool_:
   - Integrate your POMs as extensible fixtures".
 
 
-End2End Testing Tool - можем запускать тестовые скрипты в таких браузерах как:
 
-### Any Browser
+
+
+
+### Cross Browser
+
+End2End Testing Tool - можем запускать тестовые скрипты в таких браузерах как:
 
 Compatibility with the ability to run a test script ( Local, Remote and Docker )
 
