@@ -43,7 +43,7 @@ _Cost Optimization Testing tool_:
 
 End2End Testing Tool - можем запускать тестовые скрипты в таких браузерах как:
 
-[Any Browser](https://github.com/Gibiscus/wiki/wiki/About-Cost-Optimization-Testing-Tool)
+Any Browser
 * Google Chrome
 * Firefox
 * Safari
