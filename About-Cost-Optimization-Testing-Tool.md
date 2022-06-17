@@ -18,7 +18,7 @@ _Cost Optimization Testing tool_:
 
 ***
 
-> - [Universal Windows](../articles/notification-hubs-windows-store-dotnet-get-started/)
+> - [Universal Windows](https://github.com/Gibiscus/wiki/wiki/About-Cost-Optimization-Testing-Tool)
 > - [Windows Phone](../articles/notification-hubs-windows-phone-get-started/)
 > - [iOS](../articles/notification-hubs-ios-get-started/)
 > - [Android](../articles/notification-hubs-android-get-started/)
@@ -43,7 +43,7 @@ _Cost Optimization Testing tool_:
 
 End2End Testing Tool - можем запускать тестовые скрипты в таких браузерах как:
 
-Run test scripts in any browser
+[Any Browser](https://github.com/Gibiscus/wiki/wiki/About-Cost-Optimization-Testing-Tool)
 * Google Chrome
 * Firefox
 * Safari
