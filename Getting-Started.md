@@ -1,4 +1,4 @@
-#  Setting up a configuration file to get started with COTT
+#  Setting the global configuration COTT
 
 
 
