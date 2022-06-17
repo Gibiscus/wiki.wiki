@@ -38,7 +38,7 @@ _Cost Optimization Testing tool_:
 
 
 
-### Cross Browser
+### ```Cross Browser```
 
 End2End Testing Tool - можем запускать тестовые скрипты в таких браузерах как:
 
