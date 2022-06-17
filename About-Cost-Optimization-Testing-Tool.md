@@ -25,13 +25,13 @@ _Cost Optimization Testing tool_:
 
 
 
-  - High level of cross-browser 
-  - Take screenshots and other artifacts on exeptions
-  - Consistent and clear tag structure out of the box
-  - UI/API testing, within one test scenario
-  - Ability to work with multiple databases and APIs using aliases
-  - Reporting Tool
-  - Integrate your POMs as extensible fixtures".
+  - 🌎 High level of cross-browser 
+  - 📷 Take screenshots and other artifacts on exeptions
+  - 📦 Consistent and clear tag structure out of the box
+  - 🔀 UI/API testing, within one test scenario
+  - 🔌 Ability to work with multiple databases and APIs using aliases
+  - 📊 Reporting Tool
+  - 🔧 Unlimited Integrations.
 
 
 
