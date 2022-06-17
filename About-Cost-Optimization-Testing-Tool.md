@@ -18,14 +18,7 @@ _Cost Optimization Testing tool_:
 
 ***
 
-> - [Universal Windows](https://github.com/Gibiscus/wiki/wiki/About-Cost-Optimization-Testing-Tool)
-> - [Windows Phone](../articles/notification-hubs-windows-phone-get-started/)
-> - [iOS](../articles/notification-hubs-ios-get-started/)
-> - [Android](../articles/notification-hubs-android-get-started/)
-> - [Kindle](../articles/notification-hubs-kindle-get-started/)
-> - [Baidu](../articles/notification-hubs-baidu-get-started/)
-> - [Xamarin.iOS](../articles/partner-xamarin-notification-hubs-ios-get-started/)
-> - [Xamarin.Android](../articles/partner-xamarin-notification-hubs-android-get-started/)
+
 
 
 ## Main functions
