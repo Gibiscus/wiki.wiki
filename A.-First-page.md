@@ -7,6 +7,7 @@
 
 In this documentation, you will learn about:
 
+* 🆙 How to quickly install COTT
 * 👐🏻 Convenience and ease of use of COOT
 * 🎯 Features COTT
 * 📁 How to write your first test script
