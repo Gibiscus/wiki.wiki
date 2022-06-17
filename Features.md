@@ -4,4 +4,3 @@
 
 # Scenario failure 
 
-#  Global configuration to start
