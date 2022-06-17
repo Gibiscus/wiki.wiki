@@ -25,18 +25,23 @@ _Cost Optimization Testing tool_:
 
 
 
-* High level of cross-browser compatibility with the ability to run a test script ( Local, Remote and Docker )
-* Run scenario by `<Tag>`
-* Take screenshots and other artifacts on exeptions
-* Consistent and clear tag structure out of the box
-* UI/API testing, within one test scenario
-* Ability to work with multiple databases and APIs using aliases
-* Integrate your POMs as extensible fixtures.
+  - High level of cross-browser 
+  - Take screenshots and other artifacts on exeptions
+  - Consistent and clear tag structure out of the box
+  - UI/API testing, within one test scenario
+  - Reporting Tool
+  - Ability to work with multiple databases and APIs using aliases
+  - Integrate your POMs as extensible fixtures".
 
 
 End2End Testing Tool - можем запускать тестовые скрипты в таких браузерах как:
 
 ### Any Browser
+
+Compatibility with the ability to run a test script ( Local, Remote and Docker )
+
+
+
 * Google Chrome
 * Firefox
 * Safari
