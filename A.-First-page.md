@@ -13,3 +13,16 @@ In this documentation, you will learn about:
 * 📁 How to write your first test script
 * 🔗 Unlimited integration COTT
 * ⚙️  How to easily set up COTT with your project
+
+***
+
+```sh
+'To start, click on the running line'
+```
+⤵️
+
+
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+COTT+documentation)](https://github.com/Gibiscus/wiki/wiki/%23-About-end2end-testing-tool)
+
+⤴️
