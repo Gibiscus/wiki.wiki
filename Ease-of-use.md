@@ -24,24 +24,83 @@ COOT — идеальный инструмент тестирования для
 
 
 
-# Structure E2E
+# Structure COOT
 Для начала работы с COOT вам необходимо создать директорию с ресурсами вашего проекта. В которой будут находится основные папки вашей директории и global-config - file с глобальными настройками конфигураций вашего проекта.
-Так как E2E - требует наличие обязательных папок которые должны лежать в структуре ваших ресурсов. В данных папках  будут лежать данные для тестирования, и сами тестовые сценарии.
+Так как COOT - требует наличие обязательных папок которые должны лежать в структуре ваших ресурсов. В данных папках  будут лежать данные для тестирования, и сами тестовые сценарии.
 
+
+***
 
 
 ## Folder structure
-Для этого структура ресурсов вашего проекта обязательно должна иметь такие папки как:
-credentials - Папка для хранения данных системных пользователей для авторизации в рамках тестового сценария
 
-javascript - ?
+```sh
+'Обязательные папки':
+```
 
-locators - Папка в которой храняться локаторы - в структуре XML файлов (Элементы взаимодействия с UI )
-Внутри папки locators должны быть такие папки как:
-component - Папка для хранения локаторов которые относятся к footer, header элементам страниц. (Рекомендуется разделять данные локаторы для структурированности и удобства использования)
+|folder   |purpose   |Extension|
+|----------|-----------|------------|
+|credentials     |Folder for storing system user data for authorization within the test scenario |JSON | 
+|javascript|Folder to create and store javascript  |JS|
+|locators     |Folder where element locators are stored (For interaction with UI)  |XML|
+|component| Folder for separating locators into footer and header components (It is recommended to separate these locators for structuredness and ease of use.)|XML|
+|pages     |Folder in which the locators of a particular page are stored|XML|
+|patches|Folder to store data for testing|SQL|
+|report     |Folder where the test pass report will be generated|Reporting Toll |
+|scenarios|Folder for creating and storing test scripts|XML|
+|shell|Folder for storing Shell - scripts |sh|
+|Variations     | Folder in which a data set is created and stored for interacting with the UI |CSV|
 
-pages - Папка в которой храняться локаторы конкретной страницы
-(В xml файл с локаторами, который находится в папке pages - имеется возможность вызывать нужный компонент footer и header с помощью тега <include>
+
+
+
+
+***
+Выбрать один вариант
+***
+
+```sh
+'Обязательные папки':
+```
+
+
+* `credentials` - Папка для хранения данных системных пользователей для авторизации в рамках тестового сценария
+
+```sh
+{
+  "username": "Test",
+  "password": "Qwerty12@"
+}
+```
+
+
+***
+
+
+* `javascript` - Folder to create and store javascript  
+
+```javascript
+var greeating = 'Hello, World';
+console.log(greeating)
+```
+
+***
+
+
+
+* `locators` - Папка в которой храняться локаторы - в структуре XML файлов (Элементы взаимодействия с UI )
+
+```xml
+<locator locatorId="registerButton">
+            <id>registerLink</id>
+        </locator>
+```
+
+* Внутри папки locators должны быть такие папки как:
+* > `component` - Папка для хранения локаторов которые относятся к footer, header элементам страниц. (Рекомендуется разделять данные локаторы для структурированности и удобства использования)
+
+* > `pages` - Папка в которой храняться локаторы конкретной страницы
+* (В xml файл с локаторами, который находится в папке pages - имеется возможность вызывать нужный компонент footer и header с помощью тега <include>
 
 
 
@@ -53,16 +112,16 @@ INPUT IMAGE
 
 Таким образом мы сможем передавать в сценарий локаторы которые находятся в папке component через xml файл pages
 
-patches - Папка для хранения данных для тестирования ( датасеты в формате SQL, CSV, Excel)  
+`patches` - Папка для хранения данных для тестирования ( датасеты в формате SQL, CSV, Excel)  
 
-report  - Папка в которой будет генерироваться отчет о пройденных тестах
+`report`  - Папка в которой будет генерироваться отчет о пройденных тестах
 
 scenarios - Папка в которой создаются и лежат тестовые сценарии проекта. Для еще большего удобства использования рекомендуется разделять ваши тестовые сценарии на папки Private & Public чтобы поддерживать структуру тестов. Внутри папки scenarios - вы можете сами создавать любую удобную для вас структуру папок.
 
-shell - Папка для хранения Shell - скриптов ?
+`shell` - Папка для хранения Shell - скриптов ?
 
 
-Variations - Папка в которой хранятся данные для тестирования в csv файлов (применимо для UI тестирования )
+`Variations` - Папка в которой хранятся данные для тестирования в csv файлов (применимо для UI тестирования )
 
 
 
