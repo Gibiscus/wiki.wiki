@@ -65,6 +65,40 @@ Compatibility with the ability to run a test script ( Local, Remote and Docker )
 
 
 
+### `Consistent and clear tag structure out of the box`
+
+
+COOT имеет простой для восприятия и функциональный набор тегов имеющих однообразную структуру, что позволяет быстро овладеть навыками написания автоматизированного тестового сценария.
+```sh
+
+<ui comment="Start UI scenario">
+
+    <input comment="Input 'Email'"
+           locatorId="locator.email"
+           value="testing-tool@gmail.com"/>
+
+    <input comment="Input 'Password'"
+           locatorId="locator.password"
+           value="Testing#1"/>
+
+    <click comment="Click on 'Log in' button" locatorId="locator.logInButton"/>
+
+</ui>
+
+<postgres comment="Check all user's in system" alias="Api_Alias" file="expected_2.json">
+    <query>SELECT * FROM t_user</query>
+</postgres>
+
+```
+
+
+
+
+
+
+
+
+
 
 
 
