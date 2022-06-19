@@ -229,17 +229,17 @@ In progress
 
 ```sh
 
-    <apis>
+    <apiIntegration>
          <api alias="FIRST" url="http://localhost:4000/"/>
-    </apis>
+    </apiIntegration>
 
-    <apis>
+    <apiIntegration>
          <api alias="SECOND" url="http://localhost:8081/"/>
-    </apis>
+    </apiIntegration>
 
-    <apis>
+    <apiIntegration>
          <api alias="THIRD" url="http://localhost:8082/"/>
-    </apis>
+    </apiIntegration>
 
 ```
 ***
