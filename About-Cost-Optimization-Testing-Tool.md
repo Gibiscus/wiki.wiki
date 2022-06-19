@@ -69,6 +69,12 @@ Compatibility with the ability to run a test script ( Local, Remote and Docker )
 
 
 COOT имеет простой для восприятия и функциональный набор тегов имеющих однообразную структуру, что позволяет быстро овладеть навыками написания автоматизированного тестового сценария.
+
+```sh
+'UI script'
+```
+
+
 ```sh
 
 <ui comment="Start UI scenario">
@@ -89,6 +95,22 @@ COOT имеет простой для восприятия и функциона
     <query>SELECT * FROM t_user</query>
 </postgres>
 
+```
+
+```sh
+'HTTP - request'
+```
+
+
+```sh
+ `   <http comment="Re-login to get a new JWT token" alias="SHOPIZER">`
+        `<post url="/api/v1/customer/login">`
+            `<response code="200" file="expected_28.json"/>`
+            `<body>`
+                `<from file="request_28.json"/>`
+            `</body>`
+        `</post>`
+    `</http>`
 ```
 
 
