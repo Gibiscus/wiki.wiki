@@ -87,7 +87,7 @@ COOT имеет простой для восприятия и функциона
 ```
 
 
-```sh xml
+```xml
 
 <ui comment="Start UI scenario">
 
@@ -116,7 +116,7 @@ COOT имеет простой для восприятия и функциона
 ```
 
 
-```sh xml
+```xml
  `   <http comment="Re-login to get a new JWT token" alias="SHOPIZER">`
         `<post url="/api/v1/customer/login">`
             `<response code="200" file="expected_28.json"/>`
@@ -163,7 +163,7 @@ To compose a test scenario, you only need to set the necessary values ​​​�
 "Tag's Structure - end2end script:"
 ```
 
-```sh xml
+```xml
    <ui comment="Start UI action">
         
         <click comment="Click on 'Add to cart' 'Spring in Action' book"
@@ -207,19 +207,19 @@ In progress
 
 > Database Integrations
 
-```sh xml
+```xml
  <postgres alias="FIRST" enabled="true">
 ```
 
-```sh xml
+```xml
  <mongo alias="SECOND" enabled="true">
 ```
 
-```sh xml
+```xml
  <elasticsearch alias="THIRD" enabled="FALSE">
 ```
 
-```sh xml
+```xml
  <mysql alias="FOURTH" enabled="FALSE">
 ```
 
@@ -227,7 +227,7 @@ In progress
 
 > API Integrations
 
-```sh xml
+```xml
 
     <apiIntegration>
          <api alias="FIRST" url="http://localhost:4000/"/>
