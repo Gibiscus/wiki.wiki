@@ -15,7 +15,7 @@ _Cost Optimization Testing tool_:
 
 
 
-## Installation
+* ## Installation
 
 
 ***
@@ -23,7 +23,7 @@ _Cost Optimization Testing tool_:
 
 
 
-## Main functions
+* ## Main functions
 
 
 
