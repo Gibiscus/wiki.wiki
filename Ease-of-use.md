@@ -99,7 +99,7 @@ console.log(greeating)
 * (В xml файл с локаторами, который находится в папке pages - имеется возможность вызывать нужный компонент footer и header с помощью тега <include>
 
 
-![Folder structure](/component.png)
+![Folder structure](/component.jpg)
 
 
 ```xml
@@ -132,9 +132,29 @@ VALUES (1, 'ADMIN', 'Owner company', true),
 
 `scenarios` - Folder for creating and storing test scripts
 
+```xml
+<scenario xmlns="http://www.knubisoft.com/e2e/testing/model/scenario">
+
+    <overview>
+        <description>Demonstration of the work of the 'assert' tag</description>
+        <name>Assert</name>
+    </overview>
+
+    <tags>
+        <tag>UI</tag>
+    </tags>
+```
+
 ***
 
 `shell` - Folder for storing Shell - scripts
+
+
+```sh
+var="\"The content after crated a file.\""
+echo "{ \"content\":" " $var }" > ./shell-1.json
+rm -f ./shell-1.json
+```
 
 ***
 
