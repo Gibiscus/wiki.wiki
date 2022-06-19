@@ -38,7 +38,7 @@ COOT — идеальный инструмент тестирования для
 'Обязательные папки':
 ```
 
-|folder   |Extension|
+|folderName   |Extension|
 |----------|------------|
 |credentials|JSON | 
 |csv        |CSV | 
