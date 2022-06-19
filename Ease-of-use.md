@@ -71,31 +71,31 @@ Global config file structure
 После создания системных папок, вам необходимо создать global-config.xml - file в котором будут находится основные настройки конфигураций вашего проекта.
 Вы имеете возможность создавать несколько файлов конфигураций.У вас имеется возможность разделять environment тестирования
 Например:
-global-config-local.xml
-global-config-dev.xml
-global.config.jenkins.xml
+`global-config-local.xml`
+`global-config-dev.xml`
+`global.config.jenkins.xml`
 
 global-config.xml - файл имеет в себе набор автоматизированных тегов - которых с легкостью выполнит вызов необходимой функции или метода который требуется выполнить для реализации используемых возможностей end2end 
 
-Теги для составления global-config.xml:
+Теги для составления `global-config.xml`:
 
 
 
-<stopScenarioOnFailure> 
-<filterTags>
-<ui>
-<integrations>
+`<stopScenarioOnFailure> `
+`<filterTags>`
+`<ui>`
+`<integrations>`
 
-<stopScenarioOnFailure>    - тег который контролирует прохождение ваших тестовых сценариев. 
+`<stopScenarioOnFailure>`    - тег который контролирует прохождение ваших тестовых сценариев. 
 
 Имеет флаг:
-true ( при запуске нескольких или одного тестового сценария, и обнаружении exception в одном из, - стартер будет остановлен, с выводом ошибки, в конкретном сценарии, и на конкретном шаге )
+`true` ( при запуске нескольких или одного тестового сценария, и обнаружении exception в одном из, - стартер будет остановлен, с выводом ошибки, в конкретном сценарии, и на конкретном шаге )
 
-false ( при запуске нескольких или одного тестового сценария, и обнаружении exception, стартер не будет остановлен, все сценарии и шаги будут выполняться до завершения работы стартера, с дальнейшим выводом exception для всех сценариев которые были пройдены, и получили exception.
+`false` ( при запуске нескольких или одного тестового сценария, и обнаружении exception, стартер не будет остановлен, все сценарии и шаги будут выполняться до завершения работы стартера, с дальнейшим выводом exception для всех сценариев которые были пройдены, и получили exception.
 
 
 
-<filterTags>  - позволяет иметь возможность запустить сценарии по определенному тегу, прописанному с сценарии в скрипте под названием <tags>
+`<filterTags> ` - позволяет иметь возможность запустить сценарии по определенному тегу, прописанному с сценарии в скрипте под названием <tags>
 
 
 
@@ -106,43 +106,43 @@ INPUT IMAGE FILTER TAG
 
 
 При заполнении 
-global-config.xml - file - у вас имеется возможность создавать свой набор тегов, и давать им имена, которые будут использоваться для разделения, и запуска тестовых сценариев по тегу. 
+`global-config.xml` - file - у вас имеется возможность создавать свой набор тегов, и давать им имена, которые будут использоваться для разделения, и запуска тестовых сценариев по тегу. 
 
 
 
 
-<ui>  - предназначен для настройки конфигураций UI части
+`<ui>`  - предназначен для настройки конфигураций UI части
 При раскрытии данного тега, выпадает список внутренних тегов UI, которые необходимо заполнить для настройки конфигурации.
 Теги внутри UI:
-<screenshotsLogging>
-<seleniumExplicitWaitTime>
-</options>
-<versions>
-<browserSettings>
-<baseUrl>
+`<screenshotsLogging>`
+`<seleniumExplicitWaitTime>`
+`</options>`
+`<versions>`
+`<browserSettings>`
+`<baseUrl>`
 
 
 
 
 
-<integrations>  - предназначен для настройки интеграций с API, Database
+`<integrations> ` - предназначен для настройки интеграций с API, Database
 
 Внутри integration tag - имеется набор интеграций, которые идут из коробки:
-<api>
-<clickhouse>
-<dynamo>
-<elasticsearch>
-<kafka>
-<mongo>
-<mysql>
-<oracle>
-<postgres>
-<rabbitmq>
-<redis>
-<s3>
-<sendgrid>
-<ses>
-<sqs>
+`<api>`
+`<clickhouse>`
+`<dynamo>`
+`<elasticsearch>`
+`<kafka>`
+`<mongo>`
+`<mysql>`
+`<oracle>`
+`<postgres>`
+`<rabbitmq>`
+`<redis>`
+`<s3>`
+`<sendgrid>`
+`<ses>`
+`<sqs>`
 
 
 
@@ -201,9 +201,9 @@ xpath
 
 Структура тега:
 
-<locator locatorId="firstName">   - Уникальное имя локатора
-      <id>register_account_first-name_input</id>   - Выбранный элемент взаимодействия
- </locator>
+`<locator locatorId="firstName">   - Уникальное имя локатора`
+      `<id>register_account_first-name_input</id>   - Выбранный элемент взаимодействия`
+ `</locator>`
 
 У вас возникает вопрос, каким образом происходит связь между локатором и тегами?
 
@@ -214,12 +214,12 @@ xpath
 
 
 
-Продемонстрируем связь локатора с помощью тега <click>
+Продемонстрируем связь локатора с помощью тега `<click>`
 
 Тег выполняющий команду ‘клик’ по выбранному элементу страницы
 
-<click comment = "Click on 'Login' button"  - Комментарий выполняемого действия
-      locatorId="locators.firstName"/>   - Путь к нужному элементу
+`<click comment = "Click on 'Login' button"  - Комментарий выполняемого действия`
+      `locatorId="locators.firstName"/> `  - Путь к нужному элементу
 
 После значения locatorId= Мы прокладываем путь к нужному нам локатору,
 Мы уже знаем что все созданные локаторы храняться в папке под названием:
@@ -242,56 +242,56 @@ locators, соответственно вводим имя нужной нам �
 ## UI- tag
 
 
-<input>
+`<input>`
 Тег выполняющий команду ввода значения в выбранное поле
 
 
-<input comment="Input first name" 
-     locatorId="ownerRegistration.firstName" 
-value="Mario"/>   -  в value - находится значение ввода ‘Mario’
+`<input comment="Input first name" `
+     `locatorId="ownerRegistration.firstName" `
+`value="Mario"/>`   -  в value - находится значение ввода ‘Mario’
 
 
 
-Также с помощью тега <input> ми имеем возможность вставить image файл нужного формата ( например добавить фото аккаунта )
+Также с помощью тега `<input>` ми имеем возможность вставить image файл нужного формата ( например добавить фото аккаунта )
 
 Для реализации данной функции, нужное изображение должно находится в одной папке с вашим тестовым сценарием, например в папке с названием scenario
 
 
-<input comment="Add profile photo" 
-     locatorId="userPhoto.addProfilePhotoButton" -  Выбранный элемент взаимодействия
-  value="file:Firmino.jpg"/>   -  Внутри value обозначаем что мы хотим вставить файл с помощью file: ,после вводим название файла (который находится в папке scenario )
+`<input comment="Add profile photo" `
+     `locatorId="userPhoto.addProfilePhotoButton" -  Выбранный элемент взаимодействия`
+  `value="file:Firmino.jpg"/> `  -  Внутри value обозначаем что мы хотим вставить файл с помощью file: ,после вводим название файла (который находится в папке scenario )
 то есть Firmino.jpg.
 
 
 
-<selectDropDown>
+`<selectDropDown>`
 Тег взаимодейтсвия с функцией ‘select’
 
 
-<selectDropDown comment="Select State"
-      locatorId=”nameLocator”>   - имя локатора селекта
-         <value>California</value>   - выбранное значение которое лежим внутри селекта
-</selectDropDown>
+`<selectDropDown comment="Select State"`
+      `locatorId=”nameLocator”>   - имя локатора селекта`
+         `<value>California</value>   - выбранное значение которое лежим внутри селекта`
+`</selectDropDown>`
 
 
-<deselectDropDownAll>
+`<deselectDropDownAll>`
 Тег для сброса данных селекта
 
 
-<deselectDropDownAll comment="Reset All data"
-     locatorId=”locator.resetAll”/> - где resetAll - имя локатора селектора который необходимо сбросить
+`<deselectDropDownAll comment="Reset All data"`
+     `locatorId=”locator.resetAll”/> - где resetAll - имя локатора селектора который необходимо сбросить`
 
 
-<navigateReload>
+`<navigateReload>`
 Тег позволяющий обновить страницу на которой вы находитесь
 Если перед <navigateReload> были данные в полях и формах - данные сбросятся
 Тег также можно использовать для сброса данных страницы
 
 
-<navigateReload comment="Reload page to reset data entry"/>
+`<navigateReload comment="Reload page to reset data entry"/>`
 
 
-<navigateTo>
+`<navigateTo>`
 Тег позволяющий выполнить навигацию на нужную страницу вашего UI с помощью URL
 
 Для использования вам нужно добавить только путь к нужной странице, так как по дефолту будет использоваться ваш базовый URL который указан в настройках конфигураций.
@@ -299,44 +299,44 @@ value="Mario"/>   -  в value - находится значение ввода �
 Предположим что ваш baseUrl : http://localhost3000
 
 
-<navigateTo comment="/login"/>  - указание пути страницы на которую хотите выполнить навигацию 
+`<navigateTo comment="/login"/>`  - указание пути страницы на которую хотите выполнить навигацию 
 В данном случае на страницу логина ( /login")
 
 
 
 
 
-<navigateBack>
+`<navigateBack>`
 Тег навигации позволяющий вернутся на предыдущую страницу сценария
 Структура без добавление пути страницы, так как тег автоматически определяет на какую именно страницу нужно перейти
 
-<navigateBack comment="Go back to the previous page"/>
+`<navigateBack comment="Go back to the previous page"/>`
 
 
 
 
-<assert>
+`<assert>`
 Тег позволяющий подтвердить:
 Что выполненное ранее действие привело к нужному результату
 Пример:
-Вы использовали тег <navigateBack> - для возврата на предыдущую страницу.
+Вы использовали тег `<navigateBack>` - для возврата на предыдущую страницу.
 
 Чтобы подтвердить выполнение данной функции используется <assert>
 В качестве подтверждения понадобится создать locatorId элемента нужной страницы и пробросить его в тег <assert>
 
 
-<assert comment="We go to Add Profile Photo page" 
-      locatorId="billing.billingPositiveAssert"  - имя локатора элемента нужной страницы
-          attribute="id">    - выбор атрибута  ( id, class, xpath, html )
-          <content>
-                  register_profile-photo_input    - сам элемент
-        </content>
- </assert>
+`<assert comment="We go to Add Profile Photo page" `
+      `locatorId="billing.billingPositiveAssert"  - имя локатора элемента нужной страницы`
+          `attribute="id">    - выбор атрибута  ( id, class, xpath, html )`
+          `<content>`
+                  `register_profile-photo_input    - сам элемент`
+        `</content>`
+ `</assert>`
 
 
 
 
-<include>
+`<include>`
 Тег позволяющий запустить ‘сценарий внутри сценария’ ( часто используется для связанных между собой флоу)
 
 Реализовано путем передачи пути к сценарию, который находится в определенной папке
@@ -344,43 +344,43 @@ value="Mario"/>   -  в value - находится значение ввода �
 Начало пути всегда начинается с папки scenarios, так как все папки с созданными сценариями должны хранится именно в данной папке
 
 
-<include comment="Input scenario for login to the system"
-      scenario="/nameOfScenarioFolderWithSlash"/> - Имя папки сценария который нужно запустить
+`<include comment="Input scenario for login to the system"`
+      `scenario="/nameOfScenarioFolderWithSlash"/> - Имя папки сценария который нужно запустить`
 
 ( —-- image structure —-- )
 
 
-<wait>
+`<wait>`
 Тег позволяющий заморозить время прохождения сценария для выполнения определенной функции которая требует ожидания -  после выполнения,  сценарий будет работать в обычной темпе
 
-<wait comment="Waiting for loading Dashboard page" 
-     time="1" unit="seconds"/>  - Имеется выбор: секунды или миллисекунды
+`<wait comment="Waiting for loading Dashboard page" `
+     `time="1" unit="seconds"/>  - Имеется выбор: секунды или миллисекунды`
 
 
 
-<clear>
+`<clear>`
 Тег позволяющий очистить введенные данные в полях
 
-<clear comment="Clear name field" 
-  locatorId="updateProfile.name"/>
+`<clear comment="Clear name field" `
+  `locatorId="updateProfile.name"/>`
 
 
 
-<closeTab>
+`<closeTab>`
 Тег позволяющий закрывать актуальную вкладку браузера
 
 
-<closeTab comment="Close Twitter page"/>
+`<closeTab comment="Close Twitter page"/>`
 
 
 
-<repeat>
+`<repeat>`
 Тег позволяющий повторять любое действие которое используется в вышеуказанных тегах
 
-  <repeat comment="Repeat action" times="5">  - количество повторений 
-         <click comment="Click on 'Send button'"
-           locatorId="locator.clickButton"/>
- </repeat>
+`  <repeat comment="Repeat action" times="5">  - количество повторений `
+         `<click comment="Click on 'Send button'"`
+           `locatorId="locator.clickButton"/>`
+ `</repeat>`
 
 
 
@@ -442,37 +442,37 @@ CSV-файл состоит из строк с данными и раздели�
 
 
 
-<overview>
- <description> Check the ability of unsuccessful registration account </description>
- <name>Registration Account</name>
- </overview>
+`<overview>`
+ `<description> Check the ability of unsuccessful registration account </description>`
+ `<name>Registration Account</name>`
+ `</overview>`
 
- <tags> 
-<tag>Frontend</tag> 
-</tags>
-
-
- <navigateTo comment="navigate to register owner" path="/register-account/"/>
-
- <input comment="Input first name"
- locatorId="registerAccount.firstName" 
-value="{{firstName}}"/>  в ‘value’ - пробрасывается имя родительской колонки которая находится внутри  csv file ( и так к каждому полю )
+ `<tags> `
+`<tag>Frontend</tag> `
+`</tags>`
 
 
+ `<navigateTo comment="navigate to register owner" path="/register-account/"/>`
 
-<input comment="Input lastname" 
-locatorId="registerAccount.lastName"
- value="{{lastName}}"/>  - использование variations
-
-
- <input comment="Input email" 
-locatorId="registerAccount.emailAddress"
- value="{{emailAddress}}"/>   - использование variations
+ `<input comment="Input first name"`
+ `locatorId="registerAccount.firstName" `
+`value="{{firstName}}"/>  в ‘value’ - пробрасывается имя родительской колонки которая находится внутри  csv file ( и так к каждому полю )`
 
 
-<input comment="Input password" 
-locatorId="registerAccount.password"
- value="{{password}}"/>  
+
+`<input comment="Input lastname" `
+`locatorId="registerAccount.lastName"`
+ `value="{{lastName}}"/>  - использование variations`
+
+
+ `<input comment="Input email" `
+`locatorId="registerAccount.emailAddress"`
+ `value="{{emailAddress}}"/>   - использование variations`
+
+
+`<input comment="Input password" `
+`locatorId="registerAccount.password"`
+ `value="{{password}}"/>  `
 Таким образом происходит вставка нужных значений в выбранные поля.
 
 
@@ -500,14 +500,14 @@ GET, POST, PUT, PATCH, DELETE, OPTIONS, HEAD, TRACE, что позволит в�
 
 Структура тега http - запроса состоит из :
 
-<http comment="Check the ability login system">  - описание действия
-     <post url="/api/v1/login"> - указание вида запроса + используемый эндпоинт
-       <response code="200" file="expected_2.json"/> код ответа +ожидаемый результат
-         <body> 
-                 <from file="request_2.json"/> - передача данных для post - запроса 
-         </body>
-      </post>
- </http>
+`<http comment="Check the ability login system">  - описание действия`
+     `<post url="/api/v1/login"> - указание вида запроса + используемый эндпоинт`
+       `<response code="200" file="expected_2.json"/> код ответа +ожидаемый результат`
+         `<body> `
+                 `<from file="request_2.json"/> - передача данных для post - запроса `
+         `</body>`
+      `</post>`
+ `</http>`
 
 
 
@@ -553,17 +553,18 @@ INPUT VIDEO
 реализуется путь к выбранному файлу с необходимыми для авторизации кредами
 
 
-<auth comment=" Use authorization user_1" credentials="user_1.json">  - где user_1.json имя файла в котором лежат необходимые данные для авторизации
-     <http comment= Go to my profile page">
-        <get url="/api/v1/profile">
-           <response code="200" file="expected_5.json"/> 
-        </get> 
-     </http>
-</auth>
+`<auth comment=" Use authorization user_1" credentials="user_1.json">  - где user_1.json имя файла в котором лежат необходимые данные для авторизации`
+
+     `<http comment= Go to my profile page">`
+        `<get url="/api/v1/profile">`
+           `<response code="200" file="expected_5.json"/> `
+        `</get> `
+     `</http>`
+`</auth>`
 
 
 
-Тег <auth> - в основном используется для REST - API - testing - так как позволяет выполнять внутри себя множество запросов, под конкретным пользователем системы.
+Тег `<auth>` - в основном используется для REST - API - testing - так как позволяет выполнять внутри себя множество запросов, под конкретным пользователем системы.
 
 Взаимодействие тега <auth>  и  HTTP - запроса упрощает REST - API тестирование. Например при выполнении множества проверок внутри системы (private) вам не потребуется каждый раз передавать authorization token, так как мы будем действовать уже под авторизованным пользователем внутри тега <auth>
 
