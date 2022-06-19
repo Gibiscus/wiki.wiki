@@ -99,8 +99,7 @@ console.log(greeating)
 * (В xml файл с локаторами, который находится в папке pages - имеется возможность вызывать нужный компонент footer и header с помощью тега <include>
 
 
-![Folder structure](/component.jpg)
-
+![component.png](https://github.com/Gibiscus/wiki/blob/main/component.png)
 
 ```xml
 <locator locatorId="registerButton">
