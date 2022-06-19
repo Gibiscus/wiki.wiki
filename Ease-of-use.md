@@ -99,7 +99,7 @@ console.log(greeating)
 * (В xml файл с локаторами, который находится в папке pages - имеется возможность вызывать нужный компонент footer и header с помощью тега <include>
 
 
-![Folder structure](/component.img)
+![Folder structure](/component.png)
 
 
 ```xml
