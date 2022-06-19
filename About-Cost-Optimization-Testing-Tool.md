@@ -189,3 +189,139 @@ To compose a test scenario, you only need to set the necessary values ​​​�
 
 
 ### `Custom authorization`
+
+
+In progress
+
+
+
+
+
+***
+
+
+### `Ability to work with multiple databases and APIs using aliases`
+
+При настройке общего конфигурационного файла - для каждого тега интеграции, - в структуре есть обязательный и уникальный параметр alias - с помощью которого происходит взаимодействие в рамках тестового сценария. 
+Каждый сервис имеет флаг ( `true & false` )
+
+
+> Database Integrations
+
+```sh
+ <postgres alias="FIRST" enabled="true">
+```
+
+```sh
+ <mongo alias="SECOND" enabled="true">
+```
+
+```sh
+ <elasticsearch alias="THIRD" enabled="FALSE">
+```
+
+```sh
+ <mysql alias="FOURTH" enabled="FALSE">
+```
+
+
+
+> API Integrations
+
+```sh
+
+    <apis>
+         <api alias="FIRST" url="http://localhost:4000/"/>
+    </apis>
+
+    <apis>
+         <api alias="SECOND" url="http://localhost:8081/"/>
+    </apis>
+
+    <apis>
+         <api alias="THIRD" url="http://localhost:8082/"/>
+    </apis>
+
+```
+***
+
+### `Reporting Tool`
+
+In progress
+
+
+***
+
+### `Unlimited Integrations.`
+
+COOT - поддерживает подключение модулей в качестве зависимостей — если для тестирования вашего ПО нужна определенная интеграция, - добавить и использовать ее в дальнейшем не составит труда.
+Как вы можете предположить, мы можем автоматизировать тестирование для заданной структуры проекта.
+
+```sh
+"Модули, которые мы можем сгенерировать:"
+```
+
+
+> Application Program Interface (or API)
+*  API endpoints
+*  API clients
+*  Security - privileges
+*  API Documentation
+
+> Data Access Object layer (or DAO)
+* Entities
+* CRUD operations
+
+> Integrations
+* Clickhouse
+* DynamoDB
+* Elasticsearch
+* Kafka
+* MongoDB
+* MySQL
+* Oracle
+* Postgres
+* RabbitMQ
+* Redis
+* AWS (S3, SES, SQS)
+* Sendgrid
+
+> Application Config
+* Generation application config
+
+> AOP utils
+* Logging slow SQL queries, API calls, Services layer
+* Logging request uid
+* API responses cache
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
