@@ -221,9 +221,9 @@ INPUT CODE FILTER TAG
 Теги внутри UI:
 
 ```xml
-<screenshotsLogging
+<screenshotsLogging>
 <seleniumExplicitWaitTime>
-</options>
+<options>
 <versions>
 <browserSettings>
 <baseUrl>
@@ -243,7 +243,7 @@ INPUT CODE FILTER TAG
 ```xml
 
 <api>
-<clickhouse
+<clickhouse>
 <dynamo>
 <elasticsearch>
 <kafka>
