@@ -98,6 +98,8 @@ console.log(greeating)
 * > `pages` - Папка в которой храняться локаторы конкретной страницы
 * (В xml файл с локаторами, который находится в папке pages - имеется возможность вызывать нужный компонент footer и header с помощью тега <include>
 
+![Folder structure](/component.png)
+
 ```xml
 <locator locatorId="registerButton">
             <id>registerLink</id>
