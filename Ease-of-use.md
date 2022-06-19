@@ -98,7 +98,9 @@ console.log(greeating)
 * > `pages` - Папка в которой храняться локаторы конкретной страницы
 * (В xml файл с локаторами, который находится в папке pages - имеется возможность вызывать нужный компонент footer и header с помощью тега <include>
 
-![Folder structure](/component.png)
+
+![Folder structure](/component.img)
+
 
 ```xml
 <locator locatorId="registerButton">
@@ -107,28 +109,38 @@ console.log(greeating)
 ```
 
 
+Таким образом мы сможем передавать в сценарий локаторы которые находятся в папке component через xml файл pages
+
+
+
 ***
 
 
+`patches` - Folder to store data for testing( датасеты в формате SQL)  
 
-INPUT IMAGE
-
-
-
-
-Таким образом мы сможем передавать в сценарий локаторы которые находятся в папке component через xml файл pages
-
-`patches` - Folder to store data for testing( датасеты в формате SQL, CSV, Excel)  
+```sql
+INSERT INTO t_role (id, name, description, enabled)
+VALUES (1, 'ADMIN', 'Owner company', true),
+       (2, 'USER', 'Admin company', true),
+       (3, 'SUPERUSER', 'Lawyer company', true);
+```
+***
 
 `report`  - Folder where the test pass report will be generated
 
-scenarios - Folder for creating and storing test scripts
+***
+
+`scenarios` - Folder for creating and storing test scripts
+
+***
 
 `shell` - Folder for storing Shell - scripts
 
+***
 
 `Variations` - Folder in which a data set is created and stored for interacting with the UI 
 
+***
 
 ## Global config file structure
 
