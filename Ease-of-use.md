@@ -65,6 +65,8 @@ Purpose
 'Обязательные папки':
 ```
 
+***
+
 
 * `credentials` - Folder for storing system user data for authorization within the test scenario 
 
