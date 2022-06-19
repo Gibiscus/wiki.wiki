@@ -32,7 +32,7 @@ COOT — идеальный инструмент тестирования для
 ***
 
 
-## Folder structure
+## `Folder structure`
 
 ```sh
 'Обязательные папки':
@@ -58,14 +58,9 @@ COOT — идеальный инструмент тестирования для
 
 
 ***
-Purpose
-***
-
 ```sh
-'Обязательные папки':
+'Purpose' ⤵️
 ```
-
-***
 
 
 * `credentials` - Folder for storing system user data for authorization within the test scenario 
@@ -164,11 +159,11 @@ rm -f ./shell-1.json
 
 ***
 
-## Global config file structure
+## `Global config file structure`
 
 
-Global config file structure
-После создания системных папок, вам необходимо создать global-config.xml - file в котором будут находится основные настройки конфигураций вашего проекта.
+
+`global-config.xml` - file в котором будут находится основные настройки конфигураций вашего проекта.
 Вы имеете возможность создавать несколько файлов конфигураций.У вас имеется возможность разделять environment тестирования
 Например:
 `global-config-local.xml`
