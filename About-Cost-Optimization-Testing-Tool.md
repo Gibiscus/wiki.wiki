@@ -261,15 +261,7 @@ COOT - поддерживает подключение модулей в кач�
 ```
 
 
-> Application Program Interface (or API)
-*  API endpoints
-*  API clients
-*  Security - privileges
-*  API Documentation
 
-> Data Access Object layer (or DAO)
-* Entities
-* CRUD operations
 
 > Integrations
 * Clickhouse
