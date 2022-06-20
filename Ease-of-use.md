@@ -199,7 +199,7 @@ global-config.xml - XSD схема которого имеет опционал�
 ***
 
 
-`<filterTags> ` - позволяет иметь возможность запустить сценарии по определенному тегу, прописанному с сценарии в скрипте под названием <tags>
+`<filterTags> ` - позволяет иметь возможность запустить сценарии по определенному тегу. Предназначен для разделения запуска тестовых сценариев.
 
 
 
@@ -223,9 +223,9 @@ INPUT CODE FILTER TAG
 ```xml
 <screenshotsLogging>
 <seleniumExplicitWaitTime>
+<browserSettings>
 <options>
 <versions>
-<browserSettings>
 <baseUrl>
 ```
 
