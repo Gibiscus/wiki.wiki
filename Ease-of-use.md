@@ -329,9 +329,8 @@ INPUT CODE FILTER TAG
 
 Продемонстрируем связь локатора с помощью тега ```<click>```
 
-```sh
-"Тег выполняющий команду ‘клик’ по выбранному элементу страницы"
-```
+
+ Тег выполняющий команду ‘клик’ по выбранному элементу страницы
 
 ```xml
      <click comment = "Click on 'Login' button"  - Комментарий выполняемого действия
@@ -362,9 +361,9 @@ INPUT CODE FILTER TAG
  <input>
 ```
 
-```sh
-"Тег выполняющий команду ввода значения в выбранное поле"
-```
+
+ Тег выполняющий команду ввода значения в выбранное поле
+
 
 ```xml
  <input comment="Input first name" 
@@ -391,24 +390,53 @@ INPUT CODE FILTER TAG
 
 
 ```xml
-`<selectDropDown>`
-Тег взаимодейтсвия с функцией ‘select’
-
-
-`<selectDropDown comment="Select State"`
-      `locatorId=”nameLocator”>   - имя локатора селекта`
-         `<value>California</value>   - выбранное значение которое лежим внутри селекта`
-`</selectDropDown>`
-
-
-`<deselectDropDownAll>`
-Тег для сброса данных селекта
-
-
-`<deselectDropDownAll comment="Reset All data"`
-     `locatorId=”locator.resetAll”/> - где resetAll - имя локатора селектора который необходимо сбросить`
-
+ <DropDown>
 ```
+
+Тег взаимодействия с функцией ‘select’
+
+< Данный тег применяется для select and deselect function, с возможностью взаимодействия с мультиселектом
+
+
+1. Select One Value 
+
+> Выбирает одно значение из списка
+
+```xml
+   <dropDown comment="Select 'Country'" locatorId="registration.country">
+            <oneValue type="select" by="text" value="Spain"/>
+        </dropDown>
+```
+
+
+2. deSelect One Values
+
+> Сбрасывает одно значение из списка
+
+```xml
+   <dropDown comment="Deselect 'Country'" locatorId="registration.country">
+            <oneValue type="deselect" by="text" value="Spain"/>
+        </dropDown>
+```
+
+Параметр `by= ""` - предлагает выбор взаимодействия:
+* text
+* value
+* index
+
+
+
+3. Deselect All Values
+
+> Сбрасывает все значения из списка
+
+```xml
+<dropDown comment="Deselect all values'" locatorId="registration.country">
+            <allValues type="deselect"/>
+        </dropDown>
+```
+
+
 
 
 ***
@@ -416,38 +444,50 @@ INPUT CODE FILTER TAG
 
 
 ```xml
-`<navigateReload>`
-Тег позволяющий обновить страницу на которой вы находитесь
-Если перед <navigateReload> были данные в полях и формах - данные сбросятся
-Тег также можно использовать для сброса данных страницы
-
-
-`<navigateReload comment="Reload page to reset data entry"/>`
-
-
-`<navigateTo>`
-Тег позволяющий выполнить навигацию на нужную страницу вашего UI с помощью URL
-
-Для использования вам нужно добавить только путь к нужной странице, так как по дефолту будет использоваться ваш базовый URL который указан в настройках конфигураций.
-
-Предположим что ваш baseUrl : http://localhost3000
-
-
-`<navigateTo comment="/login"/>`  - указание пути страницы на которую хотите выполнить навигацию 
-В данном случае на страницу логина ( /login")
-
-
-
-
-
-`<navigateBack>`
-Тег навигации позволяющий вернутся на предыдущую страницу сценария
-Структура без добавление пути страницы, так как тег автоматически определяет на какую именно страницу нужно перейти
-
-`<navigateBack comment="Go back to the previous page"/>`
-
-
+<navigate>
 ```
+Тег позволяющий выполнять навигацию по страницам UI с помощью URL
+
+> Для использования вам нужно добавить только путь к нужной странице, так как по дефолту будет использоваться ваш базовый URL который указан в настройках конфигураций.
+
+
+Имеет 3 команды:
+
+* to
+* back
+* reload
+
+
+ 1.NavigateTo
+
+> Навигация на страницу указанную в path=""
+
+```xml
+ <navigate comment="Go to register account page" 
+                  command="to" 
+                  path="/registerAccount"/>  - путь URL
+```
+
+
+2. NavigateBack
+
+> Возврат на предыдущую страницу сценария
+
+```xml
+<navigate comment="Go to register account page"
+                  command="back"/>
+```
+
+
+3. NavigateReload
+
+> Перезагрузка актуальной страницы сценария
+
+```xml
+<navigate comment="Go to register account page"
+                  command="reload"/>
+```
+
 
 
 ***
@@ -459,20 +499,21 @@ INPUT CODE FILTER TAG
 Тег позволяющий подтвердить:
 
 Что выполненное ранее действие привело к нужному результату
-Пример:
-Вы использовали тег `<navigateBack>` - для возврата на предыдущую страницу.
+* Пример:
+> Вы использовали тег `<navigateBack>` - для возврата на предыдущую страницу.
 
-Чтобы подтвердить выполнение данной функции используется <assert>
+Чтобы подтвердить выполнение данной функции, -  используется тег `<assert>`
+
 В качестве подтверждения понадобится создать `locatorId` элемента нужной страницы и пробросить его в тег `<assert>`
 
 
 ```xml
- <assert comment="We go to Add Profile Photo page" 
+ <assert comment="Verify that the transition to the previous page was successful" 
        locatorId="billing.billingPositiveAssert"  - имя локатора элемента нужной страницы
            attribute="id">    - выбор атрибута  ( id, class, xpath, html )
            <content>
-                   register_profile-photo_input    - сам элемент
-         </content>
+                   register_profile-photo_input    - сам элемент 
+          </content>
   </assert>
 ```
 
@@ -484,18 +525,20 @@ INPUT CODE FILTER TAG
  <include>
 ```
 
-```sh
-"Тег позволяющий запустить ‘сценарий внутри сценария’ ( часто используется для связанных между собой флоу)"
-```
-> Реализовано путем передачи пути к сценарию, который находится в определенной папке
+
+ Тег позволяющий запустить ‘сценарий внутри сценария’ ( часто используется для связки разных сценариев)
+
+
+> Реализовано с помощью передачи пути к сценарию, который находится в определенной папке
 
 > Начало пути всегда начинается с папки scenarios, так как все папки с созданными сценариями должны хранится именно в данной папке
 
 
 ```xml
- <include comment="Input scenario for login to the system"
-       scenario="/nameOfScenarioFolderWithSlash"/> - Имя папки сценария который нужно запустить
+ <include comment="Add scenario for login to the system"
+       scenario="/nameOfScenarioFolderWithSlash"/> - Путь к папке сценария который нужно запустить
 ```
+
 
 
 ( —-- image structure —-- )
@@ -509,9 +552,9 @@ INPUT CODE FILTER TAG
  <wait>
 ```
 
-```sh
-"Тег позволяющий заморозить время прохождения сценария для выполнения определенной функции которая требует ожидания -  после выполнения,  сценарий будет работать в обычной темпе"
-```
+
+Тег позволяющий заморозить время прохождения сценария для выполнения определенной функции которая требует ожидания -  после выполнения,  сценарий будет работать в обычной темпе
+
 
 ```xml
  <wait comment="Waiting for loading Dashboard page" 
@@ -527,9 +570,9 @@ INPUT CODE FILTER TAG
  <clear>
 ```
 
-```sh
-'Тег позволяющий очистить введенные данные в полях'
-``` 
+
+ Тег позволяющий очистить введенные данные в полях
+
 
 ```xml
  <clear comment="Clear name field"  
@@ -544,9 +587,7 @@ INPUT CODE FILTER TAG
  <closeTab>
 ```
 
-```sh
-"Тег позволяющий закрывать актуальную вкладку браузера"
-```
+Тег позволяющий закрывать актуальную вкладку браузера
 
 ```xml
  <closeTab comment="Close Twitter page"/> 
@@ -560,9 +601,9 @@ INPUT CODE FILTER TAG
  <repeat>
 ```
 
-```sh
-"Тег позволяющий повторять любое действие которое используется в вышеуказанных тегах"
-```
+
+Тег позволяющий повторять любое действие которое используется в вышеуказанных тегах
+
 
 ```xml
    <repeat comment="Repeat action" times="5">  - количество повторений 
