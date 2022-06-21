@@ -729,7 +729,7 @@ To include variations in a script, add the value to the schema path 'variations=
 # `REST API - Scripts`
 
 
-
+## Structure HTTP
 
 Структура `HTTP` запроса имеет в себе все основные возможности инструментов для тестирования API.
 
@@ -738,7 +738,7 @@ HTTP в тестовом сценарии
 
 
 ```xml
-  <http comment="Check the ability login system">  - описание действия
+  <http comment="Check the ability login system" alias="API">  - описание действия + alias API
       <post url="/api/v1/login"> - указание вида запроса + используемый эндпоинт
         <response code="200" file="expected_1.json"/>  - код ответа + ожидаемый результат
           <body> 
@@ -751,7 +751,7 @@ HTTP в тестовом сценарии
          name="profile"
          path="$.body.token"/>
 
-   <http comment="Get user profile">
+   <http comment="Get user profile" alias="API">
         <get url="/api/v1/profile">
             <response code="200" file="expected_1.json"/>
             <header name="Authorization" data="Bearer {{profile}}"/> - использование переменной
@@ -762,7 +762,7 @@ HTTP в тестовом сценарии
 ```
 
 
- Методы:
+ ### Методы:
 
 *  GET
 *  POST
@@ -776,7 +776,7 @@ HTTP в тестовом сценарии
 
 ***
 
- Response code
+ ### Response code
 
 * 1xx
 * 2xx
@@ -788,7 +788,7 @@ HTTP в тестовом сценарии
 
 ***
 
- Request file
+ ### Request file
 
 ```json
 {
@@ -806,7 +806,7 @@ HTTP в тестовом сценарии
 ***
 
 
-Expected Result
+### Expected Result
 
 
 ```json
@@ -830,7 +830,7 @@ Expected Result
 
 ***
 
-Comparison
+### Comparison
 
 
 ![actual.png](https://github.com/Gibiscus/wiki/blob/main/actual.png)
@@ -880,12 +880,25 @@ A video:
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Function authentication
+
+
+
 ## Structure <auth> tag
-
-
-
-
-
 
 <auth>
 Тег позволяющий выполнить мгновенную авторизацию системным пользователем в рамках тестового сценария.
@@ -909,16 +922,6 @@ A video:
 Тег `<auth>` - в основном используется для REST - API - testing - так как позволяет выполнять внутри себя множество запросов, под конкретным пользователем системы.
 
 Взаимодействие тега <auth>  и  HTTP - запроса упрощает REST - API тестирование. Например при выполнении множества проверок внутри системы (private) вам не потребуется каждый раз передавать authorization token, так как мы будем действовать уже под авторизованным пользователем внутри тега <auth>
-
-
-
-
-
-
-
-
-
-## Function authentication
 
 
 
