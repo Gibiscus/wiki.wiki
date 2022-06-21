@@ -950,6 +950,7 @@ HTTP - в COTT, дает возможность в считанные минут
 
 ## `Create HTTP - scripts`
 
+![gif.gif](https://github.com/Gibiscus/wiki/blob/main/gif.gif)
 
 
 [![IMAGE_ALT](https://i.ytimg.com/an_webp/zqOXVxgTjps/mqdefault_6s.webp?du=3000&sqp=CNnoxZUG&rs=AOn4CLBEZTy542l_zqsjsZst-gdDqU3OiQ)](https://www.youtube.com/watch?v=zqOXVxgTjps&t=380s)
