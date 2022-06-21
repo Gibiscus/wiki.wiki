@@ -855,18 +855,33 @@ HTTP - в COTT, дает возможность в считанные минут
 
 ## Create HTTP - scripts
 
+<a href="https://www.youtube.com/watch?v=zqOXVxgTjps&t=380s" target="_blank">
+ <img src="https://i.ytimg.com/an_webp/zqOXVxgTjps/mqdefault_6s.webp?du=3000&sqp=CNnoxZUG&rs=AOn4CLBEZTy542l_zqsjsZst-gdDqU3OiQ" alt="Watch the video" width="600" height="320" border="10" />
+</a>
 
-https://user-images.githubusercontent.com/104420191/174757011-0ffbe1c7-46f3-4d1a-b45e-b5682836da8a.mp4
+
+
 
 
 [![IMAGE_ALT](https://i.ytimg.com/an_webp/zqOXVxgTjps/mqdefault_6s.webp?du=3000&sqp=CNnoxZUG&rs=AOn4CLBEZTy542l_zqsjsZst-gdDqU3OiQ)](https://www.youtube.com/watch?v=zqOXVxgTjps&t=380s)
 
 
+
+<div align="center">
+      <a href="https://www.youtube.com/watch?v=zqOXVxgTjps&t=380s">
+     <img 
+      src="https://i.ytimg.com/an_webp/zqOXVxgTjps/mqdefault_6s.webp?du=3000&sqp=CNnoxZUG&rs=AOn4CLBEZTy542l_zqsjsZst-gdDqU3OiQ" 
+      alt="Everything Is AWESOME" 
+      style="width:400%;">
+      </a>
+    </div>
+
 INPUT VIDEO
 
 
+A video:
 
-
+<iframe width="560" height="315" src="https://www.youtube.com/embed/zqOXVxgTjps" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 
 ## Structure <auth> tag
