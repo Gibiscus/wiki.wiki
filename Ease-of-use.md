@@ -747,6 +747,12 @@ To include variations in a script, add the value to the schema path 'variations=
 
 # `REST API - Scripts`
 
+* `<var>`
+* `<http>`
+* `<auth>`
+
+
+
 
 ## `Var`
 
