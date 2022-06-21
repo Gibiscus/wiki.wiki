@@ -859,6 +859,9 @@ HTTP - в COTT, дает возможность в считанные минут
 https://user-images.githubusercontent.com/104420191/174757011-0ffbe1c7-46f3-4d1a-b45e-b5682836da8a.mp4
 
 
+[![IMAGE_ALT](https://i.ytimg.com/an_webp/zqOXVxgTjps/mqdefault_6s.webp?du=3000&sqp=CNnoxZUG&rs=AOn4CLBEZTy542l_zqsjsZst-gdDqU3OiQ)](https://www.youtube.com/watch?v=zqOXVxgTjps&t=380s)
+
+
 INPUT VIDEO
 
 
