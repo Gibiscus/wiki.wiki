@@ -853,11 +853,7 @@ HTTP - в COTT, дает возможность в считанные минут
 ***
 
 
-## Create HTTP - scripts
-
-
-
-
+## `Create HTTP - scripts`
 
 
 
@@ -867,12 +863,6 @@ HTTP - в COTT, дает возможность в считанные минут
 
 
 
-INPUT VIDEO
-
-
-A video:
-
-[video](https://www.youtube.com/watch?v=zqOXVxgTjps&t=381s)
 
 
 
@@ -882,7 +872,10 @@ A video:
 
 
 
+***
 
+
+## `Var`
 
 
 
@@ -894,7 +887,13 @@ A video:
 
 
 
-# Function authentication
+
+
+
+
+
+
+##  `Function authentication`
 
 
 
