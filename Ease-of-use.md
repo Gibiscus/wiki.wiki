@@ -159,6 +159,9 @@ rm -f ./shell-1.json
 
 ***
 
+***
+
+
 ## `Global config file structure`
 
 
@@ -189,6 +192,12 @@ global-config.xml - XSD схема которого имеет опционал�
 
 `<stopScenarioOnFailure>` - тег который контролирует прохождение ваших тестовых сценариев. 
 
+
+```xml
+<stopScenarioOnFailure>false</stopScenarioOnFailure>
+```
+
+
 Имеет флаг:
 
 `true` ( при запуске нескольких или одного тестового сценария, и обнаружении exception в одном из, - стартер будет остановлен, с выводом ошибки, в конкретном сценарии, и на конкретном шаге )
@@ -203,9 +212,12 @@ global-config.xml - XSD схема которого имеет опционал�
 
 
 
-
-INPUT CODE FILTER TAG
-
+```xml
+    <runScenariosByTag enable="true">
+        <tag name="UI" enable="true"/>
+        <tag name="API" enable="false"/>
+    </runScenariosByTag>
+```
 
 
 При заполнении 
@@ -276,6 +288,8 @@ INPUT CODE FILTER TAG
 
 
 
+
+***
 
 
 ***
@@ -362,7 +376,7 @@ INPUT CODE FILTER TAG
 
 
 
-## `UI- tag`
+## `Global UI- tag`
 
 
 The <ui> tag is the main interpreter, containing a set of all tags for interacting with the user interface, which will be described below.
@@ -390,9 +404,24 @@ An example of using the <ui> tag:
 
 
 
+`UI tag's`:
+
+>* click
+>* input
+>* dropDown
+>* navigate
+>* assert
+>* scrollTo
+>* scroll
+>* javascript
+>* include
+>* wait
+>* clear
+>* closeSecondTab
+>* repeat
 
 
-
+***
 
 
 
@@ -719,6 +748,9 @@ An example of using the <ui> tag:
 ***
 
 
+***
+
+
 
 # `Variations`
 
@@ -823,6 +855,8 @@ To include variations in a script, add the value to the schema path 'variations=
 ```
 
 
+
+***
 
 ***
 
@@ -1115,6 +1149,8 @@ To include variations in a script, add the value to the schema path 'variations=
 
 ***
 
+***
+
 
 
 # Database interaction
@@ -1135,6 +1171,8 @@ To include variations in a script, add the value to the schema path 'variations=
 
 ***
 
+
+***
 
 
 # `REST API - Scripts`
