@@ -42,11 +42,8 @@ _Cost Optimization Testing tool_:
 
 ### ```Cross Browser```
 
+
 End2End Testing Tool - можем запускать тестовые скрипты в таких браузерах как:
-
-Compatibility with the ability to run a test script ( Local, Remote and Docker )
-
-
 
 * Google Chrome
 * Firefox
@@ -55,8 +52,75 @@ Compatibility with the ability to run a test script ( Local, Remote and Docker )
 * Opera
 
 
+Тестировать кросс-браузерность с COOT легко:
+
+
+> * Удобная конфигурация кросс-браузернности
+> * Запуск в 3 режимах ( Local, Remote, Docker ) 
+> * Возможность <screenRecording> in Docker
+> * Гибкость конфигурации каждого браузера
+> * Версионность
+> * Поддержка `capabilities` and `options`
+
+
+Структура настройки коннфигураций браузеров:
+
+```xml
+    <ui enabled="true">
+        <browserSettings>
+            <takeScreenshotOfEachUiCommand enable="true"/>
+            <webElementAutowait seconds="5"/>
+            <browsers>
+
+                <chrome enable="true" maximizedBrowserWindow="true" headlessMode="false" browserWindowSize="800x600">
+                    <browserType>
+                        <localBrowser/>
+                    </browserType>
+                    <chromeOptionsArguments>
+                        <argument>--incognito</argument>
+                    </chromeOptionsArguments>
+                </chrome>
+
+                <chrome enable="true" maximizedBrowserWindow="true" headlessMode="true" browserWindowSize="1920x1080">
+                    <browserType>
+                        <browserInDocker browserVersion="102.0" enableVNC="true">
+                            <screenRecording enable="true" outputFolder="/Users/user/e2e-testing-scenarios"/>
+                        </browserInDocker>
+                    </browserType>
+                    <chromeOptionsArguments>
+                        <argument>--disable-popup-blocking</argument>
+                    </chromeOptionsArguments>
+                </chrome>
+
+                <firefox enable="false" maximizedBrowserWindow="false" headlessMode="true">
+                    <browserType>
+                        <remoteBrowser browserVersion="101.0" remoteBrowserURL="http://localhost:4444/"/>
+                    </browserType>
+                </firefox>
+
+                <edge enable="false" maximizedBrowserWindow="false" headlessMode="true">
+                    <browserType>
+                        <remoteBrowser browserVersion="100.0" remoteBrowserURL="http://localhost:4444/"/>
+                    </browserType>
+                </edge>
+
+```
+
+
+> Вышеперечисленное позволяет выполнять гибкий запуск тестовых сценариев, без наличия локальных браузеров
+
+
+
 
 ***
+
+
+
+
+
+
+
+
 
 
 ### ```Screenshots```
