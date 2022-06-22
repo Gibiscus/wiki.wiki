@@ -248,8 +248,6 @@ global-config.xml - XSD схема которого имеет опционал�
 <baseUrl>
 ```
 
-
-
 ***
 
 
