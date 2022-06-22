@@ -584,13 +584,13 @@ INPUT CODE FILTER TAG
 
 
 ```xml
- <closeTab>
+ <closeSecondTab>
 ```
 
 Тег позволяющий закрывать актуальную вкладку браузера
 
 ```xml
- <closeTab comment="Close Twitter page"/> 
+ <closeSecondTab comment="Check if closing 'second tab' works correctly"/>
 ```
 
 
