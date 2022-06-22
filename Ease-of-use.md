@@ -174,7 +174,7 @@ rm -f ./shell-1.json
 global-config.xml - XSD схема которого имеет опциональный набор тегов из коробки, что максимально упрощает процесс настройки конфигураций.
 
 
-Набор тегов для global.config.xml:
+Набор основных тегов для конфигурации global.config.xml:
 
 ```xml
 <stopScenarioOnFailure> 
@@ -221,11 +221,18 @@ INPUT CODE FILTER TAG
 Теги внутри UI:
 
 ```xml
-<screenshotsLogging>
-<seleniumExplicitWaitTime>
 <browserSettings>
-<options>
-<versions>
+<takeScreenshotOfEachUiCommand>
+<webElementAutowait>
+<browsers>
+<chrome>
+<opera>
+<safari>
+<edge>
+<firefox>
+<browserType>
+<localBrowser driverVersion>
+<chromeOptionsArguments>
 <baseUrl>
 ```
 
@@ -356,6 +363,40 @@ INPUT CODE FILTER TAG
 
 
 ## `UI- tag`
+
+
+The <ui> tag is the main interpreter, containing a set of all tags for interacting with the user interface, which will be described below.
+
+
+An example of using the <ui> tag:
+
+
+```xml
+ <ui comment="Start UI scripts">
+
+        <navigate command="to" comment="Go to base page"
+                  path="/shop/"/>
+        
+        <wait comment="Wait for visualize a click"
+              time="2" unit="seconds"/>
+        
+        <click comment="Click on the 'Shopizer' website link which opens in a new window" 
+               locatorId="shopizer.webSiteShopizer"/>
+
+    </ui>
+```
+
+***
+
+
+
+
+
+
+
+
+
+
 
 ```xml
  <input>
@@ -519,6 +560,68 @@ INPUT CODE FILTER TAG
 
 
 ***
+
+
+```xml
+<scrollTo>
+```
+Тег позволяющий скроллить страницу по определенному элементу
+
+
+```xml
+ <scrollTo comment="Scroll to element" 
+                  locatorId="footer.registerButton"/>
+```
+
+
+***
+
+
+```xml
+<scroll>
+```
+
+> Scroll Up or Down by `pixel`
+* value="" - takes default value in pixels
+
+```xml
+    <scroll comment="Scroll Down" value="1024" direction="down"/>
+
+    <scroll comment="Scroll UP" value="976" direction="up"/>
+```
+
+
+>Scroll Up or Down by `percent`
+* value="" - has a maximum value of 100 (when scrolling as a percentage)
+
+```xml
+    <scroll comment="Scroll Down in percent" value="60" measure="percent" direction="down"/>
+
+    <scroll comment="Scroll Up in percent" value="80" measure="percent" direction="up"/>
+```
+
+
+
+***
+
+
+```xml
+<javascript>
+```
+
+Тег вызывающий скрипт находящийся в папке 'javascript'
+
+```xml
+<javascript comment="Apply javascript function" file="function.js"/>
+```
+
+
+
+
+***
+
+
+
 
 
 ```xml
@@ -725,6 +828,293 @@ To include variations in a script, add the value to the schema path 'variations=
 
 
 
+# Integrations tag's
+
+
+
+###  `Database tag's`: 
+
+>* Postgres 
+>* Mongo 
+>* Oracle
+>* MySQL
+>* Dynamo
+>* ClickHouse 
+>* Redis
+
+
+```xml
+<postgres>
+```
+
+Теги взаимодействия с базой данных:
+
+```xml
+   <postgres comment="Get all user's from system" alias="shopDb" file="expected_1">
+        <query>SELECT * FROM t_user</query>
+   </postgres>
+```
+
+***
+
+```xml
+<mongo>
+```
+
+```xml
+  <mongo comment="Get all user's from system" alias="shopDb" file="expected_1">
+      <query>SELECT * FROM t_user</query>
+  </mongo>
+```
+
+
+***
+
+```xml
+<oracle>
+```
+
+```xml
+   <oracle comment="Get all user's from system" alias="shopDb" file="expected_1">
+      <query>SELECT * FROM t_user</query>
+   </oracle>
+```
+
+
+***
+
+
+```xml
+<mysql>
+```
+
+```xml
+   <mysql comment="Get all user's from system" alias="shopDb" file="expected_1">
+       <query>SELECT * FROM t_user</query>
+   </mysql>
+```
+
+
+
+***
+
+```xml
+<dynamo>
+```
+
+```xml
+   <dynamo comment="Get all user's from system" alias="shopDb" file="expected_1">
+       <query>SELECT * FROM t_user</query>
+   </dynamo>
+```
+
+
+***
+
+```xml
+<clickhouse>
+```
+
+```xml
+   <clickhouse comment="Get all user's from system" alias="shopDb" file="expected_1">
+       <query>SELECT * FROM t_user</query>
+   </clickhouse>
+```
+
+
+***
+
+```xml
+<redis>
+```
+
+```xml
+   <redis comment="Get all user's from system" alias="shopDb" file="expected_1">
+       <query></query>
+   </redis>
+```
+
+
+
+***
+
+
+### `Queue tag's`:
+
+>* Rabbit
+>* Kafka
+>* SQS
+
+
+```xml
+<rabbit>
+```
+```xml
+    <rabbit comment="Receive 2 times and send 1 time"
+            alias="rabbit-one">
+        <receive queue="queue">
+            <file>expected_1.json</file>
+        </receive>
+
+        <receive queue="queue">
+            <message>[]</message>
+        </receive>
+
+        <send routingKey="queue">
+            <file>body_1.json</file>
+        </send>
+    </rabbit>
+```
+
+
+***
+
+
+```xml
+<kafka>
+```
+
+
+```xml
+  <kafka comment="Receive then send and receive 2 time"
+           alias="kafka-one">
+        <send topic="queue2" correlationId="343gfrvs-dh4aakgksa-cgo60dmsw-sdf4gj62">
+            <file>body_2.json</file>
+        </send>
+
+        <send topic="queue3" correlationId="dfskogdfa9sd-rekjdfnkv-sdfkjewnd8-erkfdn">
+            <file>body_4.json</file>
+        </send>
+
+        <receive topic="queue2" timeoutMillis="1200">
+            <value>
+                [ {
+                "key" : null,
+                "value" : "{\n \"squadName\": \"Still rule cool\",\n \"homeTown\": \"Metro Tower\",\n \"formed\":
+                2018,\n \"secretBase\": \"Rower\",\n \"active\": false\n}",
+                "correlationId" : "343gfrvs-dh4aakgksa-cgo60dmsw-sdf4gj62",
+                "headers" : { }
+                } ]
+            </value>
+        </receive>
+```
+
+***
+
+
+```xml
+<sqs>
+```
+
+```xml
+
+  <sqs comment="Compare message from empty queue with file content"
+         alias="queue_one"
+         queue="queue">
+        <receive>expected_1.json</receive>
+  </sqs>
+```
+
+
+***
+
+
+
+### `Email Services`:
+
+>* SES
+>* Sendgrid
+
+
+```xml
+<ses>
+```
+
+```xml
+   <ses comment="Sending a message to the email"
+         alias="ses_one">
+        <destination>example@gmail.com</destination>
+        <source>examplehello@gmail.com</source>
+        <message>
+            <body>
+                <html>Amazon SES test</html>
+                <text>Hello World</text>
+            </body>
+            <subject>TITLE</subject>
+        </message>
+    </ses>
+```
+
+***
+
+
+```xml
+<sendgrid>
+```
+
+```xml
+    <sendgrid comment="Sending a message to the email from file"
+              alias="sendgrid_one">
+        <post url="mail/send">
+            <response code="202"/>
+            <body>
+                <from file="body1.json"/>
+            </body>
+        </post>
+    </sendgrid>
+```
+
+
+
+***
+
+
+### `Object storage`:
+
+>* S3
+
+```xml
+<s3>
+```
+
+
+```xml
+
+   <s3 comment="Upload json file to the bucket"
+        alias="bucket"
+        key="/com/tool/integration-testing/expected_2.json">
+        <upload>expected_2.json</upload>
+    </s3>
+
+```
+
+***
+
+
+### `Search system`:
+
+> * ElasticSearch
+
+
+```xml
+<elasticsearch>
+```
+
+```xml
+
+    <elasticsearch comment="Execute elasticsearch commands - get list of indexes"
+                   alias="elastic_one">
+        <get url="/_cat/indices">
+            <response file="expected_1.json">
+                <header name="content-length" data="0"/>
+            </response>
+        </get>
+    </elasticsearch>
+
+```
+
+***
+
 
 
 # Database interaction
@@ -732,6 +1122,8 @@ To include variations in a script, add the value to the schema path 'variations=
 
 
 ## Migrations
+
+
 
 
 
