@@ -376,7 +376,7 @@ global-config.xml - XSD схема которого имеет опционал�
 
 
 
-## `Global UI- tag`
+## `Global tag`
 
 
 The <ui> tag is the main interpreter, containing a set of all tags for interacting with the user interface, which will be described below.
@@ -404,7 +404,7 @@ An example of using the <ui> tag:
 
 
 
-`UI tag's`:
+### `UI tag's`:
 
 >* click
 >* input
