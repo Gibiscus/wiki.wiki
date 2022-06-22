@@ -19,6 +19,8 @@ _Cost Optimization Testing tool_:
 
 ***
 
+***
+
 
 
 
@@ -115,22 +117,31 @@ End2End Testing Tool - можем запускать тестовые скрип
 ***
 
 
-
-
-
-
-
-
+***
 
 
 ### ```Screenshots```
-В файле с глобальными конфигурациями имеется флаг под названием `<screenshotsLogging>` - функция которая фиксирует каждый шаг выполнения UI сценария:
+В файле с глобальными конфигурациями имеется тег под названием `<screenshotsLogging>` - функция которая фиксирует каждый шаг выполнения UI сценария. 
 
+Плюсы:
+
+* Фиксация скриншотов без запуска браузера
+* Фиксация скриншотов в докере
+* Автоматическая генерация в папку сценария
+* Захват exeptions
+
+➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖
+
+![screenshot.png](https://github.com/Gibiscus/wiki/blob/main/screenshot.png)
+
+➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖
 
 
 
 Так же данная функция легко позволяет просмотреть шаг сценария на котором произошла ошибка, так как <screenshotsLogging> делает фиксацию exception. Таким образом мы имеем возможность визуально мониторить причину ошибки сценария, запуская сценарий в разных опциях браузеров.
 
+
+***
 
 ***
 
@@ -202,6 +213,8 @@ To compose a test scenario, you only need to set the necessary values ​​​�
 
 ***
 
+***
+
 
 ### `UI/API testing, within one test scenario`
 
@@ -250,6 +263,8 @@ To compose a test scenario, you only need to set the necessary values ​​​�
 ***
 
 
+***
+
 
 ### `Custom authorization`
 
@@ -258,6 +273,8 @@ In progress
 
 
 
+
+***
 
 
 ***
@@ -308,10 +325,14 @@ In progress
 ```
 ***
 
+***
+
 ### `Reporting Tool`
 
 In progress
 
+
+***
 
 ***
 
