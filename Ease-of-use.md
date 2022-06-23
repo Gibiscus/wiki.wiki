@@ -1151,24 +1151,74 @@ To include variations in a script, add the value to the schema path 'variations=
 
 
 
-# Database interaction
+# Multidatasets
 
+> COOT - имеет возможность выполнять накатку данных в базу данных, используя такие расширения как:
+
+Все тестовые данные хранятся в папке `Dataset`
+
+>* `sql`
+>* `csv`
+>* `xlsx`
+>* `partiql`
+>* `bson`
 
 
 ## Migrations
 
+Теги миграции:
+
+* `migrate`
+* `csv`
+* `excel`
 
 
 
+```xml
+<migrate>
+```
 
+> *  Тег `migrate ` взаимодействует со всеми сущевствуюшими реляционными базами данных
 
-
-## Query
+```xml
+    <migrate comment="Add data for database" alias="mySql">
+        <patches>dataset.sql</patches>
+    </migrate>
+```
 
 
 
 ***
 
+```xml
+<csv>
+```
+
+```xml
+    <csv comment="Add CSV dataset to db" alias="postgres">
+        <csvFile>datasetPostgres.csv</csvFile>
+    </csv>
+```
+
+
+
+***
+
+
+```xml
+<excel>
+```
+
+
+````xml
+<excel comment="Add data for database" alias="oracle">
+    <excelFile>central.xlsx</excelFile>
+</excel>
+````
+
+
+
+***
 
 ***
 
@@ -1285,7 +1335,7 @@ HTTP в тестовом сценарии
 ```
 
 
- ### Методы:
+ ### Methods:
 
 *  GET
 *  POST
