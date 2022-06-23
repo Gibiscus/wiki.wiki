@@ -1193,7 +1193,7 @@ To include variations in a script, add the value to the schema path 'variations=
 <migrate>
 ```
 
-> *  Тег `migrate ` взаимодействует со всеми сущевствуюшими реляционными базами данных
+> *  Тег `migrate` взаимодействует со всеми существующими реляционными базами данных
 
 ```xml
     <migrate comment="Add data for database" alias="mySql">
