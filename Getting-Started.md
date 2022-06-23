@@ -24,7 +24,7 @@ On this page, we'll take a look at how easy it is:
 
 
 ![global_config.png](https://github.com/Gibiscus/wiki/blob/main/global_config.png)
-
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
 Шаг:2
 
@@ -37,6 +37,177 @@ On this page, we'll take a look at how easy it is:
 `true` ( при запуске нескольких или одного тестового сценария, и обнаружении exception в одном из, - стартер будет остановлен, с выводом ошибки, в конкретном сценарии, и на конкретном шаге )
 
 `false` ( при запуске нескольких или одного тестового сценария, и обнаружении exception, стартер не будет остановлен, все сценарии и шаги будут выполняться до завершения работы стартера, с дальнейшим выводом exception для всех сценариев которые были пройдены, и получили exception.
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+Шаг:3
+
+* Раскрыть тег: 
+
+```xml
+<runScenariosByTag>
+```
+
+Дать имена тегам, которые будут использованы для запуска сценариев по тегам
+
+*  Пример:
+
+
+
+```xml
+   <runScenariosByTag enable="true">
+       <tag name="positive_case" enable="true"/>
+       <tag name="negative_case" enable="false"/>
+   </runScenariosByTag>-->
+```
+
+
+> Запуск сценария по тегам, не является обязательным требованием для пользователя. У вас есть возможность включать и выключать данную функцию используя `enable=""` |`true` or `false`|
+
+> При enable="false" - Scenario Runner будет работать в стандартном режиме
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+Шаг:4
+
+```xml
+<ui>
+```
+
+* Раскрыть тег `<ui>` для настройки кроссбраузерности
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+> Вы имеете возможность выбрать гибкую настройки конфигураций для одного и несколько типов браузеров индивидуально
+
+> Например сконфигурировать несколько версий и режимов запуска Crome Browser
+
+> Количество конфигураций для браузеров не ограничено
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+
+Основные теги при раскрытии `<ui>` тега:
+
+
+```xml
+<baseUrl>http//:locahost:8080</baseUrl>
+```
+
+> * Внутри которого должен находится URL тестируемого сайта
+
+
+```xml
+<browserSettings>
+```
+> *  Выполняет основные настройки кроссбраузерности
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+Теги внутри `<browserSettings>`:
+
+```xml
+<takeScreenshotOfEachUiCommand> 
+```
+
+> * Для включения и выключения режима работы скриншотов
+
+> *  Имеет флаг `true` | `false`
+
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+
+````xml
+<webElementAutowait>
+````
+
+> * Взаимодействует с тегами:
+
+> `click`
+
+> `<input>`
+
+> `assert`
+
+> `dropDown`
+
+> `navigate`
+
+> *  Предназначен для ожидания и получения элементов `<id>`, `<class>`, `<xpath>` из дерева
+
+> *  `<webElementAutowait>` - будет работать до тех пор пока не найдет нужный элемент страницы
+
+
+Имеет параметр `seconds="5"` - для назначения времени ожидания
+
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+```xml
+<browsers>
+```
+
+> Раскрывает настройки конфигураций браузеров:
+
+> * chrome
+
+> * opera
+
+> * edge
+
+> * firefox
+
+> * safari
+
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+
+Структура конфигурация браузеров:
+
+
+* Chrome Local Browser
+
+```xml
+          <chrome enable="false" maximizedBrowserWindow="false" headlessMode="false" browserWindowSize="1920x1080">
+                <browserType>
+                    <localBrowser driverVersion="102.0.5005.27"/>
+                </browserType>
+                    <chromeOptionsArguments>
+                        <argument>--incognito</argument>
+                    </chromeOptionsArguments>
+          </chrome>
+```
+
+
+> *  `maximizedBrowserWindow=""` - выбор размера окна браузера `true` | `false`
+
+> *  `headlessMode=""` - встроенный `option` режима запуска браузера `true` | `false`
+
+> *  `browserWindowSize="1920x1080"` - указание размера браузера при `maximizedBrowserWindow="false"`
+
+> *  `localBrowser driverVersion=""` - указание определенной локальной версии браузера
+
+> *  <chromeOptionsArguments> - указание аргумента
+
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ***
 
 
