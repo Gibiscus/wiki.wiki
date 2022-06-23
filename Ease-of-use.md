@@ -1181,7 +1181,7 @@ To include variations in a script, add the value to the schema path 'variations=
 
 ## Migrations
 
-Теги миграции:
+### Migration tag's:
 
 * `migrate`
 * `csv`
