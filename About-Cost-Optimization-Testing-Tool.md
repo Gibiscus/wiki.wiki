@@ -298,11 +298,11 @@ In progress
 ```
 
 ```xml
- <elasticsearch alias="THIRD" enabled="FALSE">
+ <elasticsearch alias="THIRD" enabled="false">
 ```
 
 ```xml
- <mysql alias="FOURTH" enabled="FALSE">
+ <mysql alias="FOURTH" enabled="false">
 ```
 
 
