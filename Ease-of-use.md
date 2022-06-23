@@ -244,8 +244,11 @@ global-config.xml - XSD схема которого имеет опционал�
 <edge>
 <firefox>
 <browserType>
-<localBrowser driverVersion>
+<localBrowser>
+<browserInDocker>
+<<remoteBrowser>
 <chromeOptionsArguments>
+<capabilities>
 <baseUrl>
 ```
 
@@ -271,7 +274,7 @@ global-config.xml - XSD схема которого имеет опционал�
 
 ```xml
 
-<api>
+<apis>
 <clickhouse>
 <dynamo>
 <elasticsearch>
