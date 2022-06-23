@@ -251,9 +251,10 @@ global-config.xml - XSD схема которого имеет опционал�
 > *  UI config
 
 
-GIF
+***
 
 
+![config_ui 2 (1).gif](https://github.com/Gibiscus/wiki/blob/main/config_ui%202%20(1).gif)
 
 
 
@@ -289,7 +290,11 @@ GIF
 > *  integration config
 
 
-GIF
+
+***
+![integration_conf.gif](https://github.com/Gibiscus/wiki/blob/main/integration_conf.gif)
+***
+
 
 
 При выборе определенного тега, раскрывается список параметров, необходимых к заполнению для реализации интеграций.
@@ -1480,3 +1485,7 @@ In progress
 
 
 
+
+***
+
+***
