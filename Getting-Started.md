@@ -166,7 +166,7 @@ On this page, we'll take a look at how easy it is:
 Структура конфигурация браузеров:
 
 
-* Chrome Local Browser
+* Chrome `Local` Browser
 
 ```xml
           <chrome enable="false" maximizedBrowserWindow="false" headlessMode="false" browserWindowSize="1920x1080">
@@ -188,16 +188,38 @@ On this page, we'll take a look at how easy it is:
 
 > *  `localBrowser driverVersion=""` - указание определенной локальной версии браузера
 
-> *  <chromeOptionsArguments> - указание аргумента
+> *  `<chromeOptionsArguments>` - указание аргумента
 
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
 
+* Edge `in Docker` Browser
 
 
+```xml
+                <edge enable="true" maximizedBrowserWindow="true" headlessMode="true" browserWindowSize="800x600">
+                    <browserType>
+                        <browserInDocker browserVersion="91.0.864.37" enableVNC="true">
+                            <screenRecording enable="true" outputFolder="/Users/user/e2e-testing-scenarios"/>
+                        </browserInDocker>
+                    </browserType>
+                    <edgeOptionsArguments>
+                        <argument>--disable-extensions</argument>
+                    </edgeOptionsArguments>
+                </edge>
+```
 
 
+> *  `<browserInDocker browserVersion=""` - выбор версии драйвера для запуска в `docker`
+
+> *  `enableVNC=""` - Подключение к графическому интерфейсу docker имеет флаг `true` | `false`  
+
+> *  `<screenRecording enable=""` -  режим для записи прохода тестового сценария в `docker` имеет флаг `true` | `false` исп. при enableVNC="true" 
+
+> *  `outputFolder=""` - указание определенной директории для хранения записи тестового сценария
+
+> *  `<edgeOptionsArguments>` - указание аргумента
 
 
 
