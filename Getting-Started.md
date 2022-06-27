@@ -374,6 +374,10 @@ On this page, we'll take a look at how easy it is:
 ![choseUItag.png](https://github.com/Gibiscus/wiki/blob/main/choseUItag.png)
 
 
+```sh
+'To start, click on the running line'
+```
+
 ***
 
 ⤵️
