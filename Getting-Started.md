@@ -504,6 +504,51 @@ On this page, we'll take a look at how easy it is:
 
 
 
+***
+
+
+> *  Выбрать способ передачи тела запроса
+
+> *  Открыть тег `<body>`
+
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+⤵️⤵️⤵️
+
+![body_hrrp.png](https://github.com/Gibiscus/wiki/blob/main/body_hrrp.png)
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+
+* Пример передачи тела запроса с помощью параметра `<from>` file
+
+
+> * Создать `request_file.json` для передачи тела запроса ( в папке сценария )
+
+> * Положить тело запроса в созданный request_file.json
+
+> * Указать имя request_file.json - внутри `<from file=""/>`
+
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+⤵️⤵️⤵️
+
+
+![request_file.png](https://github.com/Gibiscus/wiki/blob/main/request_file.png)
+
+
+
+
+
+
+
+
+
+
+
+
 ## Run REST script
 
 
