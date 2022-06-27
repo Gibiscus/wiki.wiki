@@ -359,7 +359,7 @@ On this page, we'll take a look at how easy it is:
 > * Заполнить список выпадающих тегов
 
 
-
+![scenario get started.png](https://github.com/Gibiscus/wiki/blob/main/scenario%20get%20started.png)
 
 
 
