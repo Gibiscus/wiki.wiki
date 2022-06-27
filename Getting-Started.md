@@ -368,7 +368,8 @@ On this page, we'll take a look at how easy it is:
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
 
-> * Раскрыть `UI` tag и приступить к написанию тестового сценария
+
+> * Раскрыть `UI` tag в `scenario.xml` и приступить к написанию тестового сценария
 
 
 ![choseUItag.png](https://github.com/Gibiscus/wiki/blob/main/choseUItag.png)
@@ -402,6 +403,18 @@ On this page, we'll take a look at how easy it is:
 
 
 # Create REST - API script
+
+Шаг:1
+
+> *  Создать папку с названием сценария
+
+
+
+
+
+
+
+
 
 
 
