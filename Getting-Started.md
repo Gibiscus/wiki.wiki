@@ -454,19 +454,53 @@ On this page, we'll take a look at how easy it is:
 
 # Create REST - API script
 
-Шаг:1
+Шаги:
 
-> *  Создать папку с названием сценария
+> * Находясь в уже созданном сценарии, или в созданном новом:
 
+> * Убедится что UI тег закрыт, или отсутсвует
 
+> * Открыть тег http
 
-
-
-
-
-
+> * Выбрать метод запроса
 
 
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+⤵️⤵️⤵️
+
+![http_scenario.png](https://github.com/Gibiscus/wiki/blob/main/http_scenario.png)
+
+
+
+***
+
+> *  Указать `endpoint` и `response code`
+
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+⤵️⤵️⤵️
+
+![http_response.png](https://github.com/Gibiscus/wiki/blob/main/http_response.png)
+
+
+
+***
+
+
+> * Создать пустой expected_file.json в папке сценария
+
+> * Указать expected_file.json в `http` запросе
+
+* Номер expected_file - зависит от номера шага тестового сценария
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+⤵️⤵️⤵️
+
+
+![expected_api.png](https://github.com/Gibiscus/wiki/blob/main/expected_api.png)
 
 
 
