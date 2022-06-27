@@ -431,7 +431,7 @@ On this page, we'll take a look at how easy it is:
 ***
 
 
-## YouTube Instructions 
+## YouTube Instructions `UI`
 
 > Instructions for working with the UI test scenario
 
@@ -540,6 +540,28 @@ On this page, we'll take a look at how easy it is:
 
 
 
+***
+
+
+
+## YouTube Instructions `API`
+
+> Instructions for working with the API test scenario
+
+```sh
+'To start, click on the running line'
+```
+
+***
+
+⤵️
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+instruction+API)](https://youtu.be/6ihAN0WE1vo)
+
+⤴️
+
+
+***
 
 
 
@@ -547,9 +569,6 @@ On this page, we'll take a look at how easy it is:
 
 
 
-
-
-## Run REST script
 
 
 
