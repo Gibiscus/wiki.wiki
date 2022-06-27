@@ -557,7 +557,7 @@ On this page, we'll take a look at how easy it is:
 
 ⤵️
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+instruction+API)](https://youtu.be/6ihAN0WE1vo)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+instruction+API)](https://youtu.be/zqOXVxgTjps)
 
 ⤴️
 
