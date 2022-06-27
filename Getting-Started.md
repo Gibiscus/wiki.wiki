@@ -374,6 +374,16 @@ On this page, we'll take a look at how easy it is:
 ![choseUItag.png](https://github.com/Gibiscus/wiki/blob/main/choseUItag.png)
 
 
+
+
+
+***
+
+
+## YouTube Instructions 
+
+> Instructions for working with the UI test scenario
+
 ```sh
 'To start, click on the running line'
 ```
@@ -389,12 +399,6 @@ On this page, we'll take a look at how easy it is:
 
 
 ***
-
-
-## Run UI script
-
-
-
 
 
 # Create REST - API script
