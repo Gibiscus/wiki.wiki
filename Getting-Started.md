@@ -335,6 +335,9 @@ On this page, we'll take a look at how easy it is:
 
  
 ***
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+
 
 
 # Create UI test-script
@@ -362,6 +365,13 @@ On this page, we'll take a look at how easy it is:
 ![scenario get started.png](https://github.com/Gibiscus/wiki/blob/main/scenario%20get%20started.png)
 
 
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+
+> * Раскрыть `UI` tag и приступить к написанию тестового сценария
+
+
+![choseUItag.png](https://github.com/Gibiscus/wiki/blob/main/choseUItag.png)
 
 
 
