@@ -213,7 +213,11 @@ On this page, we'll take a look at how easy it is:
 
 > *  `<browserInDocker browserVersion=""` - выбор версии драйвера для запуска в `docker`
 
-> *  `enableVNC=""` - Подключение к графическому интерфейсу docker имеет флаг `true` | `false`  
+> *  `enableVNC=""` - позволяет подключаться к сеансу удаленного рабочего стола, просто вызывая метод `enableVnc()` докеризованного браузера. При использовании этой опции внутри используются две разные технологии:
+
+> * Virtual Network Computing (VNC), графическая система совместного использования рабочего стола. VNC-сервер запускается в контейнере браузера.
+
+> * noVNC, веб-клиент VNC с открытым исходным кодом, использует собственный образ noVNC Docker для подключения через noVNC.
 
 > *  `<screenRecording enable=""` -  режим для записи прохода тестового сценария в `docker` имеет флаг `true` | `false` исп. при enableVNC="true" 
 
@@ -222,19 +226,52 @@ On this page, we'll take a look at how easy it is:
 > *  `<edgeOptionsArguments>` - указание аргумента
 
 
-
-
-
-
-
-
-
-
 ***
 
+Шаг:5
 
+```xml
+<integration>
+```
 
+* Раскрыть тег `<integration>` для настройки интеграций
 
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+> Конфигурация нескольких API 
+
+> Конфигурация нескольких DB 
+
+> Конфигурация сервисов 
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+* PostgresIntegration
+
+```xml
+
+       <postgresIntegration>
+            <postgres alias="SHOPIZER" enabled="true">
+                <jdbcDriver>org.postgresql.Driver</jdbcDriver>
+                <username>postgres</username>
+                <password>password</password>
+                <connectionUrl>jdbc:postgresql://localhost:5433/SHOPIZER</connectionUrl>
+                <schema>salesmanager</schema>
+                <hikari>
+                    <connectionTimeout>45000</connectionTimeout>
+                    <idleTimeout>60000</idleTimeout>
+                    <maxLifetime>180000</maxLifetime>
+                    <maximumPoolSize>50</maximumPoolSize>
+                    <minimumIdle>5</minimumIdle>
+                    <connectionInitSql>SELECT 1</connectionInitSql>
+                    <connectionTestQuery>SELECT 1</connectionTestQuery>
+                    <poolName>core-postgres-db-pool</poolName>
+                    <autoCommit>true</autoCommit>
+                </hikari>
+            </postgres>
+        </postgresIntegration>
+
+```
 
 # Create UI test-script
 
