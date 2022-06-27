@@ -323,10 +323,18 @@ On this page, we'll take a look at how easy it is:
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
+> После создания файла конфигурации, Edit Configuration в Test Runner
 
-После 
+![runner.png](https://github.com/Gibiscus/wiki/blob/main/runner.png)
 
 
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+> Укажите путь файлу с глобальными конфыигурациями
+
+![path_runner.png](https://github.com/Gibiscus/wiki/blob/main/path_runner.png)
+
+ 
+***
 
 
 # Create UI test-script
