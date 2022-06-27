@@ -329,7 +329,7 @@ On this page, we'll take a look at how easy it is:
 
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
-> Укажите путь файлу с глобальными конфыигурациями
+> Укажите путь файлу с глобальными конфигурациями
 
 ![path_runner.png](https://github.com/Gibiscus/wiki/blob/main/path_runner.png)
 
