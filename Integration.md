@@ -3,7 +3,7 @@
 
 
 
-## E2E Testing + CI/CD
+## COTT + CI/CD
 
 
 
