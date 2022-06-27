@@ -355,6 +355,29 @@ On this page, we'll take a look at how easy it is:
 
 Шаг:2
 
+> * Открыть папку `locators`
+
+> * Создать файл с названием `UI` страницы в формате: `registration.xml`
+
+> * Внутри файла созданного файла - открыть тег `<page>` - заполнить данные
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+
+![locatorst_xsd.png](https://github.com/Gibiscus/wiki/blob/main/locatorst_xsd.png)
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+> *  Открыть тег `<locators>` 
+
+> *  Создать необходимое количество локаторов 
+
+
+***
+
+
+Шаг:3
+
 > * Открыть созданный файл `scenario.xml`
 
 > * Открыть тег `<scenario>`
