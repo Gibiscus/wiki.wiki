@@ -434,7 +434,7 @@ On this page, we'll take a look at how easy it is:
 ## YouTube Instructions `UI`
 
 
-> Instructions for working with the UI test scenario
+> Instructions for working with the `UI` test scenario
 
 ```sh
 'To start, click on the running line'
@@ -547,7 +547,7 @@ On this page, we'll take a look at how easy it is:
 
 ## YouTube Instructions `API`
 
-> Instructions for working with the API test scenario
+> Instructions for working with the `API` test scenario
 
 ```sh
 'To start, click on the running line'
@@ -567,13 +567,36 @@ On this page, we'll take a look at how easy it is:
 
 
 
+# Merge test (UI/API)
+
+> Больше возможностей
+
+> UI & API в одном тестовом сценарии
+
+> Высокий уровень покрытия
+
+> Merge режим 
+
+
+
+## YouTube Instructions `Merge Test`
+
+> Instructions for working with the `Merge` test scenario
+
+```sh
+'To start, click on the running line'
+```
+
+***
+
+⤵️
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+instruction+API)](https://youtu.be/mrpf0fnWid0)
+
+⤴️
 
 
 
 
-
-
-
-# Mixed test (UI/REST)
 
  
