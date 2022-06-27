@@ -1,6 +1,7 @@
 
 # Oauth2 Authentication
 
+# Locators Plugin
 
 # Test Runner
 
