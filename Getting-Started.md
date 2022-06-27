@@ -388,6 +388,31 @@ On this page, we'll take a look at how easy it is:
 ![scenario get started.png](https://github.com/Gibiscus/wiki/blob/main/scenario%20get%20started.png)
 
 
+
+```xml
+ <description>
+```
+*  Описание тестовогосценария
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+```xml
+<name>
+```
+
+* Имя тестового сценария
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+
+```xml
+<tags>
+```
+
+* Указания тега, прописанного в global-config-file.xml
+
+
+
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
 
