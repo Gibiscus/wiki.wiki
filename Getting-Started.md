@@ -339,6 +339,30 @@ On this page, we'll take a look at how easy it is:
 
 # Create UI test-script
 
+Шаг:1
+
+> * Создать папку с названием тестового сценария внутри папки `scenarios`
+
+> * Внутри папки создать файл `scenario.xml`
+
+![scenarios.png](https://github.com/Gibiscus/wiki/blob/main/scenarios.png)
+
+
+***
+
+Шаг:2
+
+> * Открыть созданный файл `scenario.xml`
+
+> * Открыть тег `<scenario>`
+
+> * Заполнить список выпадающих тегов
+
+
+
+
+
+
 
 
 ## Run UI script
