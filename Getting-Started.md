@@ -374,6 +374,18 @@ On this page, we'll take a look at how easy it is:
 ![choseUItag.png](https://github.com/Gibiscus/wiki/blob/main/choseUItag.png)
 
 
+***
+
+⤵️
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+instruction)](https://youtu.be/6ihAN0WE1vo)
+
+⤴️
+
+
+
+***
+
 
 ## Run UI script
 
