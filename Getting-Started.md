@@ -58,7 +58,7 @@ On this page, we'll take a look at how easy it is:
    <runScenariosByTag enable="true">
        <tag name="positive_case" enable="true"/>
        <tag name="negative_case" enable="false"/>
-   </runScenariosByTag>-->
+   </runScenariosByTag>
 ```
 
 
@@ -238,11 +238,28 @@ On this page, we'll take a look at how easy it is:
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
-> Конфигурация нескольких API 
+> Сконфигурируйте нескольких API 
 
-> Конфигурация нескольких DB 
+> Сконфигурируйте нескольких DB 
 
-> Конфигурация сервисов 
+> Сконфигурируйте сервисов 
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+> * Примеры конфигураций
+
+
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+* APIsIntergration
+
+
+```xml
+        <apis>
+            <api alias="SHOPIZER" url="http://localhost:8080/"/>
+        </apis>
+```
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
@@ -272,6 +289,45 @@ On this page, we'll take a look at how easy it is:
         </postgresIntegration>
 
 ```
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+* SendgridIntegration
+
+```xml
+        <sendgridIntegration>
+            <sendgrid alias="email" enabled="true">
+                <apiUrl>http://localhost:8080/</apiUrl>
+                <apiKey>apiKey</apiKey>
+            </sendgrid>
+        </sendgridIntegration>
+```
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+* RedisIntegrations
+
+```xml
+        <redisIntegration>
+            <redis alias="redis" enabled="true">
+                <host>localhost</host>
+                <port>6379</port>
+            </redis>
+
+            <redis alias="redis_two" enabled="true">
+                <host>localhost</host>
+                <port>6360</port>
+            </redis>
+        </redisIntegration>
+```
+
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+
+После 
+
+
+
 
 # Create UI test-script
 
