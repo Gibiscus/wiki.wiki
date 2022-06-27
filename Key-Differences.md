@@ -1,8 +1,8 @@
-# Flexibility
 
+# Simple writing structure
 
 # Speed ​​of learning
 
-# Simple writing structure
+# Flexibility
 
 # Full test coverage
