@@ -392,7 +392,7 @@ On this page, we'll take a look at how easy it is:
 ```xml
  <description>
 ```
-*  Описание тестовогосценария
+*  Описание тестового сценария
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
@@ -409,11 +409,13 @@ On this page, we'll take a look at how easy it is:
 <tags>
 ```
 
-* Указания тега, прописанного в global-config-file.xml
+* Указания тега, прописанного в global-config-file.xml ( _Для запуска сценаряи по тегам_ )
 
 
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+⤵️⤵️⤵️
 
 
 
