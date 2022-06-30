@@ -35,7 +35,7 @@ In progress
   - 🔑 Custom authorization
   - 🔌 Ability to work with multiple databases and APIs using aliases
   - 📊 Reporting Tool
-  - 🔧 Unlimited Integrations.
+  - 🔧 Unlimited Integrations
 
 
 
