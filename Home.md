@@ -25,7 +25,7 @@ In this documentation, you will learn about:
 
 ⤵️
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+COTT+documentation/>)](https://github.com/Gibiscus/wiki/wiki/About-Cost-optimization-testing-tool)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+channel/>)](https://www.youtube.com/channel/UC5F7ZWCL-hzYz6Sr2zv2MQA)
 
 ⤴️
 
