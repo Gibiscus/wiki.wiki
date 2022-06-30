@@ -20,7 +20,7 @@ In this documentation, you will learn about:
 ***
 
 ```sh
-'To start, click on the running line'
+'To see how COTT works, click on the running line'
 ```
 
 ⤵️
