@@ -6,7 +6,7 @@
 <h3 align="center">Let's get to know each other better 🤝 </h3>
 
 ***
-
+  [How to quickly install COTT](https://github.com/Gibiscus/wiki/wiki/About-Cost-Optimization-Testing-Tool#installation "How to quickly install COTT")
 
 In this documentation, you will learn about:
 
