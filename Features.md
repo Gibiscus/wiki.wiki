@@ -1,7 +1,7 @@
 ![Jokes Card](https://readme-jokes.vercel.app/api)
 
 
-# Test Runner
+# Scenario Collecting
 
 # Run scenario by `<tag>`
 
