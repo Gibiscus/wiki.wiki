@@ -14,7 +14,9 @@
 * Не обязателен к проставлению
 
 ![activeTrue.png](https://github.com/Gibiscus/wiki/blob/main/activeTrue.png)
+
 ------------
+
 ```xml
 <active="false">
 ```
@@ -23,7 +25,9 @@
 *  Тестовый сценарий со статусом `<active="false">` - не будет запускаться при сборке
 
 ![activeFalseStatus.png](https://github.com/Gibiscus/wiki/blob/main/activeFalseStatus.png)
+
 ------------
+
 ```xml
 <onlyThis="true">
 ```
@@ -34,6 +38,7 @@
 ![onlyStatus.png](https://github.com/Gibiscus/wiki/blob/main/onlyStatus.png)
 
 ------------
+
 ```xml
 <variations="">
 ```
