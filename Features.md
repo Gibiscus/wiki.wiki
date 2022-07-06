@@ -8,6 +8,17 @@
 
 ```xml
 <active="true">
+<active="false">
+<onlyThis="true">
+<variations="name">
+```
+
+
+***
+
+
+```xml
+<active="true">
 ```
 * Статус активного сценария
 * Каждый новый созданный тестовый сценарий по дефолту имеет статус `active=""true"`
