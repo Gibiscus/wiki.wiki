@@ -35,7 +35,7 @@
 * Статус неактивного сценария
 *  Тестовый сценарий со статусом `<active="false">` - не будет запускаться при сборке
 
-![activeFalseStatus.png](https://github.com/Gibiscus/wiki/blob/main/activeFalseStatus.png)
+![activeFalse.png](https://github.com/Gibiscus/wiki/blob/main/activeFalse.png)
 
 ------------
 
@@ -46,7 +46,7 @@
 * При статусе сценария `<onlyThis="true">` - будет запускаться только данный сценарий вне зависимости от активности других тестовых сценариев
 * Имеется возможность назначать данный статус для нескольких тестовых сценариев, для выборочного запуска
 
-![onlyStatus.png](https://github.com/Gibiscus/wiki/blob/main/onlyStatus.png)
+![onlyThisTrue.png](https://github.com/Gibiscus/wiki/blob/main/onlyThisTrue.png)
 
 ------------
 
