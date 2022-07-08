@@ -442,6 +442,7 @@ An example of using the <ui> tag:
 >* clear
 >* closeSecondTab
 >* repeat
+>* hovers
 
 
 ***
