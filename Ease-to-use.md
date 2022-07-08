@@ -697,8 +697,6 @@ An example of using the <ui> tag:
 
 
 
-( —-- image structure —-- )
-
 
 
 ***
