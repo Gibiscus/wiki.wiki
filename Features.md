@@ -99,23 +99,21 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Run scenario by `<tag>`
+
+COTT - умеет запускать сценарии 
+
+
+
+
+
+
+
+
+
+
+
+
 
 # Oauth2 Authentication
 
