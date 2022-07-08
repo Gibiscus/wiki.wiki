@@ -770,10 +770,23 @@ An example of using the <ui> tag:
 
 ***
 
+```xml
+ <hovers>
+```
+
+Тег позволяющий раскрывать список `dropdown` находящийся внутри `hover` 
+```xml
+        <hovers comment="Open dropdown list with 'hover' function">
+            <hover comment="Open drop down 'Novels' tab" locatorId="locator.novels"/>
+        </hovers>
+```
+
+
 
 ***
 
 
+***
 
 # `Variations`
 
