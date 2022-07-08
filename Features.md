@@ -127,10 +127,20 @@ COTT - умеет запускать сценарии по уникальным 
 ![tagScenario.png](https://github.com/Gibiscus/wiki/blob/main/tagScenario.png)
 
 
+***
+
+> Где `<tags>` - указание тега, для тестового сценария
+
+
+```xml
+    <tags>
+        <tag>registrationFlow</tag>
+    </tags>
+```
 
 
 
-
+***
 
 
 
