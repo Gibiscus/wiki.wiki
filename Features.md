@@ -101,7 +101,30 @@
 
 # Run scenario by `<tag>`
 
-COTT - умеет запускать сценарии 
+COTT - умеет запускать сценарии по уникальным тегам, которые вы создаете и назначаете конкретному сценарию
+
+> * Данная функция очень полезна при работе с большими обьемами тестовых данных, так как использование запуска сценариев по тегам,  дает вам возможность разделять ваши тестовые сценарии на блоки, и легко переключаться между их запуском
+
+* Пример конфигурации:
+
+
+```xml
+    <runScenariosByTag enable="true">
+        <tag name="registrationFlow" enable="true"/>
+        <tag name="loginFlow" enable="false"/>
+        <tag name="createOrder" enable="true"/>
+    </runScenariosByTag>
+```
+
+> В данном примере, `<runScenariosByTag enable="true">` - означает, что фильтрация запуска по тегам включена, и готова выполнять запуск по указанным тегам
+
+> Все тестовые сценарии которые имеют тег registrationFlow & createOrder, при старте Scenario Runner - будут отданы на запуск
+
+
+* Присваивание тега тестовому сценарию:
+
+
+![tagScenario.png](https://github.com/Gibiscus/wiki/blob/main/tagScenario.png)
 
 
 
