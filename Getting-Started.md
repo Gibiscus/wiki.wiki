@@ -31,7 +31,7 @@ Step:2
 * Open a tag:
 
 ```xml
- <stopScenarioOnFailure>false</stopScenarioOnFailure> -  to manage ScenarioRunner during _exception_
+ <stopScenarioOnFailure>false</stopScenarioOnFailure> -  to manage ScenarioRunner during exception
 ```
 
 `true` (when running several or one test scenario, and an exception is detected in one of them, the starter will be stopped with an error output, in a specific scenario and at a specific step)
