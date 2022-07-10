@@ -344,19 +344,19 @@ Available types of locators:
 
 
 
-Для создания локаторов нужно:
+To create locators you need:
 
-* Создать файл с названием страницы или компонента (пример:loginPages.xml)
-* Внутри loginPages.xml открыть тег <locators
-* Дать уникальное имя  локатору элемента
-* Указать тип локатора ( id, xpath, class )
-* Положить контент внутрь выбранного типа локатора
-
-
+* To create a file with the name of the page or component (e.g:loginPages.xml)
+* Inside loginPages.xml open `<locators>` tag
+* To give a unique name to the locator’s element
+* To set a type of the locator ( id, xpath, class )
+* Place content in the selected locator
 
 
 
-Пример ( быстрое видео создания локатора ) Анимация
+
+
+Example ( быстрое видео создания локатора ) Animation
 
 
 
@@ -366,44 +366,47 @@ Available types of locators:
 ***
 
 
-Структура тега:
+Structure of the tag:
 
 ```xml
-<locator locatorId="firstName">   - Уникальное имя локатора
-      <id>register_account_first-name_input</id>   - Выбранный элемент взаимодействия
+<locator locatorId="firstName">   - a unique name of the locator
+      <id>register_account_first-name_input</id>   - selected value of interaction
  </locator>
 ```
 
-У вас возникает вопрос, каким образом происходит связь между локатором и тегами?
+Do you wonder how there is a connection between the locator and tags?
 
 
 
 
-Продемонстрируем связь локатора с помощью тега ```<click>```
+Let's demonstrate the locator connection using the tag ```<click>```
 
 
- Тег выполняющий команду ‘клик’ по выбранному элементу страницы
+ The tag that executes the ‘click’ command on the selected page element
+
 
 ```xml
-     <click comment = "Click on 'Login' button"  - Комментарий выполняемого действия
-        locatorId="locators.firstName"/>  - Путь к нужному элементу
+     <click comment = "Click on 'Login' button"  - a comment of the action performed
+        locatorId="locators.firstName"/>  - path to desired element
 ```
 
 
 
-> После значения `locatorId= ""` - Мы прокладываем путь к нужному нам локатору.
-Мы уже знаем что все созданные локаторы хранятся в папке под названием: locators, соответственно вводим имя нужной нам папки, и после используем уникальное имя локатора
-В нашем случае это: 
+> After the element `locatorId= ""` - we’re paving the way to the locator we need
+
+We already know that all created locators are stored in a folder called: locators, respectively, we enter the name of the folder we need, and then use the unique name of the locator
+
+In our case it is: 
 ```sh
 'firstName'
 ```
-Таким образом мы реализуем связь взаимодействия между локатором и тегами.
+This is exactly how we implement the interaction between the locator and tags.
 
 ***
 
 
 
-> Теперь ознакомимся со всеми тегами которые помогут вам качественно тестировать ПО.
+> Now let's learn more about all the tags that will help you test the software qualitatively.
 
 
 
@@ -464,26 +467,28 @@ An example of using the <ui> tag:
 ```
 
 
- Тег выполняющий команду ввода значения в выбранное поле
+ A tag that executes a command to enter a value in the selected field
+
 
 
 ```xml
  <input comment="Input first name" 
      `locatorId="ownerRegistration.firstName" 
- value="Mario"/>`   -  в value - находится значение ввода ‘Mario
+ value="Mario"/>`   -  в value -  in value there is the value of entering 'Mario'
+
 ```
 
 
-Также с помощью тега `<input>` ми имеем возможность вставить image файл нужного формата ( например добавить фото аккаунта )
+Also, using the  `<input>` tag, we have the opportunity to insert an image file of the desired format (for example, add an account photo)
 
-Для реализации данной функции, нужное изображение должно находится в одной папке с вашим тестовым сценарием, например в папке с названием _scenario_
+To implement this function, the desired image must be located in the same folder as your test scenario, for example, in a folder called _scenario_
 
 ```xml
 <input comment="Add profile photo" 
-     locatorId="userPhoto.addProfilePhotoButton" -  Выбранный элемент взаимодействия
-  value="file:Firmino.jpg"/>   -  Внутри value обозначаем что мы хотим вставить файл с помощью file: ,после вводим название файла (который находится в папке scenario )
+     locatorId="userPhoto.addProfilePhotoButton" -  selected element of interaction
+  value="file:Firmino.jpg"/>   -  Inside of `value` we’re indicating that we want to insert a file using `file:` , after that we enter the name of the file (which is located in the scenario folder)
 
-то есть Firmino.jpg.
+i.e. Firmino.jpg.
 ```
 
 
@@ -495,14 +500,14 @@ An example of using the <ui> tag:
  <DropDown>
 ```
 
-Тег взаимодействия с функцией ‘select’
+Tag of interaction with `select` function
 
-< Данный тег применяется для select and deselect function, с возможностью взаимодействия с мультиселектом
+< This tag is used for `select` and `deselect` function, with the ability to interact with multiselect
 
 
 1. Select One Value 
 
-> Выбирает одно значение из списка
+> Selects one value from the list
 
 ```xml
    <dropDown comment="Select 'Country'" locatorId="registration.country">
@@ -513,7 +518,8 @@ An example of using the <ui> tag:
 
 2. deSelect One Values
 
-> Сбрасывает одно значение из списка
+> Drops one value from the list
+
 
 ```xml
    <dropDown comment="Deselect 'Country'" locatorId="registration.country">
@@ -521,7 +527,7 @@ An example of using the <ui> tag:
         </dropDown>
 ```
 
-Параметр `by= ""` - предлагает выбор взаимодействия:
+Параметр `by= ""` - parameter offers a choice of interaction:
 * text
 * value
 * index
@@ -530,7 +536,7 @@ An example of using the <ui> tag:
 
 3. Deselect All Values
 
-> Сбрасывает все значения из списка
+> Drops all values from the list
 
 ```xml
 <dropDown comment="Deselect all values'" locatorId="registration.country">
@@ -548,12 +554,13 @@ An example of using the <ui> tag:
 ```xml
 <navigate>
 ```
-Тег позволяющий выполнять навигацию по страницам UI с помощью URL
-
-> Для использования вам нужно добавить только путь к нужной странице, так как по дефолту будет использоваться ваш базовый URL который указан в настройках конфигураций.
+A tag that allows you to navigate through UI pages using a `URL`
 
 
-Имеет 3 команды:
+> To use, you only need to add the path to the desired page, as by default your base URL will be used, which is specified in the configuration settings.
+
+
+It’s got 3 commands:
 
 * to
 * back
@@ -562,18 +569,18 @@ An example of using the <ui> tag:
 
  1.NavigateTo
 
-> Навигация на страницу указанную в path=""
+> Navigation to the page mentioned in path=""
 
 ```xml
  <navigate comment="Go to register account page" 
                   command="to" 
-                  path="/registerAccount"/>  - путь URL
+                  path="/registerAccount"/>  - path URL
 ```
 
 
 2. NavigateBack
 
-> Возврат на предыдущую страницу сценария
+> Return to the previous page of the scenario
 
 ```xml
 <navigate comment="Go to register account page"
@@ -583,7 +590,7 @@ An example of using the <ui> tag:
 
 3. NavigateReload
 
-> Перезагрузка актуальной страницы сценария
+> Reloading the current scenario page
 
 ```xml
 <navigate comment="Go to register account page"
@@ -598,23 +605,25 @@ An example of using the <ui> tag:
 <assert>
 ```
 
-Тег позволяющий подтвердить:
+The tag that allows you to confirm:
 
-Что выполненное ранее действие привело к нужному результату
-* Пример:
-> Вы использовали тег `<navigateBack>` - для возврата на предыдущую страницу.
+That the previous action led to the desired result
 
-Чтобы подтвердить выполнение данной функции, -  используется тег `<assert>`
+* Example:
+> You used the `<navigateBack>` - tag to return to the previous page
 
-В качестве подтверждения понадобится создать `locatorId` элемента нужной страницы и пробросить его в тег `<assert>`
+To confirm the execution of this function, the `<assert>` tag is used
+
+
+As a confirmation, you will need to create element’s `locatorId` of the needed page and forward it to the `<assert>` tag
 
 
 ```xml
  <assert comment="Verify that the transition to the previous page was successful" 
-       locatorId="billing.billingPositiveAssert"  - имя локатора элемента нужной страницы
-           attribute="id">    - выбор атрибута  ( id, class, xpath, html )
+       locatorId="billing.billingPositiveAssert"  - the name of element locator of the needed page
+           attribute="id">    - attribute choice ( id, class, xpath, html )
            <content>
-                   register_profile-photo_input    - сам элемент 
+                   register_profile-photo_input    - the element itself 
           </content>
   </assert>
 ```
@@ -626,7 +635,8 @@ An example of using the <ui> tag:
 ```xml
 <scrollTo>
 ```
-Тег позволяющий скроллить страницу по определенному элементу
+A tag that allows you to scroll the page to a specific element
+
 
 
 ```xml
@@ -670,7 +680,7 @@ An example of using the <ui> tag:
 <javascript>
 ```
 
-Тег вызывающий скрипт находящийся в папке 'javascript'
+The tag that calls the code that is in the folder 'javascript'
 
 ```xml
 <javascript comment="Apply javascript function" file="function.js"/>
@@ -690,17 +700,19 @@ An example of using the <ui> tag:
 ```
 
 
- Тег позволяющий запустить ‘сценарий внутри сценария’ ( часто используется для связки разных сценариев)
+ A tag that allows you to run a ‘scenario inside a scenario’ (often used to bundle different scenarios)
 
 
-> Реализовано с помощью передачи пути к сценарию, который находится в определенной папке
+> Implemented by passing the path to the scenario, which is located in a specific folder
 
-> Начало пути всегда начинается с папки scenarios, так как все папки с созданными сценариями должны хранится именно в данной папке
+
+> The beginning of the path always starts with the `scenarios` folder, since all folders with created scenarios must be stored in this folder
+
 
 
 ```xml
  <include comment="Add scenario for login to the system"
-       scenario="/nameOfScenarioFolderWithSlash"/> - Путь к папке сценария который нужно запустить
+       scenario="/nameOfScenarioFolderWithSlash"/> - a path to the scenario you need to launch
 ```
 
 
@@ -715,12 +727,13 @@ An example of using the <ui> tag:
 ```
 
 
-Тег позволяющий заморозить время прохождения сценария для выполнения определенной функции которая требует ожидания -  после выполнения,  сценарий будет работать в обычной темпе
+A tag that allows you to freeze the passage of the scenario to perform a certain function that requires a wait. Afterwards, the scenario will run at its normal pace
+
 
 
 ```xml
  <wait comment="Waiting for loading Dashboard page" 
-      time="1" unit="seconds"/>  - Имеется выбор: секунды или миллисекунды
+      time="1" unit="seconds"/>  - There is a choice: `seconds` or `milliseconds`
 ```
 
 
@@ -733,7 +746,7 @@ An example of using the <ui> tag:
 ```
 
 
- Тег позволяющий очистить введенные данные в полях
+ A tag that allows you to clear the entered data in the fields
 
 
 ```xml
@@ -749,7 +762,7 @@ An example of using the <ui> tag:
  <closeSecondTab>
 ```
 
-Тег позволяющий закрывать актуальную вкладку браузера
+A tag that allows you to close the current browser tab
 
 ```xml
  <closeSecondTab comment="Check if closing 'second tab' works correctly"/>
@@ -764,11 +777,13 @@ An example of using the <ui> tag:
 ```
 
 
-Тег позволяющий повторять любое действие которое используется в вышеуказанных тегах
+A tag that allows you to repeat any action used in the tags above
+
+> Used both inside and outside the `UI` tag
 
 
 ```xml
-   <repeat comment="Repeat action" times="5">  - количество повторений 
+   <repeat comment="Repeat action" times="5">  - the number of repetitions 
           <click comment="Click on 'Send button'"
             locatorId="locator.clickButton"/>
   </repeat>`
@@ -781,7 +796,7 @@ An example of using the <ui> tag:
  <hovers>
 ```
 
-Тег позволяющий раскрывать список `dropdown` находящийся внутри `hover` 
+A tag that allows you expand the list `dropdown` which supports the function `hover` 
 ```xml
         <hovers comment="Open dropdown list with 'hover' function">
             <hover comment="Open drop down 'Novels' tab" locatorId="locator.novels"/>
