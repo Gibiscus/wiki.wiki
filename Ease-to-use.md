@@ -813,23 +813,25 @@ A tag that allows you expand the list `dropdown` which supports the function `ho
 # `Variations`
 
 
-Что такое ‘variations’ в COTT? 
+What are ‘variations’ in COTT? 
 
-CSV - файл, который содержит составленные QA - данные для тестирования
-
-
->Variations - выполняют важную роль в написании UI автоматизированных тестов.
-Когда ваши QA - специалисты столкнутся с тестированием функциональности работы полей и селекторов, - с использованием ‘variations’ они смогут за короткое время подготовить необходимый набор данных, который будет находится в табличном виде внутри csv - файла, и с легкостью протестировать валидацию и основной функционал полей и селекторов.
+CSV is a file that contains compiled QA-data for testing
 
 
-* Variations — эффективны для проведения «Позитивного» и «Негативного» тестирование
+>Variations play an important role in writing UI automated tests.
+When your QA specialists are faced with testing the functionality of the fields and selectors, using 'variations' they will be able to prepare the necessary data set in a short time, which will be in a tabular form inside the csv file, and easily test the validation with the main functionality of the fields and selectors.
 
-* Данные очень часто упаковывают именно в таблицы, поэтому CSV-файлы очень просты и эффективны в использовании.
 
 
-Пример использования:
+* Variations are effective for `Positive` and `Negative` testing
 
-У нас есть форма регистрации нового пользователя, которая состоит из полей:
+
+* Data is often organized into tables, so CSV files are very easy and efficient to use
+
+
+Usage example:
+
+We have a new user registration form, which consists of the following fields:
 
 * First name
 * Last name
@@ -838,7 +840,8 @@ CSV - файл, который содержит составленные QA - д
 * Repat Password
 
 
-> Структура данного csv - файла будет иметь уникальные имена полей, с перебором значений под каждое из них.
+> The structure of this `csv-file` will have unique field names with enumeration of values for each of them.
+
 
 
 ***
@@ -852,16 +855,17 @@ CSV - файл, который содержит составленные QA - д
 
 
 
-Когда мы свяжем наш `csv` - файл со сценарием, - сценарий запустится 5 раз подряд, так как в таблица состоит из 5 столбцов с разными данными внутри. Каждый запуск сценария будет выполнять перебор всех значений которые находятся в данной файле.
-
->Для того чтобы протестировать функционал и валидацию каждого поля вручную, понадобилось бы немало времени на составление тестовой документации и проведения мануального тестирования,
-с помощью Variations - это займет намного меньше времени, а эффективность возрастет.
+When we link our `csv` file to the scenario, the scenario will be run 5 times in a row, since the table has 5 columns with different data inside. Each run of the scenario will iterate through all the values that are in this file.
 
 
-Составить такой csv - файл с данными для тестирования довольно просто, так как:
+>In order to test the functionality and validation of each field manually, it would take a lot of time to write test documentation and conduct manual testing, however the usage of Variations will take much less time, and the efficiency will increase too
 
-CSV-файл состоит из строк с данными и разделителей, которые обозначают границы столбцов.
-В одном таком файле, позитивном или негативном QA - специалисты смогут перебрать все возможные наборы значений, который помогут эффективно протестировать данный функционал.
+
+Creation of such csv file with data for testing is quite simple because:
+
+The CSV file consists of rows of data and delimiters that mark the boundaries of the columns.
+In one such positive or negative file, QA-specialists will be able to sort through all possible sets of values that will help to test this functionality more effectively.
+
 
 
 ***
@@ -877,39 +881,43 @@ To include variations in a script, add the value to the schema path 'variations=
 
 ![regfow.png](https://github.com/Gibiscus/wiki/blob/main/regfow.png)
 
-> registerN - имя вызываемого `csv` файла
+> registerN - the name of the brought out `csv` file
 
 
 ***
 
 
-Пример использования `variations` в сценарии
+Usage example of `variations` in a scenario
 
 
 ```xml
  <input comment="Input first name"
     locatorId="registerAccount.firstName" 
-     value="{{firstName}}"/>  в ‘value’ - использование variation
+     value="{{firstName}}"/>  the usage of variation in `value` 
 
 
  <input comment="Input lastname" 
     locatorId="registerAccount.lastName"
-     value="{{lastName}}"/>  - использование variations
+     value="{{lastName}}"/>  - the usage of variations
+
 
 
  <input comment="Input email" 
     locatorId="registerAccount.emailAddress"
-     value="{{emailAddress}}"/>   - использование variations
+     value="{{emailAddress}}"/>   - the usage of variations
+
 
 
  <input comment="Input password" 
     locatorId="registerAccount.password"
-     value="{{password}}"/>   - использование variations
+     value="{{password}}"/>   - the usage of variations
+
 
 
  <input comment="Repeat password" 
     locatorId="registerAccount.repeatPassword"
-     value="{{repPassword}}"/>   - использование variations
+     value="{{repPassword}}"/>   - the usage of variations
+
 ```
 
 
@@ -939,7 +947,7 @@ To include variations in a script, add the value to the schema path 'variations=
 <postgres>
 ```
 
-Теги взаимодействия с базой данных:
+Database interaction tags:
 
 ```xml
    <postgres comment="Get all user's from system" alias="shopDb" file="expected_1">
@@ -1213,9 +1221,9 @@ To include variations in a script, add the value to the schema path 'variations=
 
 # Multidatasets
 
-> COOT - имеет возможность выполнять накатку данных в базу данных, используя такие расширения как:
+> COOT has the ability to migrate data to the database using extensions such as:
 
-Все тестовые данные хранятся в папке `Dataset`
+All test data is stored in the `Data` folder
 
 >* `sql`
 >* `csv`
@@ -1238,7 +1246,8 @@ To include variations in a script, add the value to the schema path 'variations=
 <migrate>
 ```
 
-> *  Тег `migrate` взаимодействует со всеми существующими реляционными базами данных
+> *  Тег `migrate` tag interacts with all existing relational databases
+
 
 ```xml
     <migrate comment="Add data for database" alias="mySql">
@@ -1297,24 +1306,26 @@ To include variations in a script, add the value to the schema path 'variations=
 
 
 
-Переменная -  поименованная или адресуемая иным способом область памяти, которую можно использовать для доступа к данным.Переменная простыми словами — это хранилище данных. Сюда можно положить какое-то значение (например, число, строку или другой тип данных).
-В переменных хранятся определенные данные, которые можно впоследствии использовать в программе.
+A variable is a named or differently addressable area of ​​memory that can be used to access data. In simple words, a variable is a data store. You can put any value here (for example, a number, a line, or another data type).
+Variables store certain data that can later be used in the program.
 
 
-Переменная гибка:
 
-* в ней можно хранить информацию;
-* можно из неё извлекать информацию, что не повлияет на значение самой переменной;
-* в неё можно записать новые данные.
+Variable is flexible:
+
+* it can store information;
+* you can extract information from it, which will not affect the value of the variable itself;
+* New data can be written into it
 
 
- > Для того, чтобы создать переменную, необходимо ее объявить (зарезервировать ячейку памяти под определенные данные)
+ > In order to create a variable, you must declare it (i.e. reserve a memory cell for certain data)
 
 
 ### How to create a variable in COTT?
 
 
-> * Предположим, в нашем тестовом сценарии имеется шаг `<postgres>` когда мы обращаемся в базу данных для того чтобы отобразить данные из определенной таблицы и вытащить токен авторизации.
+> *  Let's say our test scenario has a `<postgres>` step where we access the database to display data from a specific table and retrieve an authorization token.
+
 
 
 ```xml
@@ -1325,30 +1336,31 @@ To include variations in a script, add the value to the schema path 'variations=
     </postgres>
 ```
 
-> * После выполнения данного запроса мы получим actual_file_1.json c ответом базы, и перенесем его в expected_1json
+> * After executing this request, we will get the `actual_1.json` file with the database response, and pass it to the `expected_1.json`
 
 
-Объявление переменной с излечением данных:
+Declaration of variable with data extraction:
 
 ```xml
      <var comment="Created token var" name="TOKEN"> 
-          <jpath>$.[0].content.[0].token</jpath> - внутренний тег с помощью которого мы извлекаем нужные нам данные из expected_file
+          <jpath>$.[0].content.[0].token</jpath> - an internal tag with which we extract the data we need from `expected_file`
      </var>
 ```
 
-> * `name="TOKEN"` - Имя обьявленной переменной
-`<jpath>$.[0].content.[0].token</jpath>` - способ извлечения данных из json (expected file)
+> * `name="TOKEN"` - the name of the declared variable
+`<jpath>$.[0].content.[0].token</jpath>` - a way to extract data from json (expected file)
 
 
 
- Пример передачи переменной в http - запросе
+ An example of passing the variable in an `http` request
+
 
 
 ```xml
 <http comment="Get user profile" alias="API">
         <get url="/api/v1/profile">
             <response code="200" file="expected_1.json"/>
-            <header name="Authorization" data="Bearer {{TOKEN}}"/> - использование переменной
+            <header name="Authorization" data="Bearer {{TOKEN}}"/> - variable usage
         </get>
    </http>
 ```
@@ -1364,30 +1376,31 @@ To include variations in a script, add the value to the schema path 'variations=
 
 ## Structure HTTP
 
-Структура `HTTP` запроса имеет в себе все основные возможности инструментов для тестирования API.
+The `HTTP` request structure has all the basic features of API testing tools
 
 
-HTTP в тестовом сценарии
+HTTP in a test scenario
+
 
 
 ```xml
-  <http comment="Check the ability login system" alias="API">  - описание действия + alias API
-      <post url="/api/v1/login"> - указание вида запроса + используемый эндпоинт
-        <response code="200" file="expected_1.json"/>  - код ответа + ожидаемый результат
+  <http comment="Check the ability login system" alias="API">  - action description + alias API
+      <post url="/api/v1/login"> - indication of the type of request + used endpoint
+        <response code="200" file="expected_1.json"/>  - response code + expected result
           <body> 
-                  <from file="request_1.json"/> - передача request body
+                  <from file="request_1.json"/> - transfer of the request body
           </body>
        </post>
    </http>
 
-   <var comment="Get JWT token from previous expected_file" - создание переменной
+   <var comment="Get JWT token from previous expected_file" - creating the variable
          name="profile"
          path="$.body.token"/>
 
    <http comment="Get user profile" alias="API">
         <get url="/api/v1/profile">
             <response code="200" file="expected_1.json"/>
-            <header name="Authorization" data="Bearer {{profile}}"/> - использование переменной
+            <header name="Authorization" data="Bearer {{profile}}"/> - variable usage
         </get>
    </http>
 
@@ -1473,14 +1486,16 @@ HTTP в тестовом сценарии
 
 ***
 
-После выполнения каждого HTTP - запроса, comparison генерирует actual_file в котором содержится ответ API в json формате с кодом ответа и данными.
+After executing each HTTP request, comparison generates an `actual_file` which contains the API response in `json` format with the response code and data
 
 
-> `actual_file` - генерируется для того чтобы QA - специалист на лету понимал как система отреагировала на данную проверку. Если актуальный результат устраивает QA, то все данные из actual_file - тестировщик переносит в файл под названием expected_file ( который стоит в структуре http - запроса как ожидаемый результат проверки, для того чтобы данный тест проходил успешно.
+> `actual_file` is generated in order for QA-specialist to understand how the system reacted to this check right away. If QA is satisfied with the actual result, then all the data from actual_file, QA transfers to a file called `expected_file` ( which is in the http-request structure as the expected result of the test, to pass this test successfully.
 
 
 
-HTTP - в COTT, дает возможность в считанные минуты провести смоук (и убедиться, что ничего важного не сломалось),проводить модульное и интеграционное тестирование,  выполнить одни и те же тесты с разнообразными наборами входных данных или быстро проделать какие-либо вспомогательные действия по созданию тестовых данных и ситуаций.
+
+HTTP in COTT allows you to perform smoke testing (and make sure that nothing important is broken), conduct unit and integration testing, run the same tests with various sets of input data, or quickly perform any supporting actions to create test data and situations.
+
 
 
 ***
