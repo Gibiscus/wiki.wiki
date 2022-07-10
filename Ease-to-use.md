@@ -1246,7 +1246,7 @@ All test data is stored in the `Data` folder
 <migrate>
 ```
 
-> *  Тег `migrate` tag interacts with all existing relational databases
+> *  `migrate` tag interacts with all existing relational databases
 
 
 ```xml
