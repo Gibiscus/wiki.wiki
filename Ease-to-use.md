@@ -1,22 +1,25 @@
 
 ***
 
-COTT — идеальный инструмент тестирования для менее опытных тестировщиков, которые хотят перейти от ручного к автоматизированному тестированию.
- Они могут начать создавать автоматизированные тесты в течение нескольких дней без знания языка программирования. Для написания тестового сценария, QA специалисту достаточно ознакомится со списком тегов (команд) - которые находятся под капотом фреймворка.
+COTT is the perfect testing tool for less experienced testers who want to switch from manual to automated testing.
+They can start creating automated tests within several days without knowing a programming language. To write a test scenario, a QA specialist just needs to get familiar with the list of tags (commands), which are under the hood of the framework.
 
 
-Для составления тестового сценария мы выбрали XML
+We chose XML to form the test scenario
 
 
-Язык не зависит от операционной системы и среды обработки. XML служит для представления неких данных в виде структуры, которую мы продолжаем разрабатывать для вас, чтобы QA - специалисты писали скрипты которые будут понятны абсолютно всем членам команды. 
+The language does not depend on the operating system and processing environment. XML serves to represent some data in the form of a structure, which we continue to develop for you, so that QA specialists could write scripts that will be understandable to all team members.
+ 
 
-Плюсы:
-* Легкость чтения, подача в простой форме;
-* Стандартный вид кодировки;
-* Возможность обмена данными между любыми платформами;
+Advantages:
+* Easy-to-read, simple form;
+* Standard coding type;
+* Ability to exchange data between any platforms;
 
-Структура каждого < тега > - имеет однообразный стандарт написания, за счет которого и визуализируется восприятие тестового сценария. 
-Также мы добавили обязательное поле описания к каждому шагу теста, чтобы поощрять не только разработку, но и поддержку теста. 
+The structure of each < tag > has a uniform writing standard, due to which the perception of the test scenario is visualized. 
+
+We have also added a mandatory description field to each test step to encourage not only test development but also its maintenance.
+
 
 
 ***
@@ -25,8 +28,9 @@ COTT — идеальный инструмент тестирования для
 
 
 # Structure COTT
-Для начала работы с COOT вам необходимо создать директорию с ресурсами вашего проекта. В которой будут находится основные папки вашей директории и global-config - file с глобальными настройками конфигураций вашего проекта.
-Так как COOT - требует наличие обязательных папок которые должны лежать в структуре ваших ресурсов. В данных папках  будут лежать данные для тестирования, и сами тестовые сценарии.
+To start working with COOT, you need to create a directory with your project's resources which will contain the main folders of your directory and `global-config` - file with global configuration settings for your project.
+As COOT requires the presence of mandatory folders that must be in the structure of your resources, these folders will contain the data for testing, and the test scenarios themselves.
+
 
 
 ***
@@ -35,7 +39,7 @@ COTT — идеальный инструмент тестирования для
 ## `Folder structure`
 
 ```sh
-'Обязательные папки':
+'Mandatory folders':
 ```
 
 |folderName   |Extension|
@@ -89,11 +93,11 @@ console.log(greeating)
 
 * `locators` - Folder where element locators are stored (For interaction with UI) 
 
-* Внутри папки locators должны быть такие папки как:
-* > `component` - Папка для хранения локаторов которые относятся к footer, header элементам страниц. (Рекомендуется разделять данные локаторы для структурированности и удобства использования)
+* Inside of locators folder there should be such folders as:
+* > `component` - a folder for storing locators that refers to the `footer`, `header` elements of the pages. (It is recommended to separate these locators for structuredness and ease of use)
 
-* > `pages` - Папка в которой храняться локаторы конкретной страницы
-* (В xml файл с локаторами, который находится в папке pages - имеется возможность вызывать нужный компонент footer и header с помощью тега:
+* > `pages` - a folder in which the locators of a particular page are stored
+* (In the xml file with locators, which is located in the pages folder, it is possible to request the desired footer and header component using the tag:
 `<include>`
 
 
@@ -106,14 +110,14 @@ console.log(greeating)
 ```
 
 
-Таким образом мы сможем передавать в сценарий локаторы которые находятся в папке component через xml файл pages
+This way we will be able to pass locators that are in the component folder to the scenarios through the xml file pages
 
 
 
 ***
 
 
-`patches` - Folder to store data for testing( датасеты в формате SQL)  
+`patches` - Folder to store data for testing( datasets in the SQL format)  
 
 ```sql
 INSERT INTO t_role (id, name, description, enabled)
@@ -127,7 +131,7 @@ VALUES (1, 'ADMIN', 'Owner company', true),
 
 ***
 
-`scenarios` - Folder for creating and storing test scripts
+`scenarios` - Folder for creating and storing test scenarios
 
 ```xml
 <scenario xmlns="http://www.knubisoft.com/e2e/testing/model/scenario">
@@ -166,18 +170,19 @@ rm -f ./shell-1.json
 
 
 
-`global-config.xml` - file в котором будут находится основные настройки конфигураций вашего проекта.
-Вы имеете возможность создавать несколько файлов конфигураций и разделять environment тестирования
+`global-config.xml` - is a file which will contain the main configuration settings of your project
+You have the ability to create multiple configuration files and divide the testing environment.
 
-Например:
+
+For example:
 * `global-config-local.xml`
 * `global-config-dev.xml`
 * `global.config.jenkins.xml`
 
-global-config.xml - XSD схема которого имеет опциональный набор тегов из коробки, что максимально упрощает процесс настройки конфигураций.
+global-config.xml - is a XSD schema of which has an optional set of tags out-of-the-box, which extremely simplifies the settings configuration process.
 
 
-Набор основных тегов для конфигурации global.config.xml:
+The set of basic tags for configuration global.config.xml:
 
 ```xml
 <stopScenarioOnFailure> 
@@ -189,7 +194,8 @@ global-config.xml - XSD схема которого имеет опционал�
 ***
 
 
-`<stopScenarioOnFailure>` - тег который контролирует прохождение ваших тестовых сценариев. 
+`<stopScenarioOnFailure>` - is a tag that controls the passage of your test scenarios. 
+ 
 
 
 ```xml
@@ -197,22 +203,22 @@ global-config.xml - XSD схема которого имеет опционал�
 ```
 
 
-Имеет флаг:
+Contains a flag:
 
-`true` ( при запуске нескольких или одного тестового сценария, и обнаружении exception в одном из, - стартер будет остановлен, с выводом ошибки, в конкретном сценарии, и на конкретном шаге )
+`true` ( when running several or one test scenario, and detecting an exception in one of them, the starter will be stopped with an error output in a specific scenario and at a specific step )
 
-`false` ( при запуске нескольких или одного тестового сценария, и обнаружении exception, стартер не будет остановлен, все сценарии и шаги будут выполняться до завершения работы стартера, с дальнейшим выводом exception для всех сценариев которые были пройдены, и получили exception.
+`false` ( when running several or one test scenario, and detecting an exception in one of them, the starter will not be stopped, all scenarios and steps will be executed until the starter finishes, with a further output of an exception for all scenarios that have been passed and received an exception.
 
 
 ***
 
 
-`<runScenariosByTag>` - позволяет иметь возможность реализовывать глобальный запуск тестовых сценариев по определенному тегу. Предназначен для разделения запуска тестовых сценариев.
+`<runScenariosByTag>` - allows you to be able to implement a global launch of test scenarios for a specific tag. It is designed to separate the launch of test scenarios.
 
 
-* _Создавайте свои filterTag для удобства использования_
+* _Create your own `filterTag` for your convenience_
 
-*  _Назначайте уникальный тег для каждого сценария_
+*  _ Set a unique tag for each scenario_
 
 
 ```xml
@@ -223,15 +229,16 @@ global-config.xml - XSD схема которого имеет опционал�
 ```
 
 
-При конфигурации `<runScenariosByTag>` - у вас имеется возможность создавать свой набор тегов, и давать им имена, которые будут использоваться для разделения, и запуска тестовых сценариев по тегу. 
+When configuring `<runScenariosByTag>` - you have the ability to create your own set of tags and give them names that will be used to separate and run test scenarios by tag. 
 
 
 ***
 
 
-`<ui>`  - предназначен для настройки конфигураций UI части
-При раскрытии данного тега, выпадает список внутренних тегов UI, которые необходимо заполнить для настройки конфигурации.
-Теги внутри UI:
+`<ui>`  -  is intended to set configurations of the UI part
+
+When this tag is opened, a list of internal UI tags appears that must be filled in, to set the configuration.
+Tags inside UI:
 
 ```xml
 <browserSettings>
@@ -266,11 +273,12 @@ global-config.xml - XSD схема которого имеет опционал�
 ***
 
 
-`<integrations> ` - предназначен для настройки интеграций с API, Database
+`<integrations> ` - is made to set up integrations with API, Database
 
 
 
-Внутри integration tag - имеется набор интеграций, которые идут из коробки:
+
+Inside of integration tag there is a set of integrations out-of-the-box:
 
 ```xml
 
@@ -302,11 +310,11 @@ global-config.xml - XSD схема которого имеет опционал�
 
 
 
-При выборе определенного тега, раскрывается список параметров, необходимых к заполнению для реализации интеграций.
+When you select a specific tag, a list of parameters that must be filled in to implement integrations, will be revealed
 
-За счет автоматизации данных тегов, вы сможете легко конфигурировать ваш global-config.xml - file, подставляя нужные значения для быстрого  начала работы с проектом.
+By automating these tags, you can easily configure your global-config.xml – file by substituting the necessary values for a quick start with the project
 
-После завершения установки, и формирования global-config.xml - file, - можно приступать к изучению используемых для тестирования тегов и написанию первого тестового сценария.
+After the installation is completed and the global-config.xml file is formed, you can start studying the tags used for testing and writing the first test scenario.
 
 
 
@@ -325,10 +333,10 @@ global-config.xml - XSD схема которого имеет опционал�
 ## Locators
 
 
-Прежде чем приступить к описанию тегов которые относятся к `UI` , необходимо знать как создать locator, и как происходит его связь со сценарием.
+Before describing the `UI` related tags, it is necessary to know how to create a locator and connect it to a scenario
 
 
-Доступные типы локаторов:
+Available types of locators:
 
 * id
 * class
