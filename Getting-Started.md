@@ -18,39 +18,39 @@ On this page, we'll take a look at how easy it is:
 ***
 #  Set up a global configuration file
 
-Шаг 1:
+Step:1
 
-* Указать дефолтный путь к XSD - схеме используя тег <globalTestConfiguration>
+* Indicate the default path to the XSD schema using the tag <globalTestConfiguration>
 
 
 ![global_config.png](https://github.com/Gibiscus/wiki/blob/main/global_config.png)
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
-Шаг:2
+Step:2
 
-* Раскрыть тег:
+* Open a tag:
 
 ```xml
- <stopScenarioOnFailure>false</stopScenarioOnFailure> - для управление ScenarioRunner при exception
+ <stopScenarioOnFailure>false</stopScenarioOnFailure> -  to manage ScenarioRunner during _exception_
 ```
 
-`true` ( при запуске нескольких или одного тестового сценария, и обнаружении exception в одном из, - стартер будет остановлен, с выводом ошибки, в конкретном сценарии, и на конкретном шаге )
+`true` (when running several or one test scenario, and an exception is detected in one of them, the starter will be stopped with an error output, in a specific scenario and at a specific step)
 
-`false` ( при запуске нескольких или одного тестового сценария, и обнаружении exception, стартер не будет остановлен, все сценарии и шаги будут выполняться до завершения работы стартера, с дальнейшим выводом exception для всех сценариев которые были пройдены, и получили exception.
+`false` (when running several or one test scenario, and an exception is detected, the starter will not be stopped, all the scenarios and steps will be executed until the starter finishes working, with a further output of an exception for all the scenarios that have been passed and received an exception)
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
-Шаг:3
+Step:3
 
-* Раскрыть тег: 
+* Open a tag: 
 
 ```xml
 <runScenariosByTag>
 ```
 
-Дать имена тегам, которые будут использованы для запуска сценариев по тегам
+Name the tags, which will be used to run tags’ scenarios
 
-*  Пример:
+*  Example:
 
 
 
@@ -62,56 +62,57 @@ On this page, we'll take a look at how easy it is:
 ```
 
 
-> Запуск сценария по тегам, не является обязательным требованием для пользователя. У вас есть возможность включать и выключать данную функцию используя `enable=""` |`true` or `false`|
+> Running the scenario by tags is not a mandatory requirement for the user. You have the ability to turn this feature on and off using `enable=""` |`true` or `false`|
 
-> При enable="false" - Scenario Runner будет работать в стандартном режиме
+> If enable="false" - Scenario Runner will work as usual
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
-Шаг:4
+Step:4
+
 
 ```xml
 <ui>
 ```
 
-* Раскрыть тег `<ui>` для настройки кроссбраузерности
+* Open `<ui>` tag to configure cross browser
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
-> Вы имеете возможность выбрать гибкую настройки конфигураций для одного и несколько типов браузеров индивидуально
+> You have the opportunity to choose flexible configuration settings for one or more types of browsers individually
 
-> Например сконфигурировать несколько версий и режимов запуска Crome Browser
+> For example, you can configure multiple versions and launch modes Chrome Browser
 
-> Количество конфигураций для браузеров не ограничено
+> The number of configurations for the browsers is unlimited
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
 
-Основные теги при раскрытии `<ui>` тега:
+Main tags for opening `<ui>` tag:
 
 
 ```xml
 <baseUrl>http//:locahost:8080</baseUrl>
 ```
 
-> * Внутри которого должен находится URL тестируемого сайта
+> * Inside of it, there should be the URL of the tested site
 
 
 ```xml
 <browserSettings>
 ```
-> *  Выполняет основные настройки кроссбраузерности
+> *  Performs basic cross browser settings
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
-Теги внутри `<browserSettings>`:
+Tags inside `<browserSettings>`:
 
 ```xml
 <takeScreenshotOfEachUiCommand> 
 ```
 
-> * Для включения и выключения режима работы скриншотов
+> * To enable or disable the screenshot mode
 
-> *  Имеет флаг `true` | `false`
+> *  Has `true` | `false` flags
 
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
@@ -121,7 +122,7 @@ On this page, we'll take a look at how easy it is:
 <webElementAutowait>
 ````
 
-> * Взаимодействует с тегами:
+> * Interacts with such tags as:
 
 > `click`
 
@@ -133,12 +134,12 @@ On this page, we'll take a look at how easy it is:
 
 > `navigate`
 
-> *  Предназначен для ожидания и получения элементов `<id>`, `<class>`, `<xpath>` из дерева
+> *  Designed to wait and get elements `<id>`, `<class>`, `<xpath>` from the tree
 
-> *  `<webElementAutowait>` - будет работать до тех пор пока не найдет нужный элемент страницы
+> *  `<webElementAutowait>` - will work until it finds the page element you needed
 
 
-Имеет параметр `seconds="5"` - для назначения времени ожидания
+Has a parameter `seconds="5"` - to assign a timeout
 
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
@@ -147,7 +148,7 @@ On this page, we'll take a look at how easy it is:
 <browsers>
 ```
 
-> Раскрывает настройки конфигураций браузеров:
+> Opens up browser configuration settings:
 
 > * chrome
 
@@ -163,7 +164,7 @@ On this page, we'll take a look at how easy it is:
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
 
-Структура конфигурация браузеров:
+The structure of browser configuration:
 
 
 * Chrome `Local` Browser
@@ -180,15 +181,15 @@ On this page, we'll take a look at how easy it is:
 ```
 
 
-> *  `maximizedBrowserWindow=""` - выбор размера окна браузера `true` | `false`
+> *  `maximizedBrowserWindow=""` - to select browser window size `true` | `false`
 
-> *  `headlessMode=""` - встроенный `option` режима запуска браузера `true` | `false`
+> *  `headlessMode=""` - is a built-in `option` browser startup mode `true` | `false`
 
-> *  `browserWindowSize="1920x1080"` - указание размера браузера при `maximizedBrowserWindow="false"`
+> *  `browserWindowSize="1920x1080"` - to set browser size with `maximizedBrowserWindow="false"`
 
-> *  `localBrowser driverVersion=""` - указание определенной локальной версии браузера
+> *  `localBrowser driverVersion=""` - to set a specific local browser version
 
-> *  `<chromeOptionsArguments>` - указание аргумента
+> *  `<chromeOptionsArguments>` - to set arguments
 
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
@@ -211,42 +212,42 @@ On this page, we'll take a look at how easy it is:
 ```
 
 
-> *  `<browserInDocker browserVersion=""` - выбор версии драйвера для запуска в `docker`
+> *  `<browserInDocker browserVersion=""` - to select a driver version to run in `docker`
 
-> *  `enableVNC=""` - позволяет подключаться к сеансу удаленного рабочего стола, просто вызывая метод `enableVnc()` докеризованного браузера. При использовании этой опции внутри используются две разные технологии:
+> *  `enableVNC=""` - allows you to connect to a remote desktop session by simply using the `enableVnc()` method of the dockerized browser When using this option, two different technologies are used internally:
 
-> * Virtual Network Computing (VNC), графическая система совместного использования рабочего стола. VNC-сервер запускается в контейнере браузера.
+> * Virtual Network Computing (VNC), is a desktop sharing graphic system, VNC-сервер he VNC server runs in a browser container.
 
-> * noVNC, веб-клиент VNC с открытым исходным кодом, использует собственный образ noVNC Docker для подключения через noVNC.
+> * noVNC is VNC web client with an open initial code that uses its own noVNC Docker image to connect via noVNC.
 
-> *  `<screenRecording enable=""` -  режим для записи прохода тестового сценария в `docker` имеет флаг `true` | `false` исп. при enableVNC="true" 
+> *  `<screenRecording enable=""` - is a mode for recording test scenarios that pass into `docker` has flag `true` | `false` when using enableVNC="true" 
 
-> *  `outputFolder=""` - указание определенной директории для хранения записи тестового сценария
+> *  `outputFolder=""` - to set a specific directory to store the test scenarios records
 
-> *  `<edgeOptionsArguments>` - указание аргумента
+> *  `<edgeOptionsArguments>` - to set arguments
 
 
 ***
 
-Шаг:5
+Step:5
 
 ```xml
 <integration>
 ```
 
-* Раскрыть тег `<integration>` для настройки интеграций
+* Open up `<integration>` to configure integrations
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
-> Сконфигурируйте нескольких API 
+> Configure several API 
 
-> Сконфигурируйте нескольких DB 
+> Configure several DB 
 
-> Сконфигурируйте сервисов 
+> Configure services 
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
-> * Примеры конфигураций
+> * Examples of the configurations
 
 
 
@@ -323,13 +324,13 @@ On this page, we'll take a look at how easy it is:
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
-> После создания файла конфигурации, Edit Configuration в Test Runner
+>  After creating the configuration file, Edit Configuration in Test Runner
 
 ![runner.png](https://github.com/Gibiscus/wiki/blob/main/runner.png)
 
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
-> Укажите путь файлу с глобальными конфигурациями
+> Specify the path of the file with global configurations
 
 ![path_runner.png](https://github.com/Gibiscus/wiki/blob/main/path_runner.png)
 
@@ -342,24 +343,24 @@ On this page, we'll take a look at how easy it is:
 
 # Create UI test-script
 
-Шаг:1
+Step:1
 
-> * Создать папку с названием тестового сценария внутри папки `scenarios`
+> * Create a folder with the name of the test scenario inside the `scenarios` folder
 
-> * Внутри папки создать файл `scenario.xml`
+> * Create a file `scenario.xml` inside of the folder
 
 ![scenarios.png](https://github.com/Gibiscus/wiki/blob/main/scenarios.png)
 
 
 ***
 
-Шаг:2
+Step:2
 
-> * Открыть папку `locators`
+> * Open `locators` folder
 
-> * Создать файл с названием `UI` страницы в формате: `registration.xml`
+> * Create a file called `UI` page in the format: `registration.xml`
 
-> * Внутри файла созданного файла - открыть тег `<page>` - заполнить данные
+> * Inside the created file - open the `<page>` tag - fill in the data
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
@@ -368,21 +369,21 @@ On this page, we'll take a look at how easy it is:
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
-> *  Открыть тег `<locators>` 
+> *  Open the tag `<locators>` 
 
-> *  Создать необходимое количество локаторов 
+> *  Create the necessary number of locators 
 
 
 ***
 
 
-Шаг:3
+Step:3
 
-> * Открыть созданный файл `scenario.xml`
+> * Open the created file `scenario.xml`
 
-> * Открыть тег `<scenario>`
+> * Open `<scenario>` tag
 
-> * Заполнить список выпадающих тегов
+> * Populate the list of dropdown tags
 
 
 ![scenario get started.png](https://github.com/Gibiscus/wiki/blob/main/scenario%20get%20started.png)
@@ -392,7 +393,7 @@ On this page, we'll take a look at how easy it is:
 ```xml
  <description>
 ```
-*  Описание тестового сценария
+*  A description of the tested scenario
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
@@ -400,7 +401,7 @@ On this page, we'll take a look at how easy it is:
 <name>
 ```
 
-* Имя тестового сценария
+* A name of the tested scenario
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
@@ -409,7 +410,7 @@ On this page, we'll take a look at how easy it is:
 <tags>
 ```
 
-* Указания тега, прописанного в global-config-file.xml ( _Для запуска сценаряи по тегам_ )
+* Setting the tag written in `global-config-file.xml` ( _To run the scenario by tags_ )
 
 
 
@@ -419,7 +420,7 @@ On this page, we'll take a look at how easy it is:
 
 
 
-> * Раскрыть `UI` tag в `scenario.xml` и приступить к написанию тестового сценария
+> * Open up `UI` tag in `scenario.xml` and start writing your tested scenario
 
 
 ![choseUItag.png](https://github.com/Gibiscus/wiki/blob/main/choseUItag.png)
@@ -455,15 +456,15 @@ On this page, we'll take a look at how easy it is:
 
 # Create REST - API script
 
-Шаги:
+Steps:
 
-> * Находясь в уже созданном сценарии, или в созданном новом:
+> * In an already created scenario or in a new one created:
 
-> * Убедится что UI тег закрыт, или отсутсвует
+> * Make sure that `UI` tag is closed or absent
 
-> * Открыть тег http
+> * Open `http` tag
 
-> * Выбрать метод запроса
+> * Select a request method
 
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
@@ -476,7 +477,7 @@ On this page, we'll take a look at how easy it is:
 
 ***
 
-> *  Указать `endpoint` и `response code`
+> *  Indicate `endpoint` and `response code`
 
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
@@ -490,11 +491,11 @@ On this page, we'll take a look at how easy it is:
 ***
 
 
-> * Создать пустой expected_file.json в папке сценария
+> * Create an empty `expected_file.json` in the scenario folder
 
-> * Указать expected_file.json в `http` запросе
+> * Indicate expected_file.json in `http` request
 
-* Номер expected_file - зависит от номера шага тестового сценария
+* The number of expected_file - depends on the number of the tested scenario’s step
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
@@ -508,9 +509,9 @@ On this page, we'll take a look at how easy it is:
 ***
 
 
-> *  Выбрать способ передачи тела запроса
+> *  Select a transfer type of the body of the request
 
-> *  Открыть тег `<body>`
+> *  Open `<body>` tag
 
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
@@ -522,14 +523,14 @@ On this page, we'll take a look at how easy it is:
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
 
-* Пример передачи тела запроса с помощью параметра `<from>` file
+* An example of transferring the body of the request using `<from>` file parameter
 
 
-> * Создать `request_file.json` для передачи тела запроса ( в папке сценария )
+> * Create `request_file.json` to transfer the body of the request (in the scenario folder)
 
-> * Положить тело запроса в созданный request_file.json
+> * Put the body of the request into created `request_file.json`
 
-> * Указать имя request_file.json - внутри `<from file=""/>`
+> * Set a name request_file.json - inside of `<from file=""/>`
 
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
@@ -569,13 +570,13 @@ On this page, we'll take a look at how easy it is:
 
 # Merge test (UI/API)
 
-> Больше возможностей
+> More possibilities
 
-> UI & API в одном тестовом сценарии
+> UI & API in one tested scenario
 
-> Высокий уровень покрытия
+> High coverage level
 
-> Merge режим 
+> Merge mode 
 
 
 
