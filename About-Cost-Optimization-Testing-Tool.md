@@ -5,10 +5,12 @@
 
 _Cost Optimization Testing tool_:
 ***
- Доступный и функционально неограниченный фреймворк для разработки автоматизированных тестов, который легко интегрируется с инструментами CI/CD разработки, и умеет в рамках одного тестового сценария тестировать UI / REST - API с возможностью взаимодействия с несколькими базами данных и API.
+An accessible and functionally unlimited framework for developing automated tests, which is easily integrated with CI/CD development tools, and can test UI / REST - API within one test scenario with the ability to interact with multiple databases and API.
 
 
-Мы разрабатываем продукт - который будет максимально покрывать ваши потребности, работая с проектами любых сложностей. Ни для кого ни секрет что качественное ПО - это продукт который максимально покрыт тестированием.  С помощью нашего тестового фреймворка для `<end2end>` - тестирования, вы продвинетесь еще на несколько шагов вперед к разработке совершенного ПО.
+
+We are developing a product that will fully cover your needs, working with projects of any complexity. It is no secret that high-quality software is a product, which has a complete testing coverage. Our test framework for `<end2end>` - testing, will bring you a bit closer to developing a perfect software.
+
 
 
 
@@ -29,7 +31,7 @@ In progress
 
 
   - 🌎 High level of cross-browser 
-  - 📷 Take screenshots and other artifacts on exeptions
+  - 📷 Screenshot errors fixation of a tested scenario
   - 📦 Consistent and clear tag structure out of the box
   - 🔀 UI/API testing, within one test scenario
   - 🔑 Custom authorization
@@ -45,7 +47,8 @@ In progress
 ### ```Cross Browser```
 
 
-COTT - может запускать тестовые скрипты в таких браузерах как:
+COTT can launch testing scripts in such browsers as:
+
 
 * Google Chrome
 * Firefox
@@ -54,18 +57,18 @@ COTT - может запускать тестовые скрипты в таки
 * Opera
 
 
-Тестировать кросс-браузерность с COTT легко:
+Cross Browser Testing with COTT is easy:
 
 
-> * Удобная конфигурация кросс-браузернности
-> * Запуск в 3 режимах ( Local, Remote, Docker ) 
-> * Возможность <screenRecording> in Docker
-> * Гибкость конфигурации каждого браузера
-> * Версионность
-> * Поддержка `capabilities` and `options`
+> * Convenient cross browser configuration
+> * Launched in 3 modes ( Local, Remote, Docker ) 
+> * `<screenRecording>` ability in Docker
+> * Configuration flexibility of each browser
+> * Versioning
+> * Maintaining `capabilities` and `options
 
 
-Структура настройки коннфигураций браузеров:
+Browser settings configuration structure:
 
 ```xml
     <ui enabled="true">
@@ -109,7 +112,7 @@ COTT - может запускать тестовые скрипты в таки
 ```
 
 
-> Вышеперечисленное позволяет выполнять гибкий запуск тестовых сценариев, без наличия локальных браузеров
+> Everything listed above allows you to run test scenarios flexibly without local browsers
 
 
 
@@ -121,14 +124,14 @@ COTT - может запускать тестовые скрипты в таки
 
 
 ### ```Screenshots```
-В файле с глобальными конфигурациями имеется тег под названием `<takeScreenshotOfEachUiCommand>` - функция которая фиксирует каждый шаг выполнения UI сценария. 
+There is a tag in the global configuration file called `<takeScreenshotOfEachUiCommand>` - which is a function that captures each step of UI scenario execution
 
-Плюсы:
+Advantages:
 
-* Фиксация скриншотов без запуска браузера
-* Фиксация скриншотов в докере
-* Автоматическая генерация в папку сценария
-* Захват exeptions
+* Capturing screenshots without launching a browser
+* Capturing screenshots in docker
+* Automatic generation in scenario folder
+* Capturing exceptions
 
 ➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖
 
@@ -138,7 +141,7 @@ COTT - может запускать тестовые скрипты в таки
 
 
 
-Так же данная функция легко позволяет просмотреть шаг сценария на котором произошла ошибка, так как <screenshotsLogging> делает фиксацию exception. Таким образом мы имеем возможность визуально мониторить причину ошибки сценария, запуская сценарий в разных опциях браузеров.
+This function also makes it easy to view the scenario step at which an error occurred as `<screenshotsLogging>` captures an exception. Thus, we are able to visually monitor the cause of the scenario error by running the scenario in different browser options
 
 
 ***
@@ -149,8 +152,7 @@ COTT - может запускать тестовые скрипты в таки
 ### `Consistent and clear tag structure out of the box`
 
 
-COOT имеет простой для восприятия и функциональный набор тегов имеющих однообразную структуру, что позволяет быстро овладеть навыками написания автоматизированного тестового сценария.
-
+COOT has an easy to understand and functional set of tags with a uniform structure, which allows you to quickly master the skills of writing an automated test scenario
 
 
 ***
@@ -219,13 +221,14 @@ To compose a test scenario, you only need to set the necessary values ​​​�
 ### `UI/API testing, within one test scenario`
 
 
-Одна из основных фичей COTT - является то, что в рамках одного тестового сценария удобной структуры и легких для восприятия скриптов,  мы можем одновременно тестировать как `UI`, так и производить `REST - API` - тестирование с использованием разнообразных подходов к тестированию таких как Data Driven Testing, Behavior Driven Development, Test Driven Development и другие, обращаться в базу данных и объявлять переменные.
+One of the main features of COTT is that within one test scenario with a convenient structure and easy-to-read scripts, we can simultaneously test both `UI` and perform `REST - API` - testing using a variety of approaches such as Data Driven Testing, Behavior Driven Development, Test Driven Development and others. We can also easily access the database and declare variables.
+
 
 ```sh
-"Одним словом производить end2end тестирование ПО"
+"Basically, perform end2end software testing:"
 ```
 
-Плюсы end2end - тестирования:
+Advantages of end2end testing:
 
 * Coverage of all levels of the system
 * Regression
@@ -282,11 +285,11 @@ In progress
 
 ### `Ability to work with multiple databases and APIs using aliases`
 
-При настройке конфигурационного файла - для каждого тега интеграции в структуре есть обязательный и уникальный параметр alias - с помощью которого происходит взаимодействие с базами данных и API в рамках тестового сценария. 
-Каждый сервис имеет флаг: `true` & `false` 
+When setting up a configuration file, for each integration tag in the structure there is a mandatory and unique alias parameter, with the help of which we get interaction with databases and APIs within the test scenario.  
+Each service has a flag: `true` & `false` 
 
 
-* Сконфигурируйте нужные сервисы и легко переключайтесь между ними 
+* Configure the services you need and easily switch between them 
 
 
 > Database Integrations
@@ -341,11 +344,11 @@ In progress
 
 ### `Unlimited Integrations`
 
-COOT - поддерживает набор интеграций из коробки, которые вы сможете использовать для настройки конфигураций вашего проекта — если для тестирования вашего ПО нужна определенная интеграция, - добавить и использовать ее в дальнейшем не составит труда.
-Как вы можете предположить, мы можем автоматизировать тестирование для заданной структуры проекта.
+COOT supports a set of integrations out-of-the-box that you can use to configure your project. If you need a certain integration to test your software, it will not be difficult to add and use it in the future.
+As you can imagine, we can automate the testing for a given project structure.
 
 ```sh
-"Интеграции из коробки:"
+"Out-of-the-Box Integrations:"
 ```
 
 
