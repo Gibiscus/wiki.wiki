@@ -198,6 +198,22 @@ Dashboard Server Report
 
 
 
+***
+
+
+
+
+* Full stackTrace
+
+
+
+![stackTraceServer.png](https://github.com/Gibiscus/wiki/blob/main/stackTraceServer.png)
+
+
+
+
+
+***
 
 
 
