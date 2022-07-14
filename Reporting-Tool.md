@@ -60,7 +60,6 @@ Peculiarities:
 3. Откройте папку `report`
 4. Откройте сгенерированный репорт в предложенном браузере: 
 
-➖➖➖➖➖➖➖➖➖➖
 
 ![browserReport.png](https://github.com/Gibiscus/wiki/blob/main/browserReport.png)
 
