@@ -68,10 +68,46 @@ Peculiarities:
 ![htmlDashboard.png](https://github.com/Gibiscus/wiki/blob/main/htmlDashboard.png)
 
 
+***
+
+* The report dashboard contains all the necessary information about the tests passed
+
+> Количество запущенных тестов
+
+> Время, дата запуска
+
+> Результаты пройденных тестов
+
+> Количество пройдены/не пройденных степов
+
+> Log events
+
+> Timeline
+
+> Tags
+
+
+***
+
+
+* Detailed report Exception
+
+> * Исключения по каждому степу тестового сценария
+
+
+![htmlStep.png](https://github.com/Gibiscus/wiki/blob/main/htmlStep.png)
 
 
 
 
+
+
+
+
+
+***
+
+### Генерация репорта на сервере
 
 
 
