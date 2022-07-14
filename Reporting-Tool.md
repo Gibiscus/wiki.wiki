@@ -186,6 +186,15 @@ Dashboard Server Report
 
 
 
+***
+
+
+Возможность просмотра скриншота каждого `UI` степа
+
+
+
+
+![screenServerReport.png](https://github.com/Gibiscus/wiki/blob/main/screenServerReport.png)
 
 
 
