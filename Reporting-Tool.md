@@ -100,6 +100,14 @@ Peculiarities:
 
 
 
+***
+
+
+*  Возможность детального просмотра каждого шага тестового сценария
+
+
+
+![detailHtmlStep.png](https://github.com/Gibiscus/wiki/blob/main/detailHtmlStep.png)
 
 
 
