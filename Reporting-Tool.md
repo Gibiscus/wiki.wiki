@@ -165,6 +165,20 @@ Dashboard Server Report
 
 
 
+
+* Отображение всех запусков:
+
+
+
+
+
+![allRunServer.png](https://github.com/Gibiscus/wiki/blob/main/allRunServer.png)
+
+
+
+
+
+
 * Возможность просмотра каждого шага тестового сценария
 
 
