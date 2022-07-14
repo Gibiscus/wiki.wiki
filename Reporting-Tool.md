@@ -103,6 +103,8 @@ Peculiarities:
 
 
 
+***
+
 
 ***
 
@@ -115,6 +117,8 @@ Peculiarities:
 ![detailHtmlStep.png](https://github.com/Gibiscus/wiki/blob/main/detailHtmlStep.png)
 
 
+
+***
 
 ***
 
@@ -175,6 +179,8 @@ Dashboard Server Report
 ![allRunServer.png](https://github.com/Gibiscus/wiki/blob/main/allRunServer.png)
 
 
+
+***
 
 
 
