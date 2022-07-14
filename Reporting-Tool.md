@@ -35,19 +35,37 @@ Peculiarities:
 * Локально
 * На Сервере
 
-* Для настройки конфигураций Reporting Tool:
-> Сконфигурируйте `<report>` в global.config.file
+Для настройки конфигураций Reporting Tool:
+> * Сконфигурируйте `<report>` в global.config.file
 
 
 ![reportConf.png](https://github.com/Gibiscus/wiki/blob/main/reportConf.png)
 
 
+> * `<extentReports projectName=`""> - Указание имени проекта
+> * `<htmlReportGenerator enable=""/>` - Включение/Выключение - локального `htmp` - репорта ( true | false )
+> * `<klovServerReportGenerator enable="">` - Включение/Выключение - репорта на сервере ( true | false )
+> * ` <mongoDB host="localhost" port="27017"/>` - передача вашего `host` и `port` для генерации репорта на сервере
+> * `<klovServer url="http://localhost:1010"/> ` - указание `url` серввера
+
 
 
 ### Локальная генерация репорта
 
+1. Для запуска локального `html` -  репорта, убеддитесь что `<htmlReportGenerator enable="true"/>`
+2. Запустите ваши тесовые сценарии
+3. Откройте папку `report`
+4. Откройте сгенерированный репорт в предложенном браузере: 
+
+![browserReport.png](https://github.com/Gibiscus/wiki/blob/main/browserReport.png)
 
 
+
+
+* Dashboard `html` - Report 📈
+
+
+![htmlDashboard.png](https://github.com/Gibiscus/wiki/blob/main/htmlDashboard.png)
 
 
 
