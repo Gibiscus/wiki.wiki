@@ -28,3 +28,32 @@ Peculiarities:
 ***
 
 
+## Using the Reporting Tool locally and on the server
+
+ COTT дает вам возможность просматривать статистику прохождения ваших тестовых сценариев:
+
+* Локально
+* На Сервере
+
+* Для настройки конфигураций Reporting Tool:
+> Сконфигурируйте `<report>` в global.config.file
+
+
+![reportConf.png](https://github.com/Gibiscus/wiki/blob/main/reportConf.png)
+
+
+
+
+### Локальная генерация репорта
+
+
+
+
+
+
+
+
+
+
+
+
