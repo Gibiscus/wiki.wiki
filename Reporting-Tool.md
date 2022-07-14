@@ -49,6 +49,8 @@ Peculiarities:
 > * `<klovServer url="http://localhost:1010"/> ` - указание `url` серввера
 
 
+***
+
 
 ### Локальная генерация репорта
 
