@@ -72,6 +72,8 @@ Peculiarities:
 
 ***
 
+На странице дашборда имеется информация о:
+
 * The report dashboard contains all the necessary information about the tests passed
 
 > Количество запущенных тестов
@@ -139,6 +141,47 @@ Dashboard Server Report
 
 
 ![dashboardServerReport.png](https://github.com/Gibiscus/wiki/blob/main/dashboardServerReport.png)
+
+
+***
+
+На странице дашборда имеется информация о:
+
+> Общем количестве запусков
+
+> Результат последнего запуска
+
+> Количество пройденных тестов
+
+> Количество не пройденных тестов
+
+> A general overview of your launches in the form of a graph
+
+> Performance graph
+
+> Возможность отсортировать все запуски
+
+> Возможность поиска определенного тестового сцеенария
+
+
+
+* Возможность просмотра каждого шага тестового сценария
+
+
+![StepServerReport.png](https://github.com/Gibiscus/wiki/blob/main/StepServerReport.png)
+
+
+
+
+
+***
+
+* Детальное отображение с использованием функционала 'Comparison'
+
+
+
+![comparisonServer.png](https://github.com/Gibiscus/wiki/blob/main/comparisonServer.png) 
+
 
 
 
