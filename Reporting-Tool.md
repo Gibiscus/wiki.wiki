@@ -52,7 +52,7 @@ Peculiarities:
 ***
 
 
-### Локальная генерация репорта
+### Local report generation
 
 1. Для запуска локального `html` -  репорта, убеддитесь что `<htmlReportGenerator enable="true"/>`
 2. Запустите ваши тесовые сценарии
@@ -126,12 +126,12 @@ Peculiarities:
 
 ***
 
-### Генерация репорта на сервере
+### Report generation on the server
 
 * > Для генерации репорта на сервере, у вас должен быть создан и сконфигурирован docer-compose-report.file
 
 
-* Запуск репорта
+* Launching a report
 
 
 1. Для запуска репорта на сервере -   убедитесь что ` <klovServerReportGenerator enable="true">`
