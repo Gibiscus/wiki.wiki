@@ -309,7 +309,7 @@ COTT - имеет информативные и удобные для чтени
 
 ⤵️
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+logs)](https://youtu.be/DIubRYimKUQ)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+demonstration)](https://youtu.be/DIubRYimKUQ)
 
 ⤴️
 
