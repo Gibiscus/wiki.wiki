@@ -20,11 +20,9 @@ Peculiarities:
 
 ⤵️
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+channel/>)]
-(https://youtu.be/qJ8di220Ytk)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+channel/>)](https://youtu.be/qJ8di220Ytk)
 
 ⤴️
-
 
 
 ***
