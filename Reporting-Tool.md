@@ -112,11 +112,38 @@ Peculiarities:
 
 
 
+***
+
 
 
 ***
 
 ### Генерация репорта на сервере
+
+* > Для генерации репорта на сервере, у вас должен быть создан и сконфигурирован docer-compose-report.file
+
+
+* Запуск репорта
+
+
+1. Для запуска репорта на сервере -   убедитесь что ` <klovServerReportGenerator enable="true">`
+2. Запустите ваш docker-compose-report.file
+3. Перейдите на указанный `host` в global.config.file - внутри тега `<klovServer url="http://localhost:1010"/>`
+4. Запустите тестовые сценарии
+
+
+Dashboard Server Report
+
+
+
+![dashboardServerReport.png](https://github.com/Gibiscus/wiki/blob/main/dashboardServerReport.png)
+
+
+
+
+
+
+
 
 
 
