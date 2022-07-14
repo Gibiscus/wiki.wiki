@@ -38,7 +38,7 @@ Peculiarities:
 Для настройки конфигураций Reporting Tool:
 > * Сконфигурируйте `<report>` в global.config.file
 
-------------
+➖➖➖➖➖➖➖➖➖➖
 
 ![reportConf.png](https://github.com/Gibiscus/wiki/blob/main/reportConf.png)
 
@@ -60,7 +60,7 @@ Peculiarities:
 3. Откройте папку `report`
 4. Откройте сгенерированный репорт в предложенном браузере: 
 
-------------
+➖➖➖➖➖➖➖➖➖➖
 
 ![browserReport.png](https://github.com/Gibiscus/wiki/blob/main/browserReport.png)
 
@@ -69,7 +69,7 @@ Peculiarities:
 
 * Dashboard `html` - Report 📈
 
-------------
+➖➖➖➖➖➖➖➖➖➖
 
 ![htmlDashboard.png](https://github.com/Gibiscus/wiki/blob/main/htmlDashboard.png)
 
@@ -102,7 +102,7 @@ Peculiarities:
 
 > * Исключения по каждому степу тестового сценария
 
-------------
+➖➖➖➖➖➖➖➖➖➖
 
 ![htmlStep.png](https://github.com/Gibiscus/wiki/blob/main/htmlStep.png)
 
@@ -117,7 +117,7 @@ Peculiarities:
 *  Возможность детального просмотра каждого шага тестового сценария
 *  Открытие скриншота каждого UI степа 
 
-------------
+➖➖➖➖➖➖➖➖➖➖
 
 ![detailHtmlStep.png](https://github.com/Gibiscus/wiki/blob/main/detailHtmlStep.png)
 
@@ -147,7 +147,7 @@ Peculiarities:
 
 Dashboard Server Report
 
-------------
+➖➖➖➖➖➖➖➖➖➖
 
 ![dashboardServerReport.png](https://github.com/Gibiscus/wiki/blob/main/dashboardServerReport.png)
 
@@ -178,7 +178,7 @@ Dashboard Server Report
 * Отображение всех запусков:
 
 
-------------
+➖➖➖➖➖➖➖➖➖➖
 
 
 ![allRunServer.png](https://github.com/Gibiscus/wiki/blob/main/allRunServer.png)
@@ -190,7 +190,8 @@ Dashboard Server Report
 
 * Возможность просмотра каждого шага тестового сценария
 
-------------
+➖➖➖➖➖➖➖➖➖➖
+
 ![StepServerReport.png](https://github.com/Gibiscus/wiki/blob/main/StepServerReport.png)
 
 
@@ -201,7 +202,7 @@ Dashboard Server Report
 
 * Детальное отображение с использованием функционала 'Comparison'
 
-------------
+➖➖➖➖➖➖➖➖➖➖
 
 ![comparisonServer.png](https://github.com/Gibiscus/wiki/blob/main/comparisonServer.png) 
 
@@ -213,7 +214,7 @@ Dashboard Server Report
 
 Возможность просмотра скриншота каждого `UI` степа
 
-------------
+➖➖➖➖➖➖➖➖➖➖
 
 
 ![screenServerReport.png](https://github.com/Gibiscus/wiki/blob/main/screenServerReport.png)
@@ -225,7 +226,7 @@ Dashboard Server Report
 
 * Full stackTrace
 
-------------
+➖➖➖➖➖➖➖➖➖➖
 
 ![stackTraceServer.png](https://github.com/Gibiscus/wiki/blob/main/stackTraceServer.png)
 
