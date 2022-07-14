@@ -294,9 +294,24 @@ COTT - имеет информативные и удобные для чтени
 > * Execution time - уникальное значение для каждого тега, которое выводит время выполнения каждой команды
 
 
+***
+
+
+* Demonstration of the logs
+
+> Go and find out more
+
+```sh
+'To start, click on the running line'
+```
 
 ***
 
+⤵️
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+logs)](https://youtu.be/DIubRYimKUQ)
+
+⤴️
 
 
 
