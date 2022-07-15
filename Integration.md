@@ -77,7 +77,7 @@ COOT supports a set of integrations out-of-the-box that you can use to configure
 
 
 
-
+[More about integrations - Click here](https://github.com/Gibiscus/wiki/wiki/Ease-to-use#database-tags)
 
 
 
