@@ -351,7 +351,7 @@ Features of reports:
 
 
 
-gif report
+![report (1) (1).gif](https://github.com/Gibiscus/wiki/blob/main/report%20(1)%20(1).gif)
 
 
 
