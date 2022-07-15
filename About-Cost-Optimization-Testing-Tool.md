@@ -335,9 +335,9 @@ Each service has a flag: `true` & `false`
 
 ### `Reporting Tool`
 
-COOT - имеет возможность генерировать репорты как локально, так и на сервере
+COOT - has the ability to generate reports both locally and on the server
 
-Особенности репортов:
+Features of reports:
 
 > * Convenient dashboard with graphs of the results of passing test scenarios
 
