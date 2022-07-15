@@ -49,6 +49,35 @@ Jenkins
 
 
 
+## Integrations out of the box
+
+COOT supports a set of integrations out-of-the-box that you can use to configure your project. If you need a certain integration to test your software, it will not be difficult to add and use it in the future. As you can imagine, we can automate the testing for a given project structure.
+
+
+```sh
+"Out-of-the-Box Integrations:"
+```
+
+
+
+
+> Integrations
+* Clickhouse
+* DynamoDB
+* Elasticsearch
+* Kafka
+* MongoDB
+* MySQL
+* Oracle
+* Postgres
+* RabbitMQ
+* Redis
+* AWS (S3, SES, SQS)
+* Sendgrid
+
+
+
+
 
 
 
