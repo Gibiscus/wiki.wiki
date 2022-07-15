@@ -335,7 +335,24 @@ Each service has a flag: `true` & `false`
 
 ### `Reporting Tool`
 
-In progress
+COOT - имеет возможность генерировать репорты как локально, так и на сервере
+
+Особенности репортов:
+
+> * Convenient dashboard with graphs of the results of passing test scenarios
+
+> * Step-by-step analysis of each step of the test script
+
+> * Access to view screenshots of each step
+
+> * Full stacktrace of each step
+
+> * Availability for the entire development team
+
+
+
+gif report
+
 
 
 ***
