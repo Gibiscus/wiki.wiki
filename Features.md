@@ -2,7 +2,7 @@
 
 # Scenario Collecting
 
-* Каждый тестовый сценарий имеет свой статус, который обрабатывается при сборке, для запуска тестовых сценариев 
+* Each test scenario has its own status, which is processed during assembly to run test scenarios 
 
 ## Scenario statuses:
 
@@ -20,9 +20,9 @@
 ```xml
 <active="true">
 ```
-* Статус активного сценария
-* Каждый новый созданный тестовый сценарий по дефолту имеет статус `active=""true"`
-* Не обязателен к проставлению
+* Status of an active scenario
+* Every new test scenario has `active=""true"` status by default
+* Not required to be marked
 
 ![activeTrue.png](https://github.com/Gibiscus/wiki/blob/main/activeTrue.png)
 
@@ -32,8 +32,8 @@
 <active="false">
 ```
 
-* Статус неактивного сценария
-*  Тестовый сценарий со статусом `<active="false">` - не будет запускаться при сборке
+* Status of an inactive scenario
+* Test scenario with status `<active="false">` will not run during the assembly
 
 ![activeFalse.png](https://github.com/Gibiscus/wiki/blob/main/activeFalse.png)
 
@@ -42,9 +42,9 @@
 ```xml
 <onlyThis="true">
 ```
-* Статус активного сценария
-* При статусе сценария `<onlyThis="true">` - будет запускаться только данный сценарий вне зависимости от активности других тестовых сценариев
-* Имеется возможность назначать данный статус для нескольких тестовых сценариев, для выборочного запуска
+* Status of an active scenario
+* If the scenario status is `<onlyThis="true">` - only this scenario will run regardless of the activity of other test scenarios
+* It is possible to assign this status to several test scenarios for selective launch
 
 ![onlyThisTrue.png](https://github.com/Gibiscus/wiki/blob/main/onlyThisTrue.png)
 
@@ -54,10 +54,10 @@
 <variations="">
 ```
 
-* Статус вариаций
-* `<variations="">` - статус обозначающий что в данном сценарии используются csv - вариации 
+* Status of variations
+* `<variations="">` is a status indicating that this scenario uses csv - variations 
 
-> * Присваивается дополнительно к вышеперечисленным статусам:
+> * Assigned in addition to the above statuses:
 
 
 ![variations_status.png](https://github.com/Gibiscus/wiki/blob/main/variations_status.png)
@@ -70,28 +70,28 @@
 ##  Work description
 
 
-При запуске тестовых сценариев в COTT - `Scenario Collector` собирает все тестовые сценарии находящиеся в рабочей директории и делает проверку на статусы сценариев
+When running test scenarios in COTT - `Scenario Collector` collects all test scenarios located in the working directory and checks for scenarios’ statuses
 
-Проверка на статус `onlyThis=""true`
+Checking for status `onlyThis=""true`
 
-> * При сборке тестовых сценариев к запуску, определив статус `onlyThis="true"` - Scenario Runner - запустит только те сценарии которые находятся в данном статусе, и проигнорирует запуск остальных активный сценариев в статусе `<active="true">`
-> * `onlyThis=""true` - является самым независимым статусом сценария
+> * When compiling test scripts to run, specifying the status `onlyThis="true"` - Scenario Runner - will only run those scenarios that are in this status, and will ignore the launch of other active scenarios in the status `<active="true">`
+> * `onlyThis=""true` - is the most independent scenario status
 
 
 ➖➖➖➖➖➖➖➖➖➖
 
 
-Проверка на статус `active="true"`
+Checking for status `active="true"`
 
-> * При сборке тестовых сценариев к запуску, определив данный статус,  Scenario Runner - запустит все тестовые сценарии которые находятся в `active="true"`
-> * Если в директории тестовых сценариев, будет хотя бы один тест `onlyThis=""true` - запуск всех сценариев в статусе `active="true"` - будет проигнорирован, и запустится сценарий в `onlyThis=""true`
+> * When compiling test scenarios to run, by specifying this status, Scenario Runner will run all test scenarios that are in `active="true"`
+> * If there is at least one test `onlyThis=""true` in the test scenarios directory - running all scenarios in the `active="true"` state will be ignored and the scenario in `onlyThis=""true` will be run
 
 ➖➖➖➖➖➖➖➖➖➖
 
-Проверка на статус `active="false"`
+Checking for status `active="false"`
 
-> * При сборке тестовых сценариев к запуску, определив статус `active="false"`,  Scenario Runner - не будет отдавать на запуск данные сценарии, и просто проигнорирует их.
-> * Статус `active="false"` - можно назначать любому сценарию, который вы не желаете запускать, при глобальном запуске всех тестовых сценариев, все сценарии в данном статусе будут проигнорированы
+> * When compiling test scenarios for launch, by setting the status `active="false"`, Scenario Runner will not let these scenarios run, and will simply ignore them.
+> * Status `active="false"` - can be assigned to any scenario you don't want to run; when running all test scenarios in general, then all scripts in this status will be ignored.
 
 
 ***
@@ -99,25 +99,25 @@
 
 ##  Error processing
 
-Перед проверкой сценариев на статусы, COTT выполняет глобальную инициализацию всех тестовых сценариев на валидность
+Before checking scenarios for statuses, COTT performs a global initialization of all test scenarios for validity.
 
-* Основные проверки валидности
+* Basic Validity Checks
 
-> * Проверка корректности синтаксиса во всех файлах директории
-> * Корректность структуры каждого тега
-> * Валидность локаторов, и корректность их передачи в сценарий
-> * Валидность вариаций,  и корректность их передачи в сценарий
-> * Соответствие путей и названий передаваемых файлов
-> * Проверка на наличие обязательных файлов и папок для запуска тестовых сценариев
-
-
-* Все вышеперечисленные процессы обрабатываются и инициализируются перед каждым запуском тестовых сценариев. При обнаружении ошибки - сценарии не будут отданы на запуск, с выводом соответствующей ошибки и указанием: директории, пути, имени файла, и характера ошибки. 
+> * Check for correct syntax in all files in a directory
+> * Correct structure of each tag
+> * Validity of locators, and their correct transfer to the scenario
+> * Validity of variations, and their correct transfer to the scenario
+> * Matching the paths and names of transferred files
+> * Check for required files and folders to run test scenarios
 
 
-Плюсы:
-> * Пользователь всегда знает о валидности своих тестовых сценариев и тестовых данных
-> * Устранение ошибок на ранних этапах
-> * Стабильность тестов
+* All of the above steps are processed and initialized before each test scenario run. If an error is detected, the scenarios will not be launched, with the output of the corresponding error and indication of: directory, path, file name, and the nature of the error.
+
+
+Pros:
+> * The user is always aware of the validity of their test scenarios and test data
+> * Elimination of bugs on early stages
+> * Tests’ stability
 
 
 
@@ -131,11 +131,11 @@
 
 # Run scenario by `<tag>`
 
-COTT - умеет запускать сценарии по уникальным тегам, которые вы создаете и назначаете конкретному сценарию
+COTT can run scenarios on unique tags that you create and assign to a specific scenario
 
-> * Данная функция очень полезна при работе с большими обьемами тестовых данных, так как использование запуска сценариев по тегам,  дает вам возможность разделять ваши тестовые сценарии на блоки, и легко переключаться между их запуском
+> * This feature is very useful when working with large volumes of test data, as using scenario triggering by tags gives you the ability to split your test scenarios into blocks, and easily switch between running them
 
-* Пример конфигурации:
+* Configuration example:
 
 
 ```xml
@@ -146,20 +146,19 @@ COTT - умеет запускать сценарии по уникальным 
     </runScenariosByTag>
 ```
 
-> В данном примере, `<runScenariosByTag enable="true">` - означает, что фильтрация запуска по тегам включена, и готова выполнять запуск по указанным тегам
+> In this example, `<runScenariosByTag enable="true">` means that tag run filtering is enabled and is ready to run on the specified tags
 
-> Все тестовые сценарии которые имеют тег registrationFlow & createOrder, при старте Scenario Runner - будут отданы на запуск
+> All test scenarios that have the registrationFlow & createOrder tag will be sent to launch when Scenario Runner starts
 
 
-* Присваивание тега тестовому сценарию:
-
+* Assigning a tag to a test script:
 
 ![tagScenario.png](https://github.com/Gibiscus/wiki/blob/main/tagScenario.png)
 
 
 ***
 
-> Где `<tags>` - указание тега, для тестового сценария
+> Where `<tags>` - is assigning the tag for the test scenario
 
 
 ```xml
@@ -190,21 +189,21 @@ In Progress
 
 # Comparison
 
-COTT - имеет функцию сравнения
+COTT has a function of comparison
 
-> Данная функция подразумевает сравнение ожидаемого результата с актуальным после выполнения шага
+> This function implies comparing the expected result with the actual one after the step is completed
 
-Для сравнения результатов тестирования, в используются файлы:
+To compare test results, the following files are used:
 
-* `expected` - ожидаемый результат проверки
-* `actual` - актуальный результат проверки
+* `expected` - expected test result
+* `actual` - actual test result
 
-> Имеют структуру expected_1.json, actual_1.json - номер проставляется, в зависимости от шага тестового сценария
+> Having the structure expected_1.json, actual_1.json - the number is put, depending on the step of the test scenario
 
 
-* Наличие `expected` - файла является обязательным параметром для http, postgres - запросов
+* Presence of `expected` file is a mandatory parameter for http, postgres - requests
 
-Принцип работы на примере `postgres`:
+The principle of operation on the example of `postgres`:
 
 ```xml
 
@@ -218,19 +217,18 @@ COTT - имеет функцию сравнения
     </postgres>
 ```
 
-* Шаги:
+* Steps:
 
-> * Составить запрос с указанием `expected` файла (с указанием номера шага сценария, в данном случае expected_11.json)
-> * Создать в папке со сценарием файл под названием, указанном внутри `postgres` запроса ( в данном случае expected_11.json)
-> * Оставить созданный expected_11.json - пустым
-> * Запустить тестовый сценарий
+> * Make a request specifying the `expected` file (with the scenario step number, in this case expected_11.json)
+> * Create a file in the scenario folder with the name specified inside the `postgres` request (in this case, expected_11.json)
+> * Leave generated expected_11.json empty
+> * Run test scenario
 
 
-> * После запуска тестового сценария, и выполнения данного запроса, - `camparison` автоматически сгенерирует `actual_file` с номером шага сценария, увидит пустой файл `expected_11.json` и будет сравнивать его с результатом выполнения запроса полученном в actual_11.json. 
- Если полученный результат выполнения запроса устраивает пользователя, он переносит все данные из `actual` файла в `expected` файл, для 
- дальнейшего сравнения и успешного прохождения тестового сценария
+> * After running the test scenario and executing this query, `camparison` will automatically generate an `actual_file` with the scenario step number, see an empty file `expected_11.json` and compare it with the query result received in actual_11.json.
+  If the result of the request is satisfactory to the user, it will transfer all data from the `actual` file to the `expected` file, for further comparison and successful completion of the test scenario
 
-* `camparison` - будет генерировать actual файл, только при несовпадении контента между `actual` и `expected`
+* `camparison` - will generate the actual file only if the content between `actual` and `expected` does not match
 
 
 
@@ -266,24 +264,26 @@ COTT - имеет функцию сравнения
 
 # Logs
 
-COTT - имеет информативные и удобные для чтения логи
+COTT has informative and easy to read logs
 
 > * Каждый тег имеет уникальную структуру отображения в логах, за счет индивидуального подхода и визуализации тегов в логах
 
-* Уникальность логов:
+> * Each tag has a unique display structure in the logs, due to the individual approach and visualization of tags in the logs
 
-> * Легкость восприятия
-> * Табличная структура
-> * Пошаговый разбор выполнения каждого шага сценария
-> * Детальный разбор выполнения каждого тега
-> * Информативный вывод исключений
-> * Вывод общего результата прохождения сценариев
+* Uniqueness of logs:
+
+> * Ease of perception
+> * Table structure
+> * Step by step analysis of the execution of each step of the scenario
+> * Detailed analysis of the execution of each tag
+> * Informative output of exceptions
+> * Displaying the overall result of passing scenarios
 
 
 
 ## `UI` log's structure
 
-* Пример отображения тегов: 
+* An example of tags display: 
 
 ```xml
 <navigate>
@@ -298,35 +298,36 @@ COTT - имеет информативные и удобные для чтени
 
 ***
 
-* В данных логах мы можем увидеть все конкретные шаги прохождения наших тестовых сценариев, с отображением передаваемых и используемых данных
+* In these logs, we can see all the specific steps in passing our test scenarios, with a display of the transmitted and used data
 
 
-* В `<navigate>` тега мы видим:
+* In the `<navigate>` tag we see:
 
-> * Comment - уникальный параметр каждого тега, в котором описывается действие шага
-> * Command type - параметр обозначающий выполняемую команду `to`, `back` or `reload`
-> * URL - используемый адрес навигации
-> * Execution time - уникальное значение для каждого тега, которое выводит время выполнения каждой команды
-
-➖➖➖➖➖➖➖➖➖➖
-
-* В `<click>` тега мы видим:
-
-> * Comment - уникальный параметр каждого тега, в котором описывается действие шага
-> * Locator - передаваемый элемент взаимодействия с `UI`, с указанием имени папки, и уникального имени элемента
-> * Execution time - уникальное значение для каждого тега, которое выводит время выполнения каждой команды
-
-➖➖➖➖➖➖➖➖➖➖
-* В `<input>` тега мы видим:
-
-> * Comment - уникальный параметр каждого тега, в котором описывается действие шага
-> * Locator - передаваемый элемент взаимодействия с `UI`, с указанием имени папки, и уникального имени элемента
-> * Value - вывод передаваемого значения
-> * Execution time - уникальное значение для каждого тега, которое выводит время выполнения каждой команды
+> * Comment - a unique parameter for each tag that describes the action of the step
+> * Command type - a parameter indicating the command to be executed `to`, `back` or `reload`
+> * URL - used navigation address
+> * Execution time - a unique value for each tag that prints the execution time of each command
 
 ➖➖➖➖➖➖➖➖➖➖
 
-*  Данная структура позволяет быстро находить ошибки в тестовых сценариях, и видеть отображение качественных логов 
+* In the `<click>` tag we see:
+
+> * Comment - a unique parameter for each tag that describes the action of the step
+> * Locator - passed `UI` interaction element, with folder name, and unique element name
+> * Execution time - a unique value for each tag that prints the execution time of each command
+
+➖➖➖➖➖➖➖➖➖➖
+
+* In the `<input>` tag we see:
+
+> * Comment - a unique parameter for each tag that describes the action of the step
+> * Locator - passed `UI` interaction element, with folder name, and unique element name
+> * Value - output of the passed value
+> * Execution time - a unique value for each tag that prints the execution time of each command
+
+➖➖➖➖➖➖➖➖➖➖
+
+*  This structure allows you to quickly find errors in the test scenarios, and see the display of high-quality logs 
 
 
 ***
@@ -334,7 +335,7 @@ COTT - имеет информативные и удобные для чтени
 
 ## `http` log's structure
 
-* Пример отображения `<http>` запроса:
+* An example of displaying a `<http>` request:
 
 
 ![httpLogs.png](https://github.com/Gibiscus/wiki/blob/main/httpLogs.png)
@@ -342,15 +343,15 @@ COTT - имеет информативные и удобные для чтени
 
 ***
 
-* В `<http>` теге мы видим:
+* In the `<http>` tag we see:
 
-> * Comment - уникальный параметр каждого тега, в котором описывается действие шага
-> * Alias - уникальное имя API с которым мы взаимодейтсвуем
-> * Method - отображение используемого метода `http`
-> * Endpoint - используемый эндпоинт
-> * Body - отображение передаваемого тела запроса
-> * Status code - код ответа API
-> * Execution time - уникальное значение для каждого тега, которое выводит время выполнения каждой команды
+> * Comment - a unique parameter for each tag that describes the action of the step
+> * Alias - the unique name of the API we are interacting with
+> * Method - display of the `http` method used
+> * Endpoint - used endpoint
+> * Body - display of the transmitted request body
+> * Status code - API response code
+> * Execution time - a unique value for each tag that prints the execution time of each command
 
 ***
 
@@ -358,7 +359,7 @@ COTT - имеет информативные и удобные для чтени
 
 ## Structure of the `DB` log's
 
-* Пример отображения `<postgres>` запроса:
+* An example of displaying a `<postgres>` request:
 
 
 ![postgresLog.png](https://github.com/Gibiscus/wiki/blob/main/postgresLog.png)
@@ -366,12 +367,12 @@ COTT - имеет информативные и удобные для чтени
 
 ***
 
-* В `<postgres>` тегe мы видим:
+* In the `<postgres>` tag we see:
 
-> * Comment - уникальный параметр каждого тега, в котором описывается действие шага
-> * Alias - уникальный `alias` базы данных с которой мы взаимодействуем
-> * Query - запросы к базе
-> * Execution time - уникальное значение для каждого тега, которое выводит время выполнения каждой команды
+> * Comment - a unique parameter for each tag that describes the action of the step
+> * Alias - unique `alias` of the database we are interacting with
+> * Query - database queries
+> * Execution time - a unique value for each tag that prints the execution time of each command
 
 
 ***
@@ -399,23 +400,23 @@ COTT - имеет информативные и удобные для чтени
 # Data Driven Testing
 
 
-Любой современный софт, включая веб-ориентированные приложения, тестируется на наличие ошибок. Скорость идентификации этих ошибок зависит не только от инструментов, количества тестировщиков и их опыта, но и от выбранного подхода. Об этом и поговорим. 
+Any modern software, including web-based applications, is tested for errors. The speed of identifying these errors depends not only on the tools, the number of testers and their experience, but also on the chosen approach. This is what we will talk about.
 
-Это тестирование, управляемое данными. При таком подходе тестовые данные хранятся отдельно от тест-кейсов, допустим, в файле либо в базе данных. Такое разделение логически упрощает тесты.
+This is data driven testing. With this approach, test data is stored separately from test cases, for example, in a file or in a database. This separation logically simplifies the tests.
  
-* Data-Driven Testing используется в тех проектах, где нужно выполнить тестирование отдельных приложений в нескольких средах с большими наборами данных и стабильными test cases.
-Обычно при DDT выполняются следующие операции:
- > * извлечение части тестовых данных из хранилища;
- > * ввод данных в форму приложения;
- > * проверка результатов;
- > * продолжение тестирования со следующим набором входных данных.
+* Data-Driven Testing is used in those projects where you need to test individual applications in multiple environments with large data sets and stable test cases.
+Typically, the following operations are performed during DDT:
+  > * extracting part of the test data from the storage;
+  > * data entry in the application form;
+  > * checking the results;
+  > * continue testing with the next set of inputs.
 
 
-Данный метод позволяет на ранних этапах разработки подготовить QA - специалисту, набор тестовых данных, для тестирования функционала и логики вашего проекта.
+This method allows a QA specialist to prepare a set of test data at the early stages of development to test the functionality and logic of your project.
  
-Для создания датасета, тестировщику всего лишь необходимо создать - файл с необходимым расширением и положить его в папку `data` (хранилище для тестовых данных) 
+To create a dataset, the tester only needs to create a file with the required extension and put it in the `data` folder (storage for test data)
 
-Миграцию на любую из баз легко выполнить через глобальный тег ` <migrate>`⤵️
+Migration to any of the databases is easy to do with the global tag ` <migrate>`⤵️
 
 
 
@@ -431,21 +432,21 @@ COTT - имеет информативные и удобные для чтени
 
 
 
-После того как данные накатились на выбранную базу данных, QA - специалист может создавать эффективные тест-кейсы, выполнять тестирование на основе данных и использовать http, SQL - запросы для взаимодействия с системой.
-Данный способ максимально покрывает тестами все участки кода и системы в целом, позволяет эффективно создавать интеграционные тесты и проводить качественную регрессию продукта.
+After the data has been uploaded to the selected database, the QA specialist can create effective test cases, perform data-based testing and use http, SQL queries to interact with the system.
+This method covers all sections of the code and the system as a whole with tests, allows you to effectively create integration tests and conduct high-quality regression of the product.
  
-* Data-Driven Testing - также отлично подходит для UI - тестирования.
-Позволяет отловить большое количество багов еще на раннем этапе разработки. 
-Особенно эффективен при:
+* Data-Driven Testing is also great for UI testing.
+It allows you to track down a large number of bugs at an early stage of development.
+Especially effective for:
  
-> * Выявлении ошибок функциональности
-> * Выявлении необработанных исключений при взаимодействии с интерфейсом
-> * Выявление потери или искажения данных передаваемых через элементы интерфейса;
+> * Detection of functionality bugs 
+> * Detection of unhandled exceptions when interacting with the interface
+> * Detection of loss or distortion of data transmitted through interface elements;
 
 
 
 
-Доступные для миграции файлы:
+Files available for migration:
 
 >* `sql`
 >* `csv`
