@@ -28,7 +28,7 @@ We have also added a mandatory description field to each test step to encourage 
 
 
 # Structure COTT
-To start working with COOT, you need to create a directory with your project's resources which will contain the main folders of your directory and `global-config` - file with global configuration settings for your project.
+To start working with COTT, you need to create a directory with your project's resources which will contain the main folders of your directory and `global-config` - file with global configuration settings for your project.
 As COOT requires the presence of mandatory folders that must be in the structure of your resources, these folders will contain the data for testing, and the test scenarios themselves.
 
 
