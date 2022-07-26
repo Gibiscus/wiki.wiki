@@ -2,9 +2,9 @@
 # Simple writing structure
 
 
-За счет структуры тегов и XML - тестовый сценарий имеет очень чистый и читабельный вид.
-Посмотрев на данный тестовый сценарий, любой член вашей команды сможет разобраться в том что проверяет данный сценарий, и какие методы и данные для этого используются.
-Так как каждый тег который используется в COTT имеет обязательное поле ‘comment’ - что позволяет быстро разобраться в происходящем.
+The test scenario has a very clean and readable look due to the structure of tags and XML.
+By looking at this test scenario, any member of your team will be able to figure out what this scenario is testing, and what methods and data are used for this.
+That is because each tag that is used in COTT has a mandatory 'comment' field, which allows you to quickly understand what is happening.
 
 
 ![simpleStructure.png](https://github.com/Gibiscus/wiki/blob/main/simpleStructure.png)
@@ -12,35 +12,35 @@
 
 ***
 
-Тестовый сценарий это живой тест-кейс
+Test scenarios are living test cases
 
-Новым сотрудникам вашей команды не нужно будет тратить массу времени на то, чтобы разобраться в большом количестве тестовой документации, они просто откроют проект в COTT - и лично смогут применить увиденный тестовый случай на деле.
+New members of your team will not need to spend a lot of time sorting through a large amount of test documentation, they will simply open the project in COTT and personally will be able to apply the test case they see in practice.
 
 
 # Speed ​​of learning
 
-COTT - имеет высокий уровень обучаемости, за счет нашей уникальной и однообразной структуре написания тестовых сценариев, а так же за счет декларативного программирования:
+COTT has a high level of learnability due to our unique and uniformed structure for writing test scenarios, as well as due to declarative programming:
 
-> * парадигма программирования, в которой задаётся спецификация решения задачи, то есть описывается ожидаемый результат, а не способ его получения
+> * programming paradigm that sets the specification of the solution to the problem, that is, the expected result is described, and not the way to get it
 
-Переход из Manual QA в Automation QA - займет у ваших сотрудников порядка 3 недель, что позволит значительно ускорить процесс и качество тестирования.
-Для разработки автотестов QA - специалисту не нужно вникать в язык программирования на котором написан продукт, - он использует набор скриптов, которые выполняют всю работу вместо него.
+The transition from Manual QA to Automation QA will take your employees about 3 weeks, which will significantly speed up the process and quality of testing.
+To develop autotests, QA-specialist will not need to delve into the programming language in which the product is written, he will a set of scripts that do all the work for him.
 
-С помощью  COTT - вы сможете создать в вашей компании команду автоматизаторов, которые с легкостью справятся с тестированием функционала любой сложности. 
+With the help of COTT, you can create a team of automatizers in your company who can easily cope with testing the functionality of any complexity.
 
-QA - специалисту не нужно будет использовать кучу дополнительных инструментов тестирования. Вместо этого,  ему нужно только создать тестовый сценарий в рамках которого он сможет реализовать необходимые методы и подходы к тестированию.
+QA -specialist will not need to use a bunch of additional testing tools. Instead, he only needs to create a test scenario within which he can implement the necessary methods and approaches to testing.
 
-Вместе с COTT мы также предоставляем для вас техническую документацию которая поможет ускорить процесс обучения ваших специалистов, и поможет быстро пройти обучение новым членам вашей команды.
+With COTT, we also provide you with technical documentation that will help speed up the training process for your specialists, and help new members of your team get through the training quickly.
 
 
 
 
 # Flexibility
 
-Одним из ключевых отличий от конкурентных продуктов является то, что инструмент COTT -  поддерживает подключение модулей в качестве зависимостей — если есть какой-то особенный, не проблема его добавить и использовать в дальнейшем.
-Мы имеем индивидуальный подход к клиенту, и с радостью разработаем для вас любую фичу, которая будет только у вас.
+One of the key differences from competitive products is that the COTT tool supports connecting modules as dependencies - if there is any special one, it will not be a problem to add it and use it in the future.
+We have an individual approach to the client, and we will be happy to develop for you any feature that only you will have.
 
-Из этого следует, что используя наш инструмент, вы не будете ограничены только тем функционалом который имеется в коробке.
+As we can see, by using our tool you will not be limited only to the functionality that is available in the box.
 
 
 
@@ -48,13 +48,13 @@ QA - специалисту не нужно будет использовать 
 # Full test coverage
 
 
-За счет возможностей и интеграций которые доступны в COTT - команда которая овладела данным инструментом без проблем сможет покрыть тестами весь функционал проекта.
+Due to the possibilities and integrations that are available in COTT, the team that has mastered this tool will be able to cover all the functionality of the project with tests without any problems.
 
-Разработчики имеют возможность составлять `Unit` - tests позволяющие проверить на корректность отдельные модули исходного кода программы, и проверить работоспособность написанного кода.
+Developers have the ability to create `Unit` (tests allowing to check the correctness of individual modules of the source code of the program, and check the performance of the written code).
 
-После чего, QA - специалисты могут приступать к написанию `интеграционных` тестов, которые проверяют взаимодействие модулей системы другу с другом. И все вместе это перейдет в этап регрессионного тестирования, где  все вышеописанные действия будут повторяться до успешного завершения разработки ПО, с регулярным проходом регрессионных тестов. 
+After that, QA -specialists can start writing `integration` tests that check the interaction of system modules with each other. All together, it will move into the stage of regression testing, where all the above actions will be repeated until the successful completion of software development with regular regression tests.
 
-Данный подход обеспечит высокое тестовое покрытие тестами ваш продукт.
+This approach will ensure high-test coverage of your product.
 
 
 
