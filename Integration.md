@@ -1,21 +1,21 @@
 ## COTT + CI/CD
 
-Простыми словами, CI/CD (Continuous Integration, Continuous Delivery — непрерывная интеграция и доставка) — это технология автоматизации тестирования и доставки новых модулей разрабатываемого проекта заинтересованным сторонам (разработчики, аналитики, инженеры качества, конечные пользователи и др.).
+In simple words, CI / CD (Continuous Integration, Continuous Delivery - continuous integration and delivery) is a technology for automating testing and delivering new modules of a project under development to interested parties (developers, analysts, quality engineers, end users, etc.).
 
-COTT - легко интегрируется с инструментами разработки и тестирования ПО, которые использует метод CI/CD. 
-А именно с такими инструментами как:
+COTT easily integrates with software development and testing tools that use the CI / CD method.
+Namely with tools such as:
 
 Bitbucket
 
-> * Среда позволяет управлять репозиториями проекта, документировать функциональность и результаты доработок и тестов, а также отслеживать ошибки и работать с CI/CD pipeline
+> * The environment allows you to manage project repositories, document the functionality and results of improvements and tests, as well as track errors and work with the CI / CD pipeline
 
 Docker
 
-> * Система автоматического развертывания проектов. Поддерживает контейнеризацию и позволяет упаковать проект вместе со всем окружением и зависимостями в контейнер
+> * Automatic project deployment system. It supports containerization and allows you to pack the project along with all the environment and dependencies into a container
 
 Jenkins
 
-> * Настраивать CI/CD процессы под требования разработки конкретного продукта
+> * Customize CI/CD processes for specific product development requirements
 
 
 
@@ -27,19 +27,19 @@ Jenkins
 
 
 
-> Все вместе позволит нам: обеспечить оперативность вывода нового функционала продукта (работа с запросами клиентов). Как правило, это считанные дни или недели. В то же время при классическом подходе к разработке клиентского софта это может занять год.
-Кроме того, команда разработки получает пул альтернатив кода, что оптимизирует затраты ресурсов на решение задачи (за счет автоматизации первичного тестирования функционала).
-Качество продукта повышается за счет параллельного тестирования функциональных блоков будущей системы. Узкие места и критические моменты фиксируются и обрабатываются еще на ранних стадиях цикла.
+> All together it will allow us: to ensure the promptness of the output of new product functionality (working with customer requests). As a rule, it is a matter of days or weeks. At the same time, with the classical approach to developing client’s software, this could take a year.
+In addition, the development team receives a pool of code alternatives, which optimizes the cost of resources for solving the problem (by automating the initial testing of the functionality).
+Parallel testing of the functional blocks of the future system enhances the quality of the product. Bottlenecks and critical moments are captured and processed early in the cycle.
 
-С помощью COTT и CI/CD разработкой Owner продукта берет под полный контроль весь этап разработки и тестирования своего продукта. 
-Это позволяет команде тестирования улучшать качество ПО, запускать беспрерывное регрессионное тестирование и мониторить качество ПО в реальном времени с возможностью запуска параллельных тестов. А разработчикам позволит следить за чистотой написанного кода прогоняя свои ветки на билдах. 
-Таким образом мы приходим к выводу что разработать идеальный ПО, становится еще проще
+With the help of COTT and CI / CD development, the Product Owner takes full control of the entire phase development and testing of his product.
+This allows the testing team to improve software quality, run continuous regression testing, and monitor software quality in real time with the ability to run parallel tests. Moreover, it will allow developers to monitor the cleanliness of the written code by running their branches on builds.
+Thus, we come to the conclusion that it becomes even easier to develop the perfect software.
 
 
 ***
 
 
-* За счет кастомизации логов в COTT - логи в Jenkins стали приятны к восприятию
+* Logs in Jenkins have become more pleasant to read by customizing logs in COTT
 
 
 
@@ -51,7 +51,7 @@ Jenkins
 
 ## Integrations out of the box
 
-COOT supports a set of integrations out-of-the-box that you can use to configure your project. If you need a certain integration to test your software, it will not be difficult to add and use it in the future. As you can imagine, we can automate the testing for a given project structure.
+COTT supports a set of integrations out-of-the-box that you can use to configure your project. If you need a certain integration to test your software, it will not be difficult to add and use it in the future. As you can imagine, we can automate the testing for a given project structure.
 
 
 ```sh
