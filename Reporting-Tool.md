@@ -30,24 +30,24 @@ Peculiarities:
 
 ## Using the Reporting Tool locally and on the server
 
- COTT дает вам возможность просматривать статистику прохождения ваших тестовых сценариев:
+ COTT gives you the ability to view the passing statistics of your test scenarios:
 
-* Локально
-* На Сервере
+* Locally
+* On the server
 
-Для настройки конфигураций Reporting Tool:
-> * Сконфигурируйте `<report>` в global.config.file
+To set up Reporting Tool configurations:
+> * Configure `<report>` in global.config.file
 
 ➖➖➖➖➖➖➖➖➖➖
 
 ![reportConf.png](https://github.com/Gibiscus/wiki/blob/main/reportConf.png)
 
 
-> * `<extentReports projectName=`""> - Указание имени проекта
-> * `<htmlReportGenerator enable=""/>` - Включение/Выключение - локального `htmp` - репорта ( true | false )
-> * `<klovServerReportGenerator enable="">` - Включение/Выключение - репорта на сервере ( true | false )
-> * ` <mongoDB host="localhost" port="27017"/>` - передача вашего `host` и `port` для генерации репорта на сервере
-> * `<klovServer url="http://localhost:1010"/> ` - указание `url` серввера
+> * `<extentReports projectName=`""> - Indicating a name of the project
+> * `<htmlReportGenerator enable=""/>` - Turning on/Turning off the local report `htmp` - ( true | false )
+> * `<klovServerReportGenerator enable="">` - Turning on/Turning off the report on the server ( true | false )
+> * ` <mongoDB host="localhost" port="27017"/>` - passing your `host` and `port` to generate the report on the server
+> * `<klovServer url="http://localhost:1010"/> ` - indicating `url` of the server
 
 
 ***
@@ -55,10 +55,10 @@ Peculiarities:
 
 ### Local report generation
 
-1. Для запуска локального `html` -  репорта, убеддитесь что `<htmlReportGenerator enable="true"/>`
-2. Запустите ваши тесовые сценарии
-3. Откройте папку `report`
-4. Откройте сгенерированный репорт в предложенном браузере: 
+1. To run a local `html` report, make sure that `<htmlReportGenerator enable="true"/>`
+2. Run your test scenarios
+3. Open the `report` folder
+4. Open the generated report in the suggested browser: 
 
 
 ![browserReport.png](https://github.com/Gibiscus/wiki/blob/main/browserReport.png)
@@ -75,17 +75,15 @@ Peculiarities:
 
 ***
 
-На странице дашборда имеется информация о:
-
 * The report dashboard contains all the necessary information about the tests passed
 
-> Количество запущенных тестов
+> Number of running tests
 
-> Время, дата запуска
+> Time and launch date
 
-> Результаты пройденных тестов
+> Test results
 
-> Количество пройдены/не пройденных степов
+> Number of passed/failed steps
 
 > Log events
 
@@ -99,7 +97,7 @@ Peculiarities:
 
 * Detailed report Exception
 
-> * Исключения по каждому степу тестового сценария
+> * Exceptions on each step of the test scenario
 
 ➖➖➖➖➖➖➖➖➖➖
 
@@ -113,8 +111,8 @@ Peculiarities:
 ***
 
 
-*  Возможность детального просмотра каждого шага тестового сценария
-*  Открытие скриншота каждого UI степа 
+*  Ability to view every step of the test scenario 
+*  Opening the screenshots of each UI step 
 
 ➖➖➖➖➖➖➖➖➖➖
 
@@ -132,16 +130,16 @@ Peculiarities:
 
 ### Report generation on the server
 
-* > Для генерации репорта на сервере, у вас должен быть создан и сконфигурирован docer-compose-report.file
+* > To generate a report on the server, you must have a docer-compose-report.file created and configured
 
 
-* Launching a report
+* Running a report
 
 
-1. Для запуска репорта на сервере -   убедитесь что ` <klovServerReportGenerator enable="true">`
-2. Запустите ваш docker-compose-report.file
-3. Перейдите на указанный `host` в global.config.file - внутри тега `<klovServer url="http://localhost:1010"/>`
-4. Запустите тестовые сценарии
+1. To run a report on the server, make sure that ` <klovServerReportGenerator enable="true">`
+2. Run your docker-compose-report.file
+3. Go to the specified `host` in global.config.file - inside the tag `<klovServer url="http://localhost:1010"/>`
+4. Run the test scenarios
 
 
 Dashboard Server Report
@@ -153,28 +151,28 @@ Dashboard Server Report
 
 ***
 
-На странице дашборда имеется информация о:
+The dashboard page contains information about:
 
-> Общем количестве запусков
+> Total number of runs
 
-> Результат последнего запуска
+> Result of the last run
 
-> Количество пройденных тестов
+> Number of tests passed
 
-> Количество не пройденных тестов
+> Number of failed tests
 
-> A general overview of your launches in the form of a graph
+> A general overview of your runs in the form of a graph
 
 > Performance graph
 
-> Возможность отсортировать все запуски
+> Ability to sort all runs
 
-> Возможность поиска определенного тестового сцеенария
-
-
+> Ability to search for a specific test scenario
 
 
-* Отображение всех запусков:
+
+
+* Displaying all the runs:
 
 
 ➖➖➖➖➖➖➖➖➖➖
@@ -187,7 +185,7 @@ Dashboard Server Report
 ***
 
 
-* Возможность просмотра каждого шага тестового сценария
+* Ability to view every step of the test scenario
 
 ➖➖➖➖➖➖➖➖➖➖
 
@@ -199,7 +197,7 @@ Dashboard Server Report
 
 ***
 
-* Детальное отображение с использованием функционала 'Comparison'
+* Detailed display using 'Comparison' functionality
 
 ➖➖➖➖➖➖➖➖➖➖
 
@@ -211,7 +209,7 @@ Dashboard Server Report
 
 ***
 
-Возможность просмотра скриншота каждого `UI` степа
+Ability to view all the screenshots of each UI step
 
 ➖➖➖➖➖➖➖➖➖➖
 
