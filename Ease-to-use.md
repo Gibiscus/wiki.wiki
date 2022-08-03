@@ -1497,12 +1497,53 @@ HTTP in COTT allows you to perform smoke testing (and make sure that nothing imp
 ##  `Function authentication`
 
 
+COTT - has a unique `<auth>` tag - allowing instant authorization by a system user within a test script
 
-In progress
+>  In the `global-config-file` settings you have the option to choose an authorization strategy by opening the tag:
+
+```xml
+<auth authStrategy=""
+```
+
+Types of authorization `<auth>` tag
+
+* Basic Authentication
+* Token Authentication
+* OAuth2 Authentication
+* Custom ( in progress )
+
+
+> After selecting an authorization strategy in the `global-config-file` by opening the `<auth>` tag in the test script, authorization will be performed in relation to the selected strategy
+
+
+The `<auth>` tag is mainly used for REST - API - testing - as it allows you to perform many requests within yourself, under a specific system user
+
+```xml
+
+    <auth comment="Test case for auth tag" apiAlias="SHOPIZER" credentials="jwt_user.json" loginEndpoint="/api/v1/customer/login">
+        <http comment="Get all stores in system" alias="SHOPIZER">
+            <get url="/api/v1/auth/customers/profile">
+                <response code="200" file="expected_3.json"/>
+            </get>
+        </http>
+    </auth>
+
+```
+* apiAlias="" - API interaction alias
+* credentials - Authorization data file
+* loginEndpoint="" - Authorization endpoint used
+
+➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+* - where `user_1.json` the name of the file that contains the necessary data for authorization
+* - closing the tag means logging out this user within the test script
 
 
 
+The interaction of the <auth> tag and the HTTP request simplifies REST API testing. For example, when performing many checks inside the system (private), you will not need to pass the authorization token each time, since we will act already under an authorized user inside the <auth> tag
 
+
+> * This function makes it easy to test functionality with complex logic and a high level of privacy, since `<auth>` will allow you to instantly switch from one user of the system to another inside the test script, which will allow the tester to effectively test functionality with a complex system of permissions and rights for users systems in a short time
 
 
 
