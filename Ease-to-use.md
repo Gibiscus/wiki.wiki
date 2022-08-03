@@ -188,6 +188,8 @@ The set of basic tags for configuration global.config.xml:
 ```xml
 <stopScenarioOnFailure> 
 <runScenariosByTag>
+<report>
+<auth authStrategy>
 <ui>
 <integrations>
 ```
@@ -234,6 +236,36 @@ When configuring `<runScenariosByTag>` - you have the ability to create your own
 
 
 ***
+
+
+`<report>` - configuring local and server reporting
+
+```xml
+    <report>
+        <extentReports projectName="shop">
+            <htmlReportGenerator enable="true"/>
+            <klovServerReportGenerator enable="true">
+                <mongoDB host="localhost" port="27017"/>
+                <klovServer url="http://localhost:1010"/>
+            </klovServerReportGenerator>
+        </extentReports>
+```
+
+
+***
+
+`<auth authStrategy>` - selection of the authorization strategy used in the test scenario
+
+* basic
+* jwt
+* Oauth2
+* custom
+
+
+
+
+***
+
 
 
 `<ui>`  -  is intended to set configurations of the UI part
