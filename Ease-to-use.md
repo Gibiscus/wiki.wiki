@@ -43,6 +43,7 @@ As COOT requires the presence of mandatory folders that must be in the structure
 ```
 * 📁 data 
 * 📁 locators 
+* 📁 report
 * 📁 scenarios 
 
 
@@ -81,7 +82,7 @@ Default folders inside `data`:
 ***
 
 
-* `patches` - Folder to store datasets for testing ( `sql`, `csv`, `javascript`, `xlsx`, `partiql`, `bson` and others)  
+* `patches` - Folder to store datasets for testing ( `sql`, `csv`, `javascript`, `xlsx`, `partiql`, `bson`,  `shell` and others)  
 
 ```sql
 INSERT INTO t_role (id, name, description, enabled)
@@ -109,11 +110,7 @@ rm -f ./shell-1.json
 
 ***
 
-* `Variations` - Folder in which a data set is created and stored for interacting with the UI 
-
-
-
-![variations.png](https://github.com/Gibiscus/wiki/blob/main/variations.png)
+* `Variations` - Folder in which a data set is created and stored for interacting with the UI (in the format `csv` )
 
 
 ***
@@ -1241,8 +1238,6 @@ All test data is stored in the `Data` folder
 ### Migration tag's:
 
 * `migrate`
-* `csv`
-* `excel`
 
 
 
@@ -1255,43 +1250,11 @@ All test data is stored in the `Data` folder
 
 ```xml
     <migrate comment="Add data for database" alias="mySql">
-        <patches>dataset.sql</patches>
+        <data>dataset.sql</data>
     </migrate>
 ```
 
 
-
-***
-
-```xml
-<csv>
-```
-
-```xml
-    <csv comment="Add CSV dataset to db" alias="postgres">
-        <csvFile>datasetPostgres.csv</csvFile>
-    </csv>
-```
-
-
-
-***
-
-
-```xml
-<excel>
-```
-
-
-````xml
-<excel comment="Add data for database" alias="oracle">
-    <excelFile>central.xlsx</excelFile>
-</excel>
-````
-
-
-
-***
 
 ***
 
