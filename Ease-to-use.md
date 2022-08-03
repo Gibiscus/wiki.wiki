@@ -41,23 +41,22 @@ As COOT requires the presence of mandatory folders that must be in the structure
 ```sh
 'Mandatory folders':
 ```
-
-|folderName   |Extension|
-|----------|------------|
-|credentials|JSON | 
-|csv        |CSV | 
-|excel      |EXCEL | 
-|javascript |JS|
-|locators   |XML|
-|component  |XML|
-|pages      |XML|
-|patches    |SQL|
-|report     |Reporting Toll |
-|scenarios  |XML|
-|shell      |sh|
-|Variations |CSV|
+* 📁 data 
+* 📁 locators 
+* 📁 scenarios 
 
 
+Folder `data` - root folder for test data (used to store datasets and files for migration, in various formats)
+
+> Inside this, you also have the option to separate your test files into separate folders for a readable structure and ease of use
+
+> When you first start COTT - inside the "data" folder, we left the default folder structure for storing test data, which you can change in the future for yourself
+
+Default folders inside `data`:
+
+* credentials
+* patches
+* variations
 
 
 
@@ -79,8 +78,20 @@ As COOT requires the presence of mandatory folders that must be in the structure
 
 ***
 
+***
 
-* `javascript` - Folder to create and store javascript 
+
+* `patches` - Folder to store datasets for testing ( `sql`, `csv`, `javascript`, `xlsx`, `partiql`, `bson` and others)  
+
+```sql
+INSERT INTO t_role (id, name, description, enabled)
+VALUES (1, 'ADMIN', 'Owner company', true),
+       (2, 'USER', 'Admin company', true),
+       (3, 'SUPERUSER', 'Lawyer company', true);
+```
+
+***
+
 
 ```javascript
 var greeating = 'Hello, World';
@@ -89,9 +100,26 @@ console.log(greeating)
 
 ***
 
+```sh
+var="\"The content after crated a file.\""
+echo "{ \"content\":" " $var }" > ./shell-1.json
+rm -f ./shell-1.json
+```
 
 
-* `locators` - Folder where element locators are stored (For interaction with UI) 
+***
+
+* `Variations` - Folder in which a data set is created and stored for interacting with the UI 
+
+
+
+![variations.png](https://github.com/Gibiscus/wiki/blob/main/variations.png)
+
+
+***
+
+
+* Folder `locators` - Folder where element locators are stored (For interaction with UI) 
 
 * Inside of locators folder there should be such folders as:
 * > `component` - a folder for storing locators that refers to the `footer`, `header` elements of the pages. (It is recommended to separate these locators for structuredness and ease of use)
@@ -113,19 +141,9 @@ console.log(greeating)
 This way we will be able to pass locators that are in the component folder to the scenarios through the xml file pages
 
 
-
 ***
 
 
-`patches` - Folder to store data for testing( datasets in the SQL format)  
-
-```sql
-INSERT INTO t_role (id, name, description, enabled)
-VALUES (1, 'ADMIN', 'Owner company', true),
-       (2, 'USER', 'Admin company', true),
-       (3, 'SUPERUSER', 'Lawyer company', true);
-```
-***
 
 `report`  - Folder where the test pass report will be generated
 
@@ -146,20 +164,6 @@ VALUES (1, 'ADMIN', 'Owner company', true),
     </tags>
 ```
 
-***
-
-`shell` - Folder for storing Shell - scripts
-
-
-```sh
-var="\"The content after crated a file.\""
-echo "{ \"content\":" " $var }" > ./shell-1.json
-rm -f ./shell-1.json
-```
-
-***
-
-`Variations` - Folder in which a data set is created and stored for interacting with the UI 
 
 ***
 
