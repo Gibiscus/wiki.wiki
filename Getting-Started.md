@@ -349,7 +349,7 @@ Step:1
 
 > * Create a file `scenario.xml` inside of the folder
 
-![scenarios.png](https://github.com/Gibiscus/wiki/blob/main/scenarios.png)
+![scenarios_1.png](https://github.com/Gibiscus/wiki/blob/main/scenarios_1.png)
 
 
 ***
