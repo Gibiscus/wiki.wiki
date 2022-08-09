@@ -332,7 +332,7 @@ Step:5
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 > Specify the path of the file with global configurations
 
-![path_runner.png](https://github.com/Gibiscus/wiki/blob/main/path_runner.png)
+![edit_configurations.png](https://github.com/Gibiscus/wiki/blob/main/edit_configurations.png)
 
  
 ***
