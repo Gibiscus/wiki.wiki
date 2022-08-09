@@ -126,7 +126,7 @@ rm -f ./shell-1.json
 `<include>`
 
 
-![component.png](https://github.com/Gibiscus/wiki/blob/main/component.png)
+![locator's.png](https://github.com/Gibiscus/wiki/blob/main/locator's.png)
 
 ```xml
 <locator locatorId="registerButton">
