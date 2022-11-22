@@ -3624,8 +3624,7 @@ Ability to view all the screenshots of each UI step
 
 ***
 
-
-
+# Settings
 
 <h1 align="center">Welcome to configuration 
 <img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32"/></h1>
