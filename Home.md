@@ -14,10 +14,9 @@ In this documentation, you will learn about:
 
 * 🎯 [Features COTT](https://github.com/Gibiscus/wiki/wiki/Features "Features")
 * 📁 [How to write your first test script](https://github.com/Gibiscus/wiki/wiki/Getting-Started "Get started")
-* 📊 [How to view reports easily](https://github.com/Gibiscus/wiki/wiki/Reporting-Tool)
+* 📊 [How to view reports easily](https://github.com/Gibiscus/wiki/wiki/version-2.0#reporting-tool--)
 * 🔗 [Unlimited integration COTT](https://github.com/Gibiscus/wiki/wiki/About-Cost-Optimization-Testing-Tool#unlimited-integrations "Integrations")
 * ⚙️  [How to easily configure COTT for your project](https://github.com/Gibiscus/wiki/wiki/Settings)
-
 ***
 
 ```sh
