@@ -551,6 +551,8 @@ We have also added a mandatory description field to each test step to encourage 
 # Ease to use
 
 
+***
+
 
 ##  Structure COTT
 To start working with COTT, you need to create a directory with your project's resources which will contain the main folders of your directory and `global-config` - file with global configuration settings for your project.
