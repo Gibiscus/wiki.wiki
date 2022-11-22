@@ -2113,9 +2113,9 @@ The interaction of the <auth> tag and the HTTP request simplifies REST API testi
 ***
 
 
+# Features
 
-
-# Scenario Collecting
+##  Scenario Collecting
 
 * Each test scenario has its own status, which is processed during assembly to run test scenarios 
 
