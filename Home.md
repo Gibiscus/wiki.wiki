@@ -16,10 +16,8 @@ In this documentation, you will learn about:
 * 📁 [How to write your first test script](https://github.com/Gibiscus/wiki/wiki/Getting-Started "Get started")
 * 📊 [How to view reports easily](https://github.com/Gibiscus/wiki/wiki/version-2.0#reporting-tool--)
 * 🔗 [Unlimited integration COTT](https://github.com/Gibiscus/wiki/wiki/version-2.0#unlimited-integrations "Integrations")
-* ⚙️  [How to easily configure COTT for your project](https://github.com/Gibiscus/wiki/wiki/Settings)
+* ⚙️  [How to easily configure COTT for your project](https://github.com/Gibiscus/wiki/wiki/version-2.0#welcome-to-configuration-)
 ***
-
-[Unlimited Integrations](https://github.com/Gibiscus/wiki/wiki/version-2.0#unlimited-integrations)
 
 ```sh
 'To see how COTT works, click on the running line'
