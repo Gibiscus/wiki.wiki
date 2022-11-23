@@ -1,6 +1,5 @@
-# About Cost Optimization Testing Tool
+*  About Cost Optimization Testing Tool
 
-* About Cost Optimization Testing Tool
 
 
 ***
