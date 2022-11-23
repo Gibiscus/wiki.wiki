@@ -266,7 +266,7 @@ Advantages:
 
 ➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖
 
-![screenshot.png](https://github.com/Gibiscus/wiki/blob/main/screenshot.png)
+![screenshot.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/screenshot.png)
 
 ➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖
 
@@ -656,7 +656,7 @@ rm -f ./shell-1.json
 `<include>`
 
 
-![locator's.png](https://github.com/Gibiscus/wiki/blob/main/locator's.png)
+![locator's.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/locator's.png)
 
 ```xml
 <locator locatorId="registerButton">
@@ -1410,7 +1410,7 @@ We have a new user registration form, which consists of the following fields:
 ***
 
 
-![variations.png](https://github.com/Gibiscus/wiki/blob/main/variations.png)
+![variations.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/variations.png)
 
 
 
@@ -1442,7 +1442,7 @@ To include variations in a script, add the value to the schema path 'variations=
 
 ***
 
-![regfow.png](https://github.com/Gibiscus/wiki/blob/main/regfow.png)
+![regfow.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/regfow.png)
 
 > registerN - the name of the brought out `csv` file
 
@@ -2008,7 +2008,7 @@ HTTP in a test scenario
 ### Comparison
 
 
-![actual.png](https://github.com/Gibiscus/wiki/blob/main/actual.png)
+![actual.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/actual.png)
 
 
 
@@ -2142,7 +2142,7 @@ The interaction of the <auth> tag and the HTTP request simplifies REST API testi
 * Every new test scenario has `active=""true"` status by default
 * Not required to be marked
 
-![activeTrue.png](https://github.com/Gibiscus/wiki/blob/main/activeTrue.png)
+![activeTrue.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/activeTrue.png)
 
 ------------
 
@@ -2153,7 +2153,7 @@ The interaction of the <auth> tag and the HTTP request simplifies REST API testi
 * Status of an inactive scenario
 * Test scenario with status `<active="false">` will not run during the assembly
 
-![activeFalse.png](https://github.com/Gibiscus/wiki/blob/main/activeFalse.png)
+![activeFalse.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/activeFalse.png)
 
 ------------
 
@@ -2164,7 +2164,7 @@ The interaction of the <auth> tag and the HTTP request simplifies REST API testi
 * If the scenario status is `<onlyThis="true">` - only this scenario will run regardless of the activity of other test scenarios
 * It is possible to assign this status to several test scenarios for selective launch
 
-![onlyThisTrue.png](https://github.com/Gibiscus/wiki/blob/main/onlyThisTrue.png)
+![onlyThisTrue.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/onlyThisTrue.png)
 
 ------------
 
@@ -2178,7 +2178,7 @@ The interaction of the <auth> tag and the HTTP request simplifies REST API testi
 > * Assigned in addition to the above statuses:
 
 
-![variations_status.png](https://github.com/Gibiscus/wiki/blob/main/variations_status.png)
+![variations_status.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/variations_status.png)
 
 ------------
 
@@ -2271,7 +2271,7 @@ COTT can run scenarios on unique tags that you create and assign to a specific s
 
 * Assigning a tag to a test script:
 
-![tagScenario.png](https://github.com/Gibiscus/wiki/blob/main/tagScenario.png)
+![tagScenario.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/tagScenario.png)
 
 
 ***
@@ -2456,7 +2456,7 @@ COTT has informative and easy to read logs
 * An example of displaying a `<http>` request:
 
 
-![httpLogs.png](https://github.com/Gibiscus/wiki/blob/main/httpLogs.png)
+![httpLogs.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/httpLogs.png)
 
 
 ***
@@ -2480,7 +2480,7 @@ COTT has informative and easy to read logs
 * An example of displaying a `<postgres>` request:
 
 
-![postgresLog.png](https://github.com/Gibiscus/wiki/blob/main/postgresLog.png)
+![postgresLog.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/postgresLog.png)
 
 
 ***
@@ -2609,7 +2609,7 @@ Step:1
 * Indicate the default path to the XSD schema using the tag <globalTestConfiguration>
 
 
-![global_config.png](https://github.com/Gibiscus/wiki/blob/main/global_config.png)
+![global_config.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/global_config.png)
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
 Step:2
@@ -2912,13 +2912,13 @@ Step:5
 
 >  After creating the configuration file, Edit Configuration in Test Runner
 
-![runner.png](https://github.com/Gibiscus/wiki/blob/main/runner.png)
+![runner.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/data_version_2/runner.png)
 
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 > Specify the path of the file with global configurations
 
-![edit_configurations.png](https://github.com/Gibiscus/wiki/blob/main/edit_configurations.png)
+![edit_configurations.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/edit_configurations.png)
 
  
 ***
@@ -2935,7 +2935,7 @@ Step:1
 
 > * Create a file `scenario.xml` inside of the folder
 
-![scenarios_1.png](https://github.com/Gibiscus/wiki/blob/main/scenarios_1.png)
+![scenarios_1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/scenarios_1.png)
 
 
 ***
@@ -2951,7 +2951,7 @@ Step:2
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
 
-![locatorst_xsd.png](https://github.com/Gibiscus/wiki/blob/main/locatorst_xsd.png)
+![locatorst_xsd.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/locatorst_xsd.png)
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
@@ -2972,7 +2972,7 @@ Step:3
 > * Populate the list of dropdown tags
 
 
-![scenario get started.png](https://github.com/Gibiscus/wiki/blob/main/scenario%20get%20started.png)
+![scenario get started.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/scenario%20get%20started.png)
 
 
 
@@ -3009,7 +3009,7 @@ Step:3
 > * Open up `WEB` tag in `scenario.xml` and start writing your tested scenario
 
 
-![choseUItag.png](https://github.com/Gibiscus/wiki/blob/main/choseUItag.png)
+![choseUItag.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/choseUItag.png)
 
 
 
@@ -3057,7 +3057,7 @@ Steps:
 
 ⤵️⤵️⤵️
 
-![http_scenario.png](https://github.com/Gibiscus/wiki/blob/main/http_scenario.png)
+![http_scenario.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/http_scenario.png)
 
 
 
@@ -3070,7 +3070,7 @@ Steps:
 
 ⤵️⤵️⤵️
 
-![http_response.png](https://github.com/Gibiscus/wiki/blob/main/http_response.png)
+![http_response.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/http_response.png)
 
 
 
@@ -3088,7 +3088,7 @@ Steps:
 ⤵️⤵️⤵️
 
 
-![expected_api.png](https://github.com/Gibiscus/wiki/blob/main/expected_api.png)
+![expected_api.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/expected_api.png)
 
 
 
@@ -3104,7 +3104,7 @@ Steps:
 
 ⤵️⤵️⤵️
 
-![body_hrrp.png](https://github.com/Gibiscus/wiki/blob/main/body_hrrp.png)
+![body_hrrp.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/body_hrrp.png)
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
@@ -3124,7 +3124,7 @@ Steps:
 ⤵️⤵️⤵️
 
 
-![request_file.png](https://github.com/Gibiscus/wiki/blob/main/request_file.png)
+![request_file.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/request_file.png)
 
 
 
@@ -3217,7 +3217,7 @@ Jenkins
 
 ***
 
-![pipeline.png](https://github.com/Gibiscus/wiki/blob/main/pipeline.png)
+![pipeline.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/pipeline.png)
 
 
 
@@ -3238,7 +3238,7 @@ Thus, we come to the conclusion that it becomes even easier to develop the perfe
 
 
 
-![lognJenkins.png](https://github.com/Gibiscus/wiki/blob/main/lognJenkins.png)
+![lognJenkins.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/lognJenkins.png)
 
 
 
@@ -3293,7 +3293,7 @@ By looking at this test scenario, any member of your team will be able to figure
 That is because each tag that is used in COTT has a mandatory 'comment' field, which allows you to quickly understand what is happening.
 
 
-![simpleStructure.png](https://github.com/Gibiscus/wiki/blob/main/simpleStructure.png)
+![simpleStructure.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/simpleStructure.png)
 
 
 ***
@@ -3434,7 +3434,7 @@ To set up Reporting Tool configurations:
 
 ➖➖➖➖➖➖➖➖➖➖
 
-![reportConf.png](https://github.com/Gibiscus/wiki/blob/main/reportConf.png)
+![reportConf.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/reportConf.png)
 
 
 > * `<extentReports projectName=`""> - Indicating a name of the project
@@ -3455,7 +3455,7 @@ To set up Reporting Tool configurations:
 4. Open the generated report in the suggested browser: 
 
 
-![browserReport.png](https://github.com/Gibiscus/wiki/blob/main/browserReport.png)
+![browserReport.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/browserReport.png)
 
 
 
@@ -3464,7 +3464,7 @@ To set up Reporting Tool configurations:
 
 ➖➖➖➖➖➖➖➖➖➖
 
-![htmlDashboard.png](https://github.com/Gibiscus/wiki/blob/main/htmlDashboard.png)
+![htmlDashboard.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/htmlDashboard.png)
 
 
 ***
@@ -3495,7 +3495,7 @@ To set up Reporting Tool configurations:
 
 ➖➖➖➖➖➖➖➖➖➖
 
-![htmlStep.png](https://github.com/Gibiscus/wiki/blob/main/htmlStep.png)
+![htmlStep.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/htmlStep.png)
 
 
 
@@ -3510,7 +3510,7 @@ To set up Reporting Tool configurations:
 
 ➖➖➖➖➖➖➖➖➖➖
 
-![detailHtmlStep.png](https://github.com/Gibiscus/wiki/blob/main/detailHtmlStep.png)
+![detailHtmlStep.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/detailHtmlStep.png)
 
 
 
@@ -3540,7 +3540,7 @@ Dashboard Server Report
 
 ➖➖➖➖➖➖➖➖➖➖
 
-![dashboardServerReport.png](https://github.com/Gibiscus/wiki/blob/main/dashboardServerReport.png)
+![dashboardServerReport.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/dashboardServerReport.png)
 
 
 ***
@@ -3572,7 +3572,7 @@ The dashboard page contains information about:
 ➖➖➖➖➖➖➖➖➖➖
 
 
-![allRunServer.png](https://github.com/Gibiscus/wiki/blob/main/allRunServer.png)
+![allRunServer.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/allRunServer.png)
 
 
 
@@ -3583,7 +3583,7 @@ The dashboard page contains information about:
 
 ➖➖➖➖➖➖➖➖➖➖
 
-![StepServerReport.png](https://github.com/Gibiscus/wiki/blob/main/StepServerReport.png)
+![StepServerReport.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/StepServerReport.png)
 
 
 
@@ -3595,7 +3595,7 @@ The dashboard page contains information about:
 
 ➖➖➖➖➖➖➖➖➖➖
 
-![comparisonServer.png](https://github.com/Gibiscus/wiki/blob/main/comparisonServer.png) 
+![comparisonServer.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/comparisonServer.png) 
 
 
 
@@ -3608,7 +3608,7 @@ Ability to view all the screenshots of each WEB step
 ➖➖➖➖➖➖➖➖➖➖
 
 
-![screenServerReport.png](https://github.com/Gibiscus/wiki/blob/main/screenServerReport.png)
+![screenServerReport.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/screenServerReport.png)
 
 
 
@@ -3619,7 +3619,7 @@ Ability to view all the screenshots of each WEB step
 
 ➖➖➖➖➖➖➖➖➖➖
 
-![stackTraceServer.png](https://github.com/Gibiscus/wiki/blob/main/stackTraceServer.png)
+![stackTraceServer.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/stackTraceServer.png)
 
 
 
