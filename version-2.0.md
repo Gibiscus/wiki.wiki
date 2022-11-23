@@ -6,7 +6,7 @@
 
 _Cost Optimization Testing tool_:
 ***
-An accessible and functionally unlimited framework for developing automated tests, which is easily integrated with CI/CD development tools, and can test UI / REST - API within one test scenario with the ability to interact with multiple databases and API.
+An accessible and functionally unlimited framework for developing automated tests, which is easily integrated with CI/CD development tools, and can test WEB / REST - API within one test scenario with the ability to interact with multiple databases and API.
 
 
 
@@ -161,7 +161,7 @@ It usually takes 1-3 minutes to launch a site.
   - 🌎 High level of cross-browser 
   - 📷 Screenshot errors fixation of a tested scenario
   - 📦 Consistent and clear tag structure out of the box
-  - 🔀 UI/API testing, within one test scenario
+  - 🔀 WEB/API testing, within one test scenario
   - 🔑 Custom authorization
   - 🔌 Ability to work with multiple databases and APIs using aliases
   - 📊 Reporting Tool
@@ -199,12 +199,14 @@ Cross Browser Testing with COTT is easy:
 Browser settings configuration structure:
 
 ```xml
-    <ui enabled="true">
-        <browserSettings>
-            <takeScreenshotOfEachUiCommand enable="true"/>
-            <webElementAutowait seconds="5"/>
-            <browsers>
+    <web enabled="true">
+        <baseUrl>http://localhost:4444</baseUrl>
 
+        <browserSettings>
+            <takeScreenshots enable="false"/>
+            <elementAutowait seconds="3"/>
+
+            <browsers>
                 <chrome enable="true" maximizedBrowserWindow="true" headlessMode="false" browserWindowSize="800x600">
                     <browserType>
                         <localBrowser/>
@@ -252,7 +254,7 @@ Browser settings configuration structure:
 
 
 ### ```Screenshots```
-There is a tag in the global configuration file called `<takeScreenshotOfEachUiCommand>` - which is a function that captures each step of UI scenario execution
+There is a tag in the global configuration file called `<takeScreenshots>` - which is a function that captures each step of WEB scenario execution
 
 Advantages:
 
@@ -288,13 +290,13 @@ COTT has an easy to understand and functional set of tags with a uniform structu
 
 
 ```sh
-'UI script'
+'WEB script'
 ```
 
 
 ```xml
 
-<ui comment="Start UI scenario">
+<web comment="Start WEB scenario">
 
     <input comment="Input 'Email'"
            locatorId="locator.email"
@@ -306,7 +308,7 @@ COTT has an easy to understand and functional set of tags with a uniform structu
 
     <click comment="Click on 'Log in' button" locatorId="locator.logInButton"/>
 
-</ui>
+</web>
 
 <postgres comment="Check all user's in system" alias="Api_Alias" file="expected_2.json">
     <query>SELECT * FROM t_user</query>
@@ -323,7 +325,7 @@ COTT has an easy to understand and functional set of tags with a uniform structu
 
 ```xml
  `   <http comment="Re-login to get a new JWT token" alias="SHOPIZER">`
-        `<post url="/api/v1/customer/login">`
+        `<post endpoint="/api/v1/customer/login">`
             `<response code="200" file="expected_28.json"/>`
             `<body>`
                 `<from file="request_28.json"/>`
@@ -346,10 +348,10 @@ To compose a test scenario, you only need to set the necessary values ​​​�
 ***
 
 
-### `UI/API testing, within one test scenario`
+### `WEB/API testing, within one test scenario`
 
 
-One of the main features of COTT is that within one test scenario with a convenient structure and easy-to-read scripts, we can simultaneously test both `UI` and perform `REST - API` - testing using a variety of approaches such as Data Driven Testing, Behavior Driven Development, Test Driven Development and others. We can also easily access the database and declare variables.
+One of the main features of COTT is that within one test scenario with a convenient structure and easy-to-read scripts, we can simultaneously test both `WEB` and perform `REST - API` - testing using a variety of approaches such as Data Driven Testing, Behavior Driven Development, Test Driven Development and others. We can also easily access the database and declare variables.
 
 
 ```sh
@@ -372,11 +374,11 @@ Advantages of end2end testing:
 ```
 
 ```xml
-   <ui comment="Start UI action">
+   <web comment="Start WEB action">
         
         <click comment="Click on 'Add to cart' 'Spring in Action' book"
                locatorId="shopizer.addToCartSpringBook"/>
-    </ui>
+    </web>
 
 
   <var comment="Create variable for shp_cart_code value " name="CART_CODE">
@@ -385,7 +387,7 @@ Advantages of end2end testing:
 
 
  <http comment="Make sure the order is added to the cart" alias="API">
-        <get url="/api/v1/cart/{{CART_CODE}}">
+        <get endpoint="/api/v1/cart/{{CART_CODE}}">
             <response code="200" file="expected_18.json"/>
         </get>
     </http>
@@ -637,13 +639,13 @@ rm -f ./shell-1.json
 
 ***
 
-* `Variations` - Folder in which a data set is created and stored for interacting with the UI (in the format `csv` )
+* `Variations` - Folder in which a data set is created and stored for interacting with the WEB (in the format `csv` )
 
 
 ***
 
 
-* Folder `locators` - Folder where element locators are stored (For interaction with UI) 
+* Folder `locators` - Folder where element locators are stored (For interaction with WEB) 
 
 * Inside of locators folder there should be such folders as:
 * > `component` - a folder for storing locators that refers to the `footer`, `header` elements of the pages. (It is recommended to separate these locators for structuredness and ease of use)
@@ -684,7 +686,7 @@ This way we will be able to pass locators that are in the component folder to th
     </overview>
 
     <tags>
-        <tag>UI</tag>
+        <tag>WEB</tag>
     </tags>
 ```
 
@@ -717,7 +719,7 @@ The set of basic tags for configuration global.config.xml:
 <runScenariosByTag>
 <report>
 <auth authStrategy>
-<ui>
+<web>
 <integrations>
 ```
 
@@ -753,7 +755,7 @@ Contains a flag:
 
 ```xml
     <runScenariosByTag enable="true">
-        <tag name="UI" enable="true"/>
+        <tag name="WEB" enable="true"/>
         <tag name="API" enable="false"/>
     </runScenariosByTag>
 ```
@@ -795,15 +797,15 @@ When configuring `<runScenariosByTag>` - you have the ability to create your own
 
 
 
-`<ui>`  -  is intended to set configurations of the UI part
+`<WEB>`  -  is intended to set configurations of the WEB part
 
-When this tag is opened, a list of internal UI tags appears that must be filled in, to set the configuration.
-Tags inside UI:
+When this tag is opened, a list of internal WEB tags appears that must be filled in, to set the configuration.
+Tags inside WEB:
 
 ```xml
 <browserSettings>
-<takeScreenshotOfEachUiCommand>
-<webElementAutowait>
+<takeScreenshots>
+<elementAutowait>
 <browsers>
 <chrome>
 <opera>
@@ -820,7 +822,7 @@ Tags inside UI:
 ```
 
 
-> *  UI config
+> *  WEB config
 
 
 ***
@@ -886,14 +888,14 @@ After the installation is completed and the global-config.xml file is formed, yo
 ***
 
 
-# `UI - Scripts`
+# `WEB - Scripts`
 
 
 
 ## Locators
 
 
-Before describing the `UI` related tags, it is necessary to know how to create a locator and connect it to a scenario
+Before describing the `WEB` related tags, it is necessary to know how to create a locator and connect it to a scenario
 
 
 Available types of locators:
@@ -973,14 +975,14 @@ This is exactly how we implement the interaction between the locator and tags.
 ## `Global tag`
 
 
-The <ui> tag is the main interpreter, containing a set of all tags for interacting with the user interface, which will be described below.
+The <web> tag is the main interpreter, containing a set of all tags for interacting with the user interface, which will be described below.
 
 
-An example of using the <ui> tag:
+An example of using the <web> tag:
 
 
 ```xml
- <ui comment="Start UI scripts">
+ <web comment="Start web scripts">
 
         <navigate command="to" comment="Go to base page"
                   path="/shop/"/>
@@ -991,14 +993,14 @@ An example of using the <ui> tag:
         <click comment="Click on the 'Shopizer' website link which opens in a new window" 
                locatorId="shopizer.webSiteShopizer"/>
 
-    </ui>
+    </web>
 ```
 
 ***
 
 
 
-### `UI tag's`:
+### `WEB tag's`:
 
 >* click
 >* input
@@ -1114,7 +1116,7 @@ Tag of interaction with `select` function
 ```xml
 <navigate>
 ```
-A tag that allows you to navigate through UI pages using a `URL`
+A tag that allows you to navigate through WEB pages using a `URL`
 
 
 > To use, you only need to add the path to the desired page, as by default your base URL will be used, which is specified in the configuration settings.
@@ -1339,7 +1341,7 @@ A tag that allows you to close the current browser tab
 
 A tag that allows you to repeat any action used in the tags above
 
-> Used both inside and outside the `UI` tag
+> Used both inside and outside the `WEB` tag
 
 
 ```xml
@@ -1378,7 +1380,7 @@ What are ‘variations’ in COTT?
 CSV is a file that contains compiled QA-data for testing
 
 
->Variations play an important role in writing UI automated tests.
+>Variations play an important role in writing WEB automated tests.
 When your QA specialists are faced with testing the functionality of the fields and selectors, using 'variations' they will be able to prepare the necessary data set in a short time, which will be in a tabular form inside the csv file, and easily test the validation with the main functionality of the fields and selectors.
 
 
@@ -2396,7 +2398,7 @@ COTT has informative and easy to read logs
 
 
 
-## `UI` log's structure
+## `WEB` log's structure
 
 * An example of tags display: 
 
@@ -2428,7 +2430,7 @@ COTT has informative and easy to read logs
 * In the `<click>` tag we see:
 
 > * Comment - a unique parameter for each tag that describes the action of the step
-> * Locator - passed `UI` interaction element, with folder name, and unique element name
+> * Locator - passed `WEB` interaction element, with folder name, and unique element name
 > * Execution time - a unique value for each tag that prints the execution time of each command
 
 ➖➖➖➖➖➖➖➖➖➖
@@ -2436,7 +2438,7 @@ COTT has informative and easy to read logs
 * In the `<input>` tag we see:
 
 > * Comment - a unique parameter for each tag that describes the action of the step
-> * Locator - passed `UI` interaction element, with folder name, and unique element name
+> * Locator - passed `WEB` interaction element, with folder name, and unique element name
 > * Value - output of the passed value
 > * Execution time - a unique value for each tag that prints the execution time of each command
 
@@ -2550,7 +2552,7 @@ Migration to any of the databases is easy to do with the global tag ` <migrate>`
 After the data has been uploaded to the selected database, the QA specialist can create effective test cases, perform data-based testing and use http, SQL queries to interact with the system.
 This method covers all sections of the code and the system as a whole with tests, allows you to effectively create integration tests and conduct high-quality regression of the product.
  
-* Data-Driven Testing is also great for UI testing.
+* Data-Driven Testing is also great for WEB testing.
 It allows you to track down a large number of bugs at an early stage of development.
 Especially effective for:
  
@@ -2589,7 +2591,7 @@ On this page, we'll take a look at how easy it is:
 
 - ⚙️ Set up a global configuration file
 - ▶️ Run scripts
-- 🔧 Create the first UI script
+- 🔧 Create the first WEB script
 - ⛏ Create an API script
 - 🛠 Create merge script
 - 🔍 View script logs
@@ -2655,10 +2657,10 @@ Step:4
 
 
 ```xml
-<ui>
+<web>
 ```
 
-* Open `<ui>` tag to configure cross browser
+* Open `<web>` tag to configure cross browser
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 > You have the opportunity to choose flexible configuration settings for one or more types of browsers individually
@@ -2670,7 +2672,7 @@ Step:4
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
 
-Main tags for opening `<ui>` tag:
+Main tags for opening `<web>` tag:
 
 
 ```xml
@@ -2690,7 +2692,7 @@ Main tags for opening `<ui>` tag:
 Tags inside `<browserSettings>`:
 
 ```xml
-<takeScreenshotOfEachUiCommand> 
+<takeScreenshots> 
 ```
 
 > * To enable or disable the screenshot mode
@@ -2719,7 +2721,7 @@ Tags inside `<browserSettings>`:
 
 > *  Designed to wait and get elements `<id>`, `<class>`, `<xpath>` from the tree
 
-> *  `<webElementAutowait>` - will work until it finds the page element you needed
+> *  `<elementAutowait>` - will work until it finds the page element you needed
 
 
 Has a parameter `seconds="5"` - to assign a timeout
@@ -2924,7 +2926,7 @@ Step:5
 
 
 
-# Create UI test-script
+# Create WEB test-script
 
 Step:1
 
@@ -2941,7 +2943,7 @@ Step:2
 
 > * Open `locators` folder
 
-> * Create a file called `UI` page in the format: `registration.xml`
+> * Create a file called `WEB` page in the format: `registration.xml`
 
 > * Inside the created file - open the `<page>` tag - fill in the data
 
@@ -3003,7 +3005,7 @@ Step:3
 
 
 
-> * Open up `UI` tag in `scenario.xml` and start writing your tested scenario
+> * Open up `WEB` tag in `scenario.xml` and start writing your tested scenario
 
 
 ![choseUItag.png](https://github.com/Gibiscus/wiki/blob/main/choseUItag.png)
@@ -3015,10 +3017,10 @@ Step:3
 ***
 
 
-## YouTube Instructions `UI`
+## YouTube Instructions `WEB`
 
 
-> Instructions for working with the `UI` test scenario
+> Instructions for working with the `WEB` test scenario
 
 ```sh
 'To start, click on the running line'
@@ -3043,7 +3045,7 @@ Steps:
 
 > * In an already created scenario or in a new one created:
 
-> * Make sure that `UI` tag is closed or absent
+> * Make sure that `WEB` tag is closed or absent
 
 > * Open `http` tag
 
@@ -3151,11 +3153,11 @@ Steps:
 
 
 
-# Merge test (UI/API)
+# Merge test (WEB/API)
 
 > More possibilities
 
-> UI & API in one tested scenario
+> WEB & API in one tested scenario
 
 > High coverage level
 
@@ -3503,7 +3505,7 @@ To set up Reporting Tool configurations:
 
 
 *  Ability to view every step of the test scenario 
-*  Opening the screenshots of each UI step 
+*  Opening the screenshots of each WEB step 
 
 ➖➖➖➖➖➖➖➖➖➖
 
@@ -3600,7 +3602,7 @@ The dashboard page contains information about:
 
 ***
 
-Ability to view all the screenshots of each UI step
+Ability to view all the screenshots of each WEB step
 
 ➖➖➖➖➖➖➖➖➖➖
 
