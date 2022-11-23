@@ -2410,7 +2410,7 @@ COTT has informative and easy to read logs
 
 
 
-![uiLog's.png](https://github.com/Gibiscus/wiki/blob/main/uiLog's.png)
+![web log's sturture.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/web%20log's%20sturture.png)
 
 
 ***
