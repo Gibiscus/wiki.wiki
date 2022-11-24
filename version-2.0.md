@@ -3338,8 +3338,8 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
 
 
-
-  > 2. Install Android studio
+  ## Install Android Studio
+  > 2. Install Android studio 
      https://developer.android.com/studio
    or download Xcode from AppStore)
 
