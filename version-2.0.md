@@ -3338,8 +3338,18 @@ You also have the opportunity to run mobile tests using Appium server and Androi
      https://developer.android.com/studio
    or download Xcode from AppStore)
 
- * Сreate the emulator in Android Studio 
- *
+ * Сreate the emulator in Android Studio, choose emulator, example Pixel 6
+ ![firstAndroidStudio.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/firstAndroidStudio.png)
+
+
+
+ * Next step need choose Android Version
+ ![secondAndroidStudio.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/secondAndroidStudio.png)
+
+
+
+ * Choose name emulator and click finish
+ ![thirdAndroidStudio.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/thirdAndroidStudio.png)
 
 
 
