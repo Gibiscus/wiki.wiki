@@ -3148,7 +3148,7 @@ Steps:
 ⤵️⤵️⤵️
 
 
-![request_file.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/request_file.png)
+![requestEndpoint.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/requestEndpoint.png)
 
 
 
