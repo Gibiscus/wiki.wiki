@@ -3128,7 +3128,7 @@ Steps:
 
 ⤵️⤵️⤵️
 
-![body for endpoint .png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/body%20for%20endpoint%20.png)
+![bodyFromEndpoint .png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/bodyFromEndpoint%20.png)
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
