@@ -1220,9 +1220,9 @@ A tag that allows you to scroll the page to a specific element
 * value="" - takes default value in pixels
 
 ```xml
-    <scroll comment="Scroll Down" value="1024" direction="down"/>
+    <scroll comment="Scroll Down" value="1024" direction="down" measure="pixel" type="page"/>
 
-    <scroll comment="Scroll UP" value="976" direction="up"/>
+    <scroll comment="Scroll UP" value="976" direction="down" measure="pixel" type="page"/>
 ```
 
 
@@ -1230,9 +1230,9 @@ A tag that allows you to scroll the page to a specific element
 * value="" - has a maximum value of 100 (when scrolling as a percentage)
 
 ```xml
-    <scroll comment="Scroll Down in percent" value="60" measure="percent" direction="down"/>
+    <scroll comment="Scroll Down in percent" value="60" direction="down" measure="percent" type="page"/>
 
-    <scroll comment="Scroll Up in percent" value="80" measure="percent" direction="up"/>
+    <scroll comment="Scroll Up in percent" value="80" direction="up" measure="percent" type="page"/>
 ```
 
 
