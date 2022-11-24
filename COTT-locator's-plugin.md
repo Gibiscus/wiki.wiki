@@ -7,7 +7,15 @@
 <h3 align="center">Collect all locators in 2 clicks </h3>
 
 ***
+In this documentation, you will learn about:
 
+* 🆙 [How to install COTT locator's plugin ](https://github.com/Gibiscus/wiki/wiki/version-1.0#installation "How to quickly install COTT")
+* 👐🏻 [How easy it is to interact with COTT locator's plugin ](https://github.com/Gibiscus/wiki/wiki/Ease-to-use "Convenience and ease to use of COOT")
+
+* 📁 [How to collect the first list of locators](https://github.com/Gibiscus/wiki/wiki/Getting-Started "Get started")
+* 🎯 [Features COTT locator's plugin](https://github.com/Gibiscus/wiki/wiki/Features "Features")
+
+***
 
 
 COTT locator’s plugin - автоматизированный инструмент для сбора локаторов, который ускоряет процесс тестирования UI в разы, и позволяет более производительнее работать вашей команде  QA
