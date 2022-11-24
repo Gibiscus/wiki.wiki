@@ -3359,7 +3359,21 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
  
  * After these steps, you will see an emulator with the name you chose
+ * We launch the emulator and download the application from the Play Market or download it from third-party resources
  ![oneEmulator.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/oneEmulator.png)
+
+
+
+ * Run the downloaded application and open Logсat
+
+ * Clear logs on the left
+
+ * Enter the command in the search engine **.*android.intent.action.MAIN.***
+ 
+ ![androidStudioSetting.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/androidStudioSetting.png)
+
+ ## Сonfigurate global-config-file
+ > 3. Simple global configuration setup
 
 
 # Simple writing structure
