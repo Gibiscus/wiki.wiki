@@ -3094,7 +3094,7 @@ Steps:
 
 ⤵️⤵️⤵️
 
-![indicateEndpoint2.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/indicateEndpoint2.png)g)
+![indicateEndpoint2.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/indicateEndpoint2.png)
 
 
 
