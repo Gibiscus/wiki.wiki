@@ -3315,7 +3315,7 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
 ## Install Appium serve 
 
-  1. Install the Appium server:  https://github.com/appium/appium-desktop/releases/tag/v1.22.3-4
+  1. Install the Appium server:  https://github.com/appium/appium-desktop/releases/tag/v1.22.3-4  you can choose the version for Mac OS Windows and Linux
 
   * We use the default value host:0.0.0.0
   The default port is 4723, but you can choose another port that is convenient for you
