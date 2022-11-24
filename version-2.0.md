@@ -3331,6 +3331,9 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 ![appiumSecond.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/appiumSecond.png)
 
 
+* After this step we need to download Appium server
+! [serverLoading.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/serverLoading.png)
+
 
 
 
