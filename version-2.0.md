@@ -2959,7 +2959,7 @@ Step:1
 
 > * Create a file `scenario.xml` inside of the folder
 
-![scenarios_1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/scenarios_1.png)
+![webStructure.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/webStructure.png)
 
 
 ***
