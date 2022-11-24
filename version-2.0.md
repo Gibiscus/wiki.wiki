@@ -2975,7 +2975,7 @@ Step:2
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
 
-![locatorst_xsd.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/locatorst_xsd.png)
+![locators.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/locators.png)
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
