@@ -3369,6 +3369,8 @@ You also have the opportunity to run mobile tests using Appium server and Androi
  * Clear logs on the left
 
  * Enter the command in the search engine **.*android.intent.action.MAIN.***
+
+ * Find in the logs the value **cmp=com** We need this value in the config file
  
  ![StudioCmp.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/StudioCmp.png)
 
