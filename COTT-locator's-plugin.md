@@ -1,3 +1,6 @@
+![](https://komarev.com/ghpvc/?username=Gibiscus-username)
+
+
 # About Plugin
 
 <h1 align="center">COTT locator's plugin 💼
