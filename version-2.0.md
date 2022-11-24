@@ -2936,7 +2936,7 @@ Step:5
 
 >  After creating the configuration file, Edit Configuration in Test Runner
 
-![runner.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/data_version_2/runner.png)
+![runner.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/runner.png)
 
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
