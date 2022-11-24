@@ -3309,6 +3309,10 @@ COTT supports a set of integrations out-of-the-box that you can use to configure
 
 
 
+<h1 align="center">Mobile Configuration
+
+
+
 # Simple writing structure
 
 
@@ -3645,10 +3649,6 @@ Ability to view all the screenshots of each WEB step
 
 ![stackTraceServer.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/stackTraceServer.png)
 
-
-
-
-<h1 align="center">Mobile Configuration
 
 
 
