@@ -1466,7 +1466,7 @@ To include variations in a script, add the value to the schema path 'variations=
 
 ***
 
-![regfow.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/regfow.png)
+![variations WEB TEST.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/variations%20WEB%20TEST.png)
 
 > registerN - the name of the brought out `csv` file
 
