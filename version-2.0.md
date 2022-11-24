@@ -1368,6 +1368,27 @@ A tag that allows you expand the list `dropdown` which supports the function `ho
 ```
 
 
+***
+
+```xml
+ <image>
+```
+
+A tag that allows you to take screenshots full screen <compareWithFullScreen/>,
+```xml
+        <image comment="Add screenshot" file="page.png" highlightDifference="true">
+            <compareWithFullScreen/>
+        </image>
+```
+
+Also, using the tag, you can check the display of the image of some element <compareWith locator="image.book1"/>,
+```xml
+        <image comment="Compare image" file="picture.png" highlightDifference="true">
+            <compareWith locator="image.picture"/>
+        </image>
+```
+
+
 
 ***
 
