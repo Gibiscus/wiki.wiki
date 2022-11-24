@@ -2295,7 +2295,7 @@ COTT can run scenarios on unique tags that you create and assign to a specific s
 
 * Assigning a tag to a test script:
 
-![navigateWeb.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/navigateWeb.png)
+![includeregisterFlow.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/includeregisterFlow.png)
 
 
 ***
