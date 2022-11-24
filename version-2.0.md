@@ -3315,9 +3315,13 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
 ## Install Appium serve 
 
-  1. Firstly need installing Appium server:
+  1. Install the Appium server:
 
 https://github.com/appium/appium-desktop/releases/tag/v1.22.3-4
+
+  2. Install Android studio
+     https://developer.android.com/studio
+   or download Xcode from AppStore)
 
 
 
