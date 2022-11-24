@@ -2996,7 +2996,7 @@ Step:3
 > * Populate the list of dropdown tags
 
 
-![scenario get started.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/scenario%20get%20started.png)
+![tagsList.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/tagsList.png)
 
 
 
