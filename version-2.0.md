@@ -1017,6 +1017,7 @@ An example of using the <web> tag:
 >* closeSecondTab
 >* repeat
 >* hovers
+>* image
 
 
 ***
