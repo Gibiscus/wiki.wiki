@@ -3331,13 +3331,15 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 ![appiumSecond.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/appiumSecond.png)
 
 
-* After this step we need to download Appium server
-! [serverLoading.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/serverLoading.png)
+ * After this step we need to download Appium server
+
+ ![serverLoading.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/serverLoading.png)
 
 
 
 
-  2. Install Android studio
+
+  > 2. Install Android studio
      https://developer.android.com/studio
    or download Xcode from AppStore)
 
@@ -3355,6 +3357,9 @@ You also have the opportunity to run mobile tests using Appium server and Androi
  * Choose name emulator and click finish
  ![thirdAndroidStudio.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/thirdAndroidStudio.png)
 
+ 
+ * After these steps, you will see an emulator with the name you chose
+ ![oneEmulator.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/oneEmulator.png)
 
 
 # Simple writing structure
