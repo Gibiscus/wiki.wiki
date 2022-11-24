@@ -3313,7 +3313,7 @@ COTT supports a set of integrations out-of-the-box that you can use to configure
 
 You also have the opportunity to run mobile tests using Appium server and Android Studio or Xcode. Convenient separation between app testing and mobile browser testing using an emulator or a real device.Clearly adding information about devices in the global configuration.
 
-## Install Appium serve 
+## Install Appium server 
 
   1. Install the Appium server:  https://github.com/appium/appium-desktop/releases/tag/v1.22.3-4  you can choose the version for Mac OS Windows and Linux
 
