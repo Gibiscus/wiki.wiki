@@ -3322,9 +3322,11 @@ You also have the opportunity to run mobile tests using Appium server and Androi
   Need to go to change configuration
 ![appiumFirst.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/appiumFirst.png)
 
-  Specify the path Android_Dom, we need the final path / home / admin / Android / SDK
-  This folder can be found after installing Android Studio
-  Click after adding the path Save and Restart
+ > *  Specify the path Android_Dom, we need the final path / home / admin / Android / SDK
+
+ > *  This folder can be found after installing Android Studio
+
+ > * Click after adding the path Save and Restart
 
 ![appiumSecond.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/appiumSecond.png)
 
