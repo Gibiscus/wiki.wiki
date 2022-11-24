@@ -3033,7 +3033,7 @@ Step:3
 > * Open up `WEB` tag in `scenario.xml` and start writing your tested scenario
 
 
-![choseUItag.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/choseUItag.png)
+![openWebTags.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/openWebTags.png)
 
 
 
