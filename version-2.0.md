@@ -3438,11 +3438,13 @@ You also have the opportunity to run mobile tests using Appium server and Androi
   ## Using uiautomatorviewer
 
  * To interact, you will need to run the file `uiautomatorviewer`
- * For linux users, you need to enable the feature in order for it to run as an application
  * The file path is in the Android folder `/home/admin/Android/Sdk/tools/bin`
+ * For linux users, you need to enable the feature in order for it to run as an application
 
  ![linuxUser.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/linuxUser.png)
  
+
+
 
  
  
