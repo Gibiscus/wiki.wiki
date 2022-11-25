@@ -3414,9 +3414,9 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
  * app - you can write here path to your app and Appium will install it for you on current device
 
- * appPackage - We use for application todoist 'com.todoist' and you can use another application
+ * appPackage - We use for application todoist **com.todoist** and you can use another application
 
- * appActivity - We user for application 'com.todoist.alias.HomeActivityDefault' and you can use another application
+ * appActivity - We user for application **com.todoist.alias.HomeActivityDefault** and you can use another application
 
 
 # Simple writing structure
