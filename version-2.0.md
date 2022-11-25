@@ -3396,9 +3396,27 @@ You also have the opportunity to run mobile tests using Appium server and Androi
             </devices>
         </deviceSettings>
     </native>
-
-
  ```
+
+ * <native enabled="true/false“> add the ability to turn on/off all native configurations in general
+
+ * <appiumServerUrl> path to the port where your Appium server is running
+
+ **<device> tag where you specify your emulator/real device information:**
+ 
+ * platformName - gives you ability to choose android/iOS device
+
+ * enable -  ability to turn on/off your device
+
+ * udid - unique identifier of your device, you can get it in terminal
+
+ * deviceName - the name of your device, can see it in Android studio or get from terminal
+
+ * app - you can write here path to your app and Appium will install it for you on current device
+
+ * appPackage - you can see it in device settings or in AndroidStudio
+
+ * appActivity - you can see it in device settings or in AndroidStudio
 
 
 # Simple writing structure
