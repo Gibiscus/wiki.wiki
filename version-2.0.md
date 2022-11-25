@@ -3377,6 +3377,29 @@ You also have the opportunity to run mobile tests using Appium server and Androi
  ## Сonfigurate global-config-file
  > 3. Simple global configuration setup
 
+ * Let's use the example app Todoist, create global confing file
+ * Open tag `<native>`
+
+ ```xml
+ <native enabled="true">
+        <appiumServerUrl>http://127.0.0.1:4723/wd/hub</appiumServerUrl>
+        <deviceSettings>
+            <takeScreenshots enable="true"/>
+            <elementAutowait seconds="300"/>
+            <devices>
+                <device platformName="android" enabled="true">
+                    <udid>emulator-5554</udid>
+                    <deviceName>Pixel 5 API 30</deviceName>
+                    <appPackage>com.todoist</appPackage>
+                    <appActivity>com.todoist.alias.HomeActivityDefault</appActivity>
+                </device>
+            </devices>
+        </deviceSettings>
+    </native>
+
+
+ ```
+
 
 # Simple writing structure
 
