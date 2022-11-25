@@ -3311,7 +3311,7 @@ COTT supports a set of integrations out-of-the-box that you can use to configure
 
 <h1 align="center">Mobile Configuration📱
 
-You also have the opportunity to run mobile tests using Appium server and Android Studio or Xcode. Convenient separation between app testing and mobile browser testing using an emulator or a real device.Clearly adding information about devices in the global configuration. using settings global config file
+You also have the opportunity to run mobile tests using Appium server and Android Studio or Xcode. Convenient separation between app testing and mobile browser testing using an emulator . Clearly adding information about devices in the global configuration. using settings global config file
 
 ## Install Android Studio
   > 1. Install Android studio 
@@ -3345,7 +3345,7 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
  * Enter the command in the search engine **.*android.intent.action.MAIN.***
 
- * Find in the logs the value **cmp=com** We need this value in the config file
+ * Find in the logs the value **cmp=com** We need this value in the config file 
  
  ![androidSettings.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/androidSettings.png)
 
