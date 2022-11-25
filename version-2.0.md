@@ -3402,7 +3402,7 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
  * <appiumServerUrl> path to the port where your Appium server is running
 
- **<device> tag where you specify your emulator/real device information:**
+ **DEVICE tag where you specify your emulator/real device information:**
  
  * platformName - gives you ability to choose android/iOS device
 
