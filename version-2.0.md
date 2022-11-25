@@ -3421,6 +3421,23 @@ You also have the opportunity to run mobile tests using Appium server and Androi
  * `appActivity` - We use for application **com.todoist.alias.HomeActivityDefault** and you can use another application
 
 
+ ## Scenario for native tag
+
+ * The structure of the script file is very simple, the same as a WEB or API test
+ * All you need to do is open the `native` tag and you can start writing
+
+ ![scenarioNative.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/scenarioNative.png)
+  
+  **Locators can also be used, they are available in two versions:**
+
+ * id 
+ * xpath
+
+  **To interact, you will need to run the file `uiautomatorviewer`**
+ 
+ 
+
+
 # Simple writing structure
 
 
