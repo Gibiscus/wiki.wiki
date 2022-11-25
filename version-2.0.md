@@ -3313,33 +3313,8 @@ COTT supports a set of integrations out-of-the-box that you can use to configure
 
 You also have the opportunity to run mobile tests using Appium server and Android Studio or Xcode. Convenient separation between app testing and mobile browser testing using an emulator or a real device.Clearly adding information about devices in the global configuration. using settings global config file
 
-## Install Appium server 
-
-  1. Install the Appium server:  https://github.com/appium/appium-desktop/releases/tag/v1.22.3-4  you can choose the version for Mac OS Windows and Linux
-
-  * We use the default value host:0.0.0.0
-  The default port is 4723, but you can choose another port that is convenient for you
-  Need to go to change configuration
-![appiumFirst.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/appiumFirst.png)
-
-* Specify the path Android_Home, we need the final path / home / admin / Android / SDK
-
-* This folder can be found after installing Android Studio
-
-* Click after adding the path Save and Restart
-
-![appiumSecond.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/appiumSecond.png)
-
-
- * After this step we need to download Appium server
-
- ![serverLoading.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/serverLoading.png)
-
-
-
-
-  ## Install Android Studio
-  > 2. Install Android studio 
+## Install Android Studio
+  > 1. Install Android studio 
      https://developer.android.com/studio
    or download Xcode from AppStore)
 
@@ -3373,6 +3348,33 @@ You also have the opportunity to run mobile tests using Appium server and Androi
  * Find in the logs the value **cmp=com** We need this value in the config file
  
  ![androidSettings.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/androidSettings.png)
+
+## Install Appium server 
+
+  2. Install the Appium server:  https://github.com/appium/appium-desktop/releases/tag/v1.22.3-4  you can choose the version for Mac OS Windows and Linux
+
+  * We use the default value host:0.0.0.0
+  The default port is 4723, but you can choose another port that is convenient for you
+  Need to go to change configuration
+![appiumFirst.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/appiumFirst.png)
+
+* Specify the path Android_Home, we need the final path / home / admin / Android / SDK
+
+* This folder can be found after installing Android Studio
+
+* Click after adding the path Save and Restart
+
+![appiumSecond.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/appiumSecond.png)
+
+
+ * After this step we need to download Appium server
+
+ ![serverLoading.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/serverLoading.png)
+
+
+
+
+  
 
  ## Сonfigurate global-config-file
  > 3. Simple global configuration setup
