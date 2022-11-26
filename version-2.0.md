@@ -3442,6 +3442,18 @@ You also have the opportunity to run mobile tests using Appium server and Androi
  * For linux users, you need to enable the feature in order for it to run as an application
 
  ![linuxUser.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/linuxUser.png)
+
+  ## Using locator's
+ Thanks to `uiautomatorviewer` you can select locators by simply clicking on one of the elements, you can also:
+
+ * 📂You сan upload saved screenshots from folder.
+ * 📲You can take a screenshot of the screen, provided that Android Studio is running.
+ * 🗂You can save screenshots in folders
+
+ After launching the emulator and application the Android Studio in `uiautomatorviewer` need to take a screenshot of the device
+
+ ![deviceScreenshot.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/deviceScreenshot.png)
+
  
 
 
