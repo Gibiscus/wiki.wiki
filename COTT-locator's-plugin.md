@@ -13,12 +13,23 @@ In this documentation, you will learn about:
 * 🎯 [Features COTT locator's plugin](https://github.com/Gibiscus/wiki/wiki/COTT-locator's-plugin#features "Features")
 ***
 
+We all know how laborious the process of collecting locators is.
 
-COTT locator’s plugin - автоматизированный инструмент для сбора локаторов, который ускоряет процесс тестирования UI в разы, и позволяет более производительнее работать вашей команде  QA
+That is why we have found a solution for you.
 
-COTT locator’s plugin - инструмент который является неотъемлемой частью каждого QA который использует Cost Optimization Testing Tool
+The COTT locator plugin is a tool for collecting locators that will make UI testing automation more efficient and easier to use, the COTT locator plugin will significantly speed up your QA work, which will allow you to cover the necessary functionality with tests in a short period of time
 
-COTT locator’s plugin - инструмент который поможет собрать локаторы, с любой страницы за 5 секунд, и сразу же использовать их в вашем тестовом сценарии
+
+> * `COTT locator’s plugin` - a tool that is an integral part of every QA specialist who uses the COTT
+
+> * `COTT locator’s plugin` - a tool that will help you collect locators from a page in 2 clicks and immediately use them in your test script
+
+> * `COTT locator’s plugin` - an automated tool for collecting locators that speeds up the UI testing process at times, and allows your QA team to work more productively
+
+
+
+
+
 
 
 
