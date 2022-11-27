@@ -3421,7 +3421,7 @@ You also have the opportunity to run mobile tests using Appium server and Androi
  * `appActivity` - We use for application **com.todoist.alias.HomeActivityDefault** and you can use another application
 
 
- ## Scenario for native tag
+ ## Scenario for `<native>` tag
 
  * The structure of the script file is very simple, the same as a WEB or API test
  * All you need to do is open the `native` tag and you can start writing
@@ -3491,6 +3491,45 @@ You also have the opportunity to run mobile tests using Appium server and Androi
     </locator>
   ```
  ![xpathText.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/xpathText.png)
+
+
+ ## Scenario for `<mobileBrowser>` tag
+
+ * The structure of the script file is very simple, the same as a WEB or API test
+
+ * All you need to do is open the `mobileBrowser` tag and you can start writing
+
+ ```xml
+  <mobilebrowser enabled="true">
+        <baseUrl>http://10.0.2.2:3000</baseUrl>
+        <appiumServerUrl>http://localhost:4723/wd/hub</appiumServerUrl>
+        <deviceSettings>
+            <takeScreenshots enable="true"/>
+            <elementAutowait seconds="300"/>
+            <devices>
+                <device platformName="android" enabled="true">
+                    <udid>emulator-5554</udid>
+                    <deviceName>Pixel 5 API 29</deviceName>
+                </device>
+            </devices>
+        </deviceSettings>
+   </mobilebrowser>
+ ```
+
+  * `<mobilebrowser enabled="true/false“>` add the ability to turn on/off all mobilebrowser configurations in general
+
+  * `<appiumServerUrl>` path to the port where your Appium server is running
+
+  * `<device>` tag where you specify your emulator/real device information:
+
+  * `platformName` - gives you ability to choose android/iOS device
+
+  * `enable` -  ability to turn on/off your device
+
+  * `udid` - unique identifier of your device, you can get it in terminal
+
+  * `deviceName` - the name of your device, can see it in Android studio or get from terminal
+
 
  
 
