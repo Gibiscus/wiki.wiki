@@ -26,7 +26,7 @@ The COTT locator plugin is a tool for collecting locators that will make UI test
 
 > * `COTT locator’s plugin` - an automated tool for collecting locators that speeds up the UI testing process at times, and allows your QA team to work more productively
 
-
+![locator-_online-video-cutter.co.gif](https://github.com/Gibiscus/wiki/blob/main/data_version_2/locator-_online-video-cutter.co.gif)
 
 
 
