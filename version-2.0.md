@@ -3493,6 +3493,16 @@ You also have the opportunity to run mobile tests using Appium server and Androi
  ![xpathText.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/xpathText.png)
 
 
+ ## An example test case can be viewed on our YouTube channel.
+
+ ⤵️
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+channel/>)](https://www.youtube.com/watch?v=kQzk40y7mrs)
+
+⤴️
+
+***
+
  ## Scenario for `<mobileBrowser>` tag
 
  * The structure of the script file is very simple, the same as a WEB or API test
