@@ -28,7 +28,6 @@ The COTT locator plugin is a tool for collecting locators that will make UI test
 
 
 
-![locator.gif](https://github.com/Gibiscus/wiki/blob/main/data_version_2/locator.gif)
 
 
 
