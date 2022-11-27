@@ -3525,6 +3525,8 @@ You also have the opportunity to run mobile tests using Appium server and Androi
         </deviceSettings>
    </mobilebrowser>
  ```
+  
+  * `<baseUrl>http://10.0.2.2:3000</baseUrl>`specifies the standard address for connecting the local host
 
   * `<mobilebrowser enabled="true/false“>` add the ability to turn on/off all mobilebrowser configurations in general
 
@@ -3540,7 +3542,15 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
   * `deviceName` - the name of your device, can see it in Android studio or get from terminal
 
+  ***
 
+  * To connect to a `<mobileBrowser>` on a local server, you will need to set up a `<baseUrl>`
+
+  * Which uses the standard `http://10.0.2.2:` and after you need to specify your localhost to which you are connecting
+
+  * Set up your docker and specify your local connection settings
+
+ ![configDocker1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/configDocker1.png) 
  
 
  
