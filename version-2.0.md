@@ -3557,9 +3557,9 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 # Test video still in progress on Linux and iOS
 
 
-⤵️
 
-⤴️
+![PleaseStadBy.gif](https://github.com/Gibiscus/wiki/blob/main/data_version_2/PleaseStadBy.gif)
+
  
 
 
