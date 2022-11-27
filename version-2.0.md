@@ -3481,6 +3481,8 @@ You also have the opportunity to run mobile tests using Appium server and Androi
     </locator>
 
   ```
+ ![contentDesc.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/contentDesc.png)
+
  2. Using `//` with `class` with `[@text='name']`.
 
   ```xml
@@ -3488,6 +3490,7 @@ You also have the opportunity to run mobile tests using Appium server and Androi
          <xpath>//android.widget.nameClass[@text='name']</xpath>
     </locator>
   ```
+ ![xpathText.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/xpathText.png)
 
  
 
