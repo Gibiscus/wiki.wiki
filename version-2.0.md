@@ -3465,7 +3465,7 @@ You also have the opportunity to run mobile tests using Appium server and Androi
  * Example of using resource `<id>` locator:
 
  ```xml
-     <locator locatorId="plus">
+     <locator locatorId="name">
           <id>com.todoist:id/fab</id>
      </locator>
 
@@ -3476,7 +3476,7 @@ You also have the opportunity to run mobile tests using Appium server and Androi
  1. Using `//` with `class` with `[@content-desc='name']`.
 
   ```xml
-    <locator locatorId="options">
+    <locator locatorId="name">
          <xpath>//android.widget.nameClass[@content-desc='name']</xpath>
     </locator>
 
@@ -3484,7 +3484,7 @@ You also have the opportunity to run mobile tests using Appium server and Androi
  2. Using `//` with `class` with `[@text='name']`.
 
   ```xml
-    <locator locatorId="priority">
+    <locator locatorId="name">
          <xpath>//android.widget.nameClass[@text='name']</xpath>
     </locator>
   ```
