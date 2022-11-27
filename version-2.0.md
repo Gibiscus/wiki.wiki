@@ -3462,7 +3462,7 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
  ![locatorId.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/locatorId.png)
 
- * Example of using resource `id` locator
+ * Example of using resource `<id>` locator:
 
  ```xml
      <locator locatorId="plus">
@@ -3470,6 +3470,26 @@ You also have the opportunity to run mobile tests using Appium server and Androi
      </locator>
 
  ```
+
+ * It is also possible to use `<xpath>` this locator is divided into two types:
+ 
+ 1. Using `//` with `class` with `[@content-desc='name']`.
+
+  ```xml
+    <locator locatorId="options">
+         <xpath>//android.widget.nameClass[@content-desc='name']</xpath>
+    </locator>
+
+  ```
+ 2. Using `//` with `class` with `[@text='name']`.
+
+  ```xml
+    <locator locatorId="priority">
+         <xpath>//android.widget.nameClass[@text='name']</xpath>
+    </locator>
+  ```
+
+ 
 
  
  
