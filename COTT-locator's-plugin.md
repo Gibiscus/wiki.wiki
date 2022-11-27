@@ -35,6 +35,7 @@ The COTT locator plugin is a tool for collecting locators that will make UI test
 ## Installation
 
 
+
 ## Plugin operation
 
 ## How to collect the first locators
