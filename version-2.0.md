@@ -3453,6 +3453,26 @@ You also have the opportunity to run mobile tests using Appium server and Androi
  After launching the emulator and application the Android Studio in `uiautomatorviewer` need to take a screenshot of the device
 
  ![deviceScreenshot.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/deviceScreenshot.png)
+ 
+ **After taking a screenshot of the screen, you have the opportunity to select locators**
+
+
+ * For `<id>` locator select `resource-id` just need to copy and paste it into the locator
+
+
+ ![locatorId.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/locatorId.png)
+
+ * Example of using resource `id` locator
+
+ ```xml
+     <locator locatorId="plus">
+          <id>com.todoist:id/fab</id>
+     </locator>
+
+ ```
+
+ 
+ 
 
  
 
