@@ -3550,7 +3550,7 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
   * Set up your docker and specify your local connection settings
 
- ![configDocker1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/configDocker1.png) 
+ ![configDocker1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/configDocker1.png) ![configDocker.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/configDocker.png)
  
  
 
