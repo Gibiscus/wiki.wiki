@@ -1203,7 +1203,7 @@ As a confirmation, you will need to create element’s `locatorId` of the needed
 ```xml
  <assert comment="Verify that the transition to the previous page was successful" 
        locatorId="billing.billingPositiveAssert"  - the name of element locator of the needed page
-           attribute="id">    - attribute choice ( id, class, xpath, html )
+           attribute="id">    - attribute choice ( type, autocomplete, name, placeholder )
            <content>
                    register_profile-photo_input    - the element itself 
           </content>
