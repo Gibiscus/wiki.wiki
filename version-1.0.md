@@ -323,7 +323,7 @@ COTT has an easy to understand and functional set of tags with a uniform structu
 
 ```xml
  `   <http comment="Re-login to get a new JWT token" alias="SHOPIZER">`
-        `<post endpoint="/api/v1/customer/login">`
+        `<post url="/api/v1/customer/login">`
             `<response code="200" file="expected_28.json"/>`
             `<body>`
                 `<from file="request_28.json"/>`
@@ -385,7 +385,7 @@ Advantages of end2end testing:
 
 
  <http comment="Make sure the order is added to the cart" alias="API">
-        <get endpoint="/api/v1/cart/{{CART_CODE}}">
+        <get url="/api/v1/cart/{{CART_CODE}}">
             <response code="200" file="expected_18.json"/>
         </get>
     </http>
@@ -1881,7 +1881,7 @@ Declaration of variable with data extraction:
 
 ```xml
 <http comment="Get user profile" alias="API">
-        <get endpoint="/api/v1/profile">
+        <get url="/api/v1/profile">
             <response code="200" file="expected_1.json"/>
             <header name="Authorization" data="Bearer {{TOKEN}}"/> - variable usage
         </get>
@@ -1908,7 +1908,7 @@ HTTP in a test scenario
 
 ```xml
   <http comment="Check the ability login system" alias="API">  - action description + alias API
-      <post endpoint="/api/v1/login"> - indication of the type of request + used endpoint
+      <post url="/api/v1/login"> - indication of the type of request + used url
         <response code="200" file="expected_1.json"/>  - response code + expected result
           <body> 
                   <from file="request_1.json"/> - transfer of the request body
@@ -1921,7 +1921,7 @@ HTTP in a test scenario
          path="$.body.token"/>
 
    <http comment="Get user profile" alias="API">
-        <get endpoint="/api/v1/profile">
+        <get url="/api/v1/profile">
             <response code="200" file="expected_1.json"/>
             <header name="Authorization" data="Bearer {{profile}}"/> - variable usage
         </get>
@@ -2078,7 +2078,7 @@ The `<auth>` tag is mainly used for REST - API - testing - as it allows you to p
 
     <auth comment="Test case for auth tag" apiAlias="SHOPIZER" credentials="jwt_user.json" loginEndpoint="/api/v1/customer/login">
         <http comment="Get all stores in system" alias="SHOPIZER">
-            <get endpoint="/api/v1/auth/customers/profile">
+            <get url="/api/v1/auth/customers/profile">
                 <response code="200" file="expected_3.json"/>
             </get>
         </http>
