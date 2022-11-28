@@ -994,6 +994,7 @@ This is exactly how we implement the interaction between the locator and tags.
 
 
 The <web> tag is the main interpreter, containing a set of all tags for interacting with the user interface, which will be described below.
+Сan use third party link navigation.
 
 
 An example of using the <web> tag:
