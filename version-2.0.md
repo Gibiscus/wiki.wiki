@@ -1929,7 +1929,7 @@ Declaration of variable with data extraction:
 
 ```xml
 <http comment="Get user profile" alias="API">
-        <get url="/api/v1/profile">
+        <get endpoint="/api/v1/profile">
             <response code="200" file="expected_1.json"/>
             <header name="Authorization" data="Bearer {{TOKEN}}"/> - variable usage
         </get>
@@ -1956,7 +1956,7 @@ HTTP in a test scenario
 
 ```xml
   <http comment="Check the ability login system" alias="API">  - action description + alias API
-      <post url="/api/v1/login"> - indication of the type of request + used endpoint
+      <post endpoint="/api/v1/login"> - indication of the type of request + used endpoint
         <response code="200" file="expected_1.json"/>  - response code + expected result
           <body> 
                   <from file="request_1.json"/> - transfer of the request body
@@ -1969,7 +1969,7 @@ HTTP in a test scenario
          path="$.body.token"/>
 
    <http comment="Get user profile" alias="API">
-        <get url="/api/v1/profile">
+        <get endpoint="/api/v1/profile">
             <response code="200" file="expected_1.json"/>
             <header name="Authorization" data="Bearer {{profile}}"/> - variable usage
         </get>
@@ -2126,7 +2126,7 @@ The `<auth>` tag is mainly used for REST - API - testing - as it allows you to p
 
     <auth comment="Test case for auth tag" apiAlias="SHOPIZER" credentials="jwt_user.json" loginEndpoint="/api/v1/customer/login">
         <http comment="Get all stores in system" alias="SHOPIZER">
-            <get url="/api/v1/auth/customers/profile">
+            <get endpoint="/api/v1/auth/customers/profile">
                 <response code="200" file="expected_3.json"/>
             </get>
         </http>
@@ -2340,11 +2340,6 @@ COTT can run scenarios on unique tags that you create and assign to a specific s
 # Oauth2 Authentication
 
 In progress
-
-# Locators Plugin
-
-In Progress
-
 
 
 # Comparison
