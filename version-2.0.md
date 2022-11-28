@@ -716,6 +716,7 @@ global-config.xml - is a XSD schema of which has an optional set of tags out-of-
 The set of basic tags for configuration global.config.xml:
 
 ```xml
+<delayBetweenScenariosRuns>
 <stopScenarioOnFailure> 
 <runScenariosByTag>
 <report>
@@ -726,9 +727,25 @@ The set of basic tags for configuration global.config.xml:
 
 ***
 
+`<delayBetweenScenariosRuns>` - is a tag adds a timeout between script executions
+
+
+```xml
+<delayBetweenScenariosRuns seconds="3" enabled="true"/>
+```
+
+Contains a flag:
+
+`second` - Sets the time counter between the script timeout
+
+`true` - ( when selected, the ability to perform a timeout between scenarios is enabled )
+
+`false` - ( when selected, the ability to perform a timeout between scenarios is turned off )
 
 `<stopScenarioOnFailure>` - is a tag that controls the passage of your test scenarios. 
+
  
+***
 
 
 ```xml
