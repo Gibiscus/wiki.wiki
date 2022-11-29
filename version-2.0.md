@@ -921,6 +921,9 @@ Available types of locators:
 * id
 * class
 * xpath
+* cssSelector
+* text
+
 
 
 
