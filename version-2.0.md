@@ -266,7 +266,7 @@ Advantages:
 
 ➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖
 
-![screenshot.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/screenshot.png)
+![screenshots.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/screenshots.png)
 
 ➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖
 
