@@ -3389,21 +3389,33 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
 
  * Сreate the emulator in Android Studio, choose emulator, example Pixel 6
+
+***
+
  ![firstAndroidStudio.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/firstAndroidStudio.png)
 
 
 
  * Next step need choose Android Version
+
+***
+
  ![secondAndroidStudio.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/secondAndroidStudio.png)
 
 
 
  * Choose name emulator and click finish
+
+***
+
  ![thirdAndroidStudio.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/thirdAndroidStudio.png)
 
  
  * After these steps, you will see an emulator with the name you chose
  * We launch the emulator and download the application from the Play Market or download it from third-party resources
+
+***
+
  ![oneEmulator.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/oneEmulator.png)
 
 
@@ -3415,6 +3427,8 @@ You also have the opportunity to run mobile tests using Appium server and Androi
  * Enter the command in the search engine **.*android.intent.action.MAIN.***
 
  * Find in the logs the value **cmp=com** We need this value in the config file 
+
+***
  
  ![androidSettings.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/androidSettings.png)
 
@@ -3425,6 +3439,9 @@ You also have the opportunity to run mobile tests using Appium server and Androi
   * We use the default value host:0.0.0.0
   The default port is 4723, but you can choose another port that is convenient for you
   Need to go to change configuration
+
+***
+
 ![appiumFirst.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/appiumFirst.png)
 
 * Specify the path Android_Home, we need the final path / home / admin / Android / SDK
@@ -3433,10 +3450,14 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
 * Click after adding the path Save and Restart
 
+***
+
 ![appiumSecond.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/appiumSecond.png)
 
 
  * After this step we need to download Appium server
+
+***
 
  ![serverLoading.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/serverLoading.png)
 
@@ -3577,6 +3598,8 @@ You also have the opportunity to run mobile tests using Appium server and Androi
  * The structure of the script file is very simple, the same as a WEB or API test
 
  * All you need to do is open the `mobileBrowser` tag and you can start writing
+
+***
 
  ```xml
   <mobilebrowser enabled="true">
