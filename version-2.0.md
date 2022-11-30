@@ -955,6 +955,8 @@ After the installation is completed and the global-config.xml file is formed, yo
 
 ***
 
+# Generate page 
+
 
 ***
 
