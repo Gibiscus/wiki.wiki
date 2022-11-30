@@ -2240,7 +2240,7 @@ The interaction of the <auth> tag and the HTTP request simplifies REST API testi
 * Every new test scenario has `active=""true"` status by default
 * Not required to be marked
 
-![activeTrue.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/activeTrue.png)
+![scenario1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/scenario1.png)
 
 ------------
 
