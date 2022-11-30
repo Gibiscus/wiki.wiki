@@ -2276,7 +2276,7 @@ The interaction of the <auth> tag and the HTTP request simplifies REST API testi
 > * Assigned in addition to the above statuses:
 
 
-![variations_status.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/variations_status.png)
+![variations.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/variations.png)
 
 ------------
 
