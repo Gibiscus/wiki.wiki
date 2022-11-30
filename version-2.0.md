@@ -3028,7 +3028,7 @@ Step:1
 
 > * Create a file `scenario.xml` inside of the folder
 
-![webStructure.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/webStructure.png)
+![webScript.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/webScript.png)
 
 
 ***
