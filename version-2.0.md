@@ -955,9 +955,16 @@ After the installation is completed and the global-config.xml file is formed, yo
 
 ***
 
-## Generate page 
+## Initial Folders Structure Generation
 
 It is also possible to easily create folder generation, which will contain the initial data, the script and the configured global config file, for the first test run and also in this folder you can add your own settings so that it does not take time to create new folder configurations
+
+
+⤵️
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+demonstration)](https://www.youtube.com/watch?v=ElZiJv-ZTfU)
+
+⤴️
 
 
 ***
