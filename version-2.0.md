@@ -716,12 +716,14 @@ global-config.xml - is a XSD schema of which has an optional set of tags out-of-
 The set of basic tags for configuration global.config.xml:
 
 ```xml
-<delayBetweenScenariosRuns>
-<stopScenarioOnFailure> 
+<stopScenarioOnFailure>
+<delayBetweenScenariosRuns> 
 <runScenariosByTag>
 <report>
-<auth authStrategy>
 <web>
+<mobileBrowser>
+<native>
+<auth authStrategy>
 <integrations>
 ```
 
