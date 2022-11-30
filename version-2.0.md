@@ -977,6 +977,10 @@ It is also possible to easily create folder generation, which will contain the i
 
 ![afterClick.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/afterClick.png)
 
+***
+
+![generatePage.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/generatePage.png)
+
 ⤵️
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+demonstration)](https://www.youtube.com/watch?v=ElZiJv-ZTfU)
