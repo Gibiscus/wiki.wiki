@@ -959,6 +959,16 @@ After the installation is completed and the global-config.xml file is formed, yo
 
 It is also possible to easily create folder generation, which will contain the initial data, the script and the configured global config file, for the first test run and also in this folder you can add your own settings so that it does not take time to create new folder configurations
 
+* There are two convenient options for generating folders:
+
+> * Generate via terminal with command: `java -jar cott-with-dependencies.jar -g=/yourFolder`
+
+> * Generation via edit configuration: `-g=/home/admin/IdeaProjects/cott-test-resources/generateFolder`
+
+***
+
+![generateConfiguration.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/generateConfiguration.png)
+
 
 ⤵️
 
