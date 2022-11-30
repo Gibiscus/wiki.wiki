@@ -728,7 +728,7 @@ The set of basic tags for configuration global.config.xml:
 ```
 
 ***
-
+> *  stopScenarioOnFailure
 
 `<stopScenarioOnFailure>` - is a tag that controls the passage of your test scenarios. 
 
@@ -745,6 +745,9 @@ Contains a flag:
 
 `false` ( when running several or one test scenario, and detecting an exception in one of them, the starter will not be stopped, all scenarios and steps will be executed until the starter finishes, with a further output of an exception for all scenarios that have been passed and received an exception.
 ***
+
+> *  delayBetweenScenariosRuns
+
 
 `<delayBetweenScenariosRuns>` - is a tag adds a timeout between script executions
 
@@ -763,6 +766,8 @@ Contains a flag:
 
 
 ***
+
+> *  runScenariosByTag
 
 
 `<runScenariosByTag>` - allows you to be able to implement a global launch of test scenarios for a specific tag. It is designed to separate the launch of test scenarios.
@@ -786,6 +791,8 @@ When configuring `<runScenariosByTag>` - you have the ability to create your own
 
 ***
 
+> *  report
+
 
 `<report>` - configuring local and server reporting
 
@@ -802,6 +809,8 @@ When configuring `<runScenariosByTag>` - you have the ability to create your own
 
 ***
 
+> *  auth authStrategy
+
 `<auth authStrategy>` - selection of the authorization strategy used in the test scenario
 
 * basic
@@ -814,7 +823,7 @@ When configuring `<runScenariosByTag>` - you have the ability to create your own
 
 ***
 
-
+> *  WEB config
 
 `<WEB>`  -  is intended to set configurations of the WEB part
 
@@ -840,10 +849,28 @@ Tags inside WEB:
 <baseUrl>
 ```
 
+***
 
-> *  WEB config
+
+> *  mobileBrowser config
 
 
+`<mobileBrowser>` is intended to set configurations of the mobile browser part
+
+When this tag is opened, a list of internal mobile Browser tags appears that must be filled in, to set the configuration.
+Tags inside mobile browser:
+
+```xml
+<baseUrl>
+<appiumServerUrl>
+<deviceSettings>
+<takeScreenshots>
+<elementAutowait>
+<devices>
+<device>
+<udid>
+<deviceName>
+```
 ***
 
 
@@ -853,6 +880,31 @@ Tags inside WEB:
 
 ***
 
+
+> *  native config
+
+
+`<native>` is intended to set configurations of the mobile application part
+
+When this tag is opened, a list of internal mobile application tags appears that must be filled in, to set the configuration.
+Tags inside mobile application:
+
+```xml
+<appiumServerUrl>
+<deviceSettings>
+<takeScreenshots>
+<elementAutowait>
+<devices>
+<device>
+<udid>
+<deviceName>
+<appPackage>
+<appActivity>
+```
+
+***
+
+> * integrations
 
 `<integrations> ` - is made to set up integrations with API, Database
 
