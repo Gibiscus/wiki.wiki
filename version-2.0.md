@@ -967,7 +967,7 @@ It is also possible to easily create folder generation, which will contain the i
 
 ***
 
-![generateConfiguration.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/generateConfiguration.png)
+![generateConfigation1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/generateConfigation1.png)
 
 
 ⤵️
