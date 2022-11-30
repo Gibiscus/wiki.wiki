@@ -957,6 +957,8 @@ After the installation is completed and the global-config.xml file is formed, yo
 
 ## Generate page 
 
+It is also possible to easily create folder generation, which will contain the initial data, the script and the configured global config file, for the first test run.
+
 
 ***
 
