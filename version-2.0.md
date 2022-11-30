@@ -730,6 +730,23 @@ The set of basic tags for configuration global.config.xml:
 
 ***
 
+
+`<stopScenarioOnFailure>` - is a tag that controls the passage of your test scenarios. 
+
+
+
+```xml
+<stopScenarioOnFailure>false</stopScenarioOnFailure>
+```
+
+
+Contains a flag:
+
+`true` ( when running several or one test scenario, and detecting an exception in one of them, the starter will be stopped with an error output in a specific scenario and at a specific step )
+
+`false` ( when running several or one test scenario, and detecting an exception in one of them, the starter will not be stopped, all scenarios and steps will be executed until the starter finishes, with a further output of an exception for all scenarios that have been passed and received an exception.
+***
+
 `<delayBetweenScenariosRuns>` - is a tag adds a timeout between script executions
 
 
@@ -744,23 +761,6 @@ Contains a flag:
 `true` - ( when selected, the ability to perform a timeout between scenarios is enabled )
 
 `false` - ( when selected, the ability to perform a timeout between scenarios is turned off )
-
-`<stopScenarioOnFailure>` - is a tag that controls the passage of your test scenarios. 
-
- 
-***
-
-
-```xml
-<stopScenarioOnFailure>false</stopScenarioOnFailure>
-```
-
-
-Contains a flag:
-
-`true` ( when running several or one test scenario, and detecting an exception in one of them, the starter will be stopped with an error output in a specific scenario and at a specific step )
-
-`false` ( when running several or one test scenario, and detecting an exception in one of them, the starter will not be stopped, all scenarios and steps will be executed until the starter finishes, with a further output of an exception for all scenarios that have been passed and received an exception.
 
 
 ***
@@ -799,6 +799,16 @@ When configuring `<runScenariosByTag>` - you have the ability to create your own
                 <klovServer url="http://localhost:1010"/>
             </klovServerReportGenerator>
         </extentReports>
+```
+
+
+***
+
+<browserSettings> - 
+```xml
+     <browserSettings>
+            <takeScreenshots enable="false"/>
+            <elementAutowait seconds="3"/>
 ```
 
 
@@ -2748,7 +2758,7 @@ Tags inside `<browserSettings>`:
 
 
 ````xml
-<webElementAutowait>
+<elementAutowait>
 ````
 
 > * Interacts with such tags as:
