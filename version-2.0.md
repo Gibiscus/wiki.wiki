@@ -966,16 +966,34 @@ It is also possible to easily create folder generation, which will contain the i
 > * Generation via edit configuration: `-g=/home/admin/IdeaProjects/cott-test-resources/generateFolder`
 
 ***
+ To configure, you need to go to edit configuration:
+
+* Now you need to specify the path to the folder. 
+
+
+
+***
+
+
 
 ![configuration.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/configuration.png)
 
+
+* by default `-g=/home/admin/IdeaProjects/cott-test-resources/generateFolder`.
 ***
 
 ![generateConfigation1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/generateConfigation1.png)
 
+
+* The next step is to run `Run'COTTStarter'`
+
 ***
 
 ![afterClick.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/afterClick.png)
+
+
+After starting, you will see a message in the terminal, about the successful generation of the folder and your created folder will be displayed in the project.
+
 
 ***
 
