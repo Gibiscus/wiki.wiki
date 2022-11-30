@@ -720,6 +720,7 @@ The set of basic tags for configuration global.config.xml:
 <delayBetweenScenariosRuns> 
 <runScenariosByTag>
 <report>
+<browserSettings>
 <web>
 <mobileBrowser>
 <native>
