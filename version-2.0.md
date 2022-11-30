@@ -720,7 +720,6 @@ The set of basic tags for configuration global.config.xml:
 <delayBetweenScenariosRuns> 
 <runScenariosByTag>
 <report>
-<browserSettings>
 <web>
 <mobileBrowser>
 <native>
@@ -800,17 +799,6 @@ When configuring `<runScenariosByTag>` - you have the ability to create your own
             </klovServerReportGenerator>
         </extentReports>
 ```
-
-
-***
-
-<browserSettings> - 
-```xml
-     <browserSettings>
-            <takeScreenshots enable="false"/>
-            <elementAutowait seconds="3"/>
-```
-
 
 ***
 
