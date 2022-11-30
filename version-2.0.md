@@ -967,8 +967,15 @@ It is also possible to easily create folder generation, which will contain the i
 
 ***
 
+![configuration.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/configuration.png)
+
+***
+
 ![generateConfigation1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/generateConfigation1.png)
 
+***
+
+![afterClick.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/afterClick.png)
 
 ⤵️
 
