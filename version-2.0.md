@@ -979,7 +979,7 @@ It is also possible to easily create folder generation, which will contain the i
 
 ***
 
-![generatePage.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/generatePage.png)
+![generatePage1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/generatePage1.png)
 
 ⤵️
 
