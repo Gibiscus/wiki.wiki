@@ -876,8 +876,6 @@ Tags inside mobile browser:
 
  * All you need to do is open the `mobileBrowser` tag and you can start writing
 
-***
-
  ```xml
   <mobilebrowser enabled="true">
         <baseUrl>http://10.0.2.2:3000</baseUrl>
