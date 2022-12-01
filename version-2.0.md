@@ -1025,6 +1025,8 @@ After starting, you will see a message in the terminal, about the successful gen
 
 📑 global-config-example.xml
 
+# There is also an example for familiarizing the generation of folders
+
 ⤵️
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+demonstration)](https://www.youtube.com/watch?v=ElZiJv-ZTfU)
