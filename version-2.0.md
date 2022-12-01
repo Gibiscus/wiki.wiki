@@ -672,7 +672,11 @@ This way we will be able to pass locators that are in the component folder to th
 
 
 
-`report`  - Folder where the test pass report will be generated
+`report`  - FolderFolder in which the test report will be generated and divided by date where the test pass report will be generated
+
+***
+
+![reportFolders.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/reportFolders.png)
 
 ***
 
