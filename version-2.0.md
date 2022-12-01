@@ -3631,9 +3631,13 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
 * The downloaded chrome driver needs to be thrown into this path `/home/admin/node_modules/appium/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v74.0.3729` 
 
+***
+
 ![path.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/path.png)
 
 * Now save your changes `Save As Preset` and your saved config will show up in `Preset`
+
+***
 
 ![savePreset.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/savePreset.png)
 
@@ -3727,6 +3731,8 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 ⤴️
 
 ***
+
+# mobileBrowser
 
   * Set up your docker and specify your local connection settings: `10.0.2.2:yourHost`
 
