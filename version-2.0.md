@@ -3619,6 +3619,14 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
 ![appiumSecond.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/appiumSecond.png)
 
+***
+
+**If there is a driver error when launching the emulator for a mobile browser, the following will help you**
+
+* You need to go to the site  https://chromedriver.chromium.org/downloads and download your version of your chrome driver in the emulator 
+
+
+***
 
  * After this step we need to download Appium server
 
