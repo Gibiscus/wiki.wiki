@@ -1030,7 +1030,7 @@ After starting, you will see a message in the terminal, about the successful gen
 
 📑 global-config-example.xml
 
-# There is also an example for familiarizing the generation of folders
+ **There is also an example for familiarizing the generation of folders**
 
 ⤵️
 
