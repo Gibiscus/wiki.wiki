@@ -3750,11 +3750,13 @@ You also have the opportunity to run mobile tests using Appium server and Androi
  
 
 
-# Test video still in progress on Linux and iOS
+# Test video mobile browser
 
+⤵️
 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+channel/>)](https://www.youtube.com/watch?v=oW6sciYYAN4)
 
-![PleaseStadBy.gif](https://github.com/Gibiscus/wiki/blob/main/data_version_2/PleaseStadBy.gif)
+⤴️
 
  
 
