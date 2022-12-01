@@ -3629,7 +3629,9 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
 * You need to go to the site  https://chromedriver.chromium.org/downloads and download your version of your chrome driver in the emulator
 
-* The downloaded chrome driver needs to be thrown into this path `/home/admin/node_modules/appium/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v74.0.3729` 
+* The downloaded chrome driver needs to be thrown into this path 
+
+`/home/admin/node_modules/appium/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v74.0.3729` 
 
 ***
 
