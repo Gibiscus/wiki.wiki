@@ -1004,7 +1004,7 @@ After starting, you will see a message in the terminal, about the successful gen
 
 ![generatePage1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/generatePage1.png)
 
-**After creation, you get a generated created folder with ready-made settings**
+ * After creation, you get a generated created folder with ready-made settings
 
 📁 data 
 
@@ -1030,7 +1030,7 @@ After starting, you will see a message in the terminal, about the successful gen
 
 📑 global-config-example.xml
 
- **There is also an example for familiarizing the generation of folders**
+ _**There is also an example for familiarizing the generation of folders**_
 
 ⤵️
 
