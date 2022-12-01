@@ -3734,6 +3734,11 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
 ## mobileBrowser
 
+* The structure of the script file is very simple, the same as a WEB or API test
+* All you need to do is open the native tag and you can start writing
+
+![mobileBrowser.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/mobileBrowser.png)
+
   * Set up your docker and specify your local connection settings: `10.0.2.2:yourHost`
 
  ![configDocker1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/configDocker1.png) ![configDocker.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/configDocker.png)
