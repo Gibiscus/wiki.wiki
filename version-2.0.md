@@ -878,6 +878,8 @@ Tags inside mobile browser:
 
  * The structure of the script file is very simple, the same as a WEB or API test
 
+ * It is possible to create several devices in the global config file
+
  * All you need to do is open the `mobileBrowser` tag and you can start writing
 
  ```xml
@@ -891,6 +893,12 @@ Tags inside mobile browser:
                 <device platformName="android" enabled="true">
                     <udid>emulator-5554</udid>
                     <deviceName>Pixel 5 API 29</deviceName>
+                </device>
+            </devices>
+            <devices>
+                <device platformName="android" enabled="true">
+                    <udid>emulator-5555</udid>
+                    <deviceName>Pixel 6 API 30</deviceName>
                 </device>
             </devices>
         </deviceSettings>
@@ -939,7 +947,9 @@ Tags inside mobile application:
 <appPackage>
 <appActivity>
 ```
+* Ability to run different applications on any emulators
 
+* It is possible to create several devices in the global config file
 
  ```xml
  <native enabled="true">
