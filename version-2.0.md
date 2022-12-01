@@ -852,7 +852,7 @@ Tags inside WEB:
 ***
 
 
-> *  mobileBrowser config
+> *  MOBILEBROWSER config
 
 
 `<mobileBrowser>` is intended to set configurations of the mobile browser part
@@ -911,15 +911,13 @@ Tags inside mobile browser:
 
   * `deviceName` - the name of your device, can see it in Android studio or get from terminal
 
-  ***
-
   * To connect to a `<mobileBrowser>`- on a local server, you will need to set up a `<baseUrl>`
 
   * Which uses the standard `http://10.0.2.2:` and after you need to specify your localhost to which you are connecting
 
 
 ***
-> *  native config
+> *  NATIVE config
 
 
 `<native>` is intended to set configurations of the mobile application part
@@ -959,9 +957,9 @@ Tags inside mobile application:
     </native>
  ```
 
- * `<native enabled="true/false“>` add the ability to turn on/off all native configurations in general
+ * `<native enabled="true/false“>`- add the ability to turn on/off all native configurations in general
 
- * `<appiumServerUrl>` path to the port where your Appium server is running
+ * `<appiumServerUrl>`- path to the port where your Appium server is running
 
  **DEVICE tag where you specify your emulator/real device information:**
  
