@@ -1250,11 +1250,23 @@ An example of using the <web> tag:
     </web>
 ```
 
+```xml
+ <mobileBrowser comment="Start web scripts">
+        
+        <wait comment="Wait for visualize a click"
+              time="5" unit="seconds"/>
+        
+        <click comment="Log in email the mobile browser" 
+               locatorId="mobileBrowser.email"/>
+
+    </mobileBrowser>
+```
+
 ***
 
 
 
-### `WEB tag's`:
+### `WEB tag's` & `mobileBrowser tag's`
 
 >* click
 >* input
