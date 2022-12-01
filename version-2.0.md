@@ -3732,7 +3732,7 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
 ***
 
-# mobileBrowser
+## mobileBrowser
 
   * Set up your docker and specify your local connection settings: `10.0.2.2:yourHost`
 
