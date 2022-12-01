@@ -999,6 +999,32 @@ After starting, you will see a message in the terminal, about the successful gen
 
 ![generatePage1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/generatePage1.png)
 
+# After creation, you get a generated created folder with ready-made settings
+
+📁 data 
+
+📑 greating.js
+
+📑 shell-1.sh
+
+🗂 locators
+
+📁 component
+
+📁 pages
+
+📁 report
+
+🗂 scenarios
+
+🗂 default
+
+📑 expected_1.json
+
+📑 scenario.xml
+
+📑 global-config-example.xml
+
 ⤵️
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+demonstration)](https://www.youtube.com/watch?v=ElZiJv-ZTfU)
