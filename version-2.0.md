@@ -3633,6 +3633,10 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
 ![path.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/path.png)
 
+* Now save your changes `Save As Preset` and your saved config will show up in `Preset`
+
+![savePreset.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/savePreset.png)
+
 ***
 
  * After this step we need to download Appium server
