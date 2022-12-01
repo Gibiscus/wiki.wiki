@@ -3631,7 +3631,7 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
 * The downloaded chrome driver needs to be thrown into this path 
 
-`/home/admin/node_modules/appium/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v74.0.3729` 
+ `/home/admin/node_modules/appium/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v74.0.3729` 
 
 ***
 
