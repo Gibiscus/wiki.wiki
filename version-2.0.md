@@ -3199,6 +3199,119 @@ The structure of browser configuration:
 
 ***
 
+ * The structure of the script file is very simple, the same as a WEB or API test
+
+ * It is possible to create several devices in the global config file
+
+ * All you need to do is open the `mobileBrowser` tag and you can start writing
+
+ ```xml
+  <mobilebrowser enabled="true">
+        <baseUrl>http://10.0.2.2:3000</baseUrl>
+        <appiumServerUrl>http://localhost:4723/wd/hub</appiumServerUrl>
+        <deviceSettings>
+            <takeScreenshots enable="true"/>
+            <elementAutowait seconds="300"/>
+            <devices>
+                <device platformName="android" enabled="true">
+                    <udid>emulator-5554</udid>
+                    <deviceName>Pixel 5 API 29</deviceName>
+                </device>
+            </devices>
+            <devices>
+                <device platformName="android" enabled="true">
+                    <udid>emulator-5555</udid>
+                    <deviceName>Pixel 6 API 30</deviceName>
+                </device>
+            </devices>
+        </deviceSettings>
+   </mobilebrowser>
+ ```
+  
+  * `<baseUrl>http://10.0.2.2:3000</baseUrl>`- specifies the standard address for connecting the local host
+
+  * `<mobilebrowser enabled="true/false“>`- add the ability to turn on/off all mobilebrowser configurations in general
+
+  * `<appiumServerUrl>`- path to the port where your Appium server is running
+
+  * `<device>`- tag where you specify your emulator/real device information:
+
+  * `platformName` - gives you ability to choose android/iOS device
+
+  * `enable` -  ability to turn on/off your device
+
+  * `udid` - unique identifier of your device, you can get it in terminal
+
+  * `deviceName` - the name of your device, can see it in Android studio or get from terminal
+
+  * To connect to a `<mobileBrowser>`- on a local server, you will need to set up a `<baseUrl>`
+
+  * Which uses the standard `http://10.0.2.2:` and after you need to specify your localhost to which you are connecting
+
+
+***
+> *  NATIVE config
+
+
+`<native>` is intended to set configurations of the mobile application part
+
+When this tag is opened, a list of internal mobile application tags appears that must be filled in, to set the configuration.
+Tags inside mobile application:
+
+```xml
+<appiumServerUrl>
+<deviceSettings>
+<takeScreenshots>
+<elementAutowait>
+<devices>
+<device>
+<udid>
+<deviceName>
+<appPackage>
+<appActivity>
+```
+* Ability to run different applications on any emulators
+
+* It is possible to create several devices in the global config file
+
+ ```xml
+ <native enabled="true">
+        <appiumServerUrl>http://127.0.0.1:4723/wd/hub</appiumServerUrl>
+        <deviceSettings>
+            <takeScreenshots enable="true"/>
+            <elementAutowait seconds="300"/>
+            <devices>
+                <device platformName="android" enabled="true">
+                    <udid>emulator-5554</udid>
+                    <deviceName>Pixel 5 API 30</deviceName>
+                    <appPackage>com.todoist</appPackage>
+                    <appActivity>com.todoist.alias.HomeActivityDefault</appActivity>
+                </device>
+            </devices>
+        </deviceSettings>
+    </native>
+ ```
+
+ * `<native enabled="true/false“>`- add the ability to turn on/off all native configurations in general
+
+ * `<appiumServerUrl>`- path to the port where your Appium server is running
+
+ **DEVICE tag where you specify your emulator/real device information:**
+ 
+ * `<device platformName` - gives you ability to choose android/iOS device
+
+ * `enable` -  ability to turn on/off your device
+
+ * `udid` - unique identifier of your device, you can get it in terminal
+
+ * `deviceName` - the name of your device, can see it in Android studio or get from terminal
+
+  **App you can write here path to your app and Appium will install it for you on current device**
+
+ * `appPackage` - We use for application todoist **com.todoist** and you can use another application
+
+ * `appActivity` - We use for application **com.todoist.alias.HomeActivityDefault** and you can use another application
+
 Step:5
 
 ```xml
