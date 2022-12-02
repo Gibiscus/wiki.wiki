@@ -1228,8 +1228,9 @@ This is exactly how we implement the interaction between the locator and tags.
 ## `Global tag`
 
 
-The <web> tag is the main interpreter, containing a set of all tags for interacting with the user interface, which will be described below.
-Сan use third party link navigation.
+The WEB and mobileBrowser tag's are the main interpreter containing the set of all tags for interacting with the user interface, which will be described below. You can use third-party link navigation.
+
+Tag's usage example:
 
 
 An example of using the <web> tag:
