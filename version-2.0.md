@@ -1225,7 +1225,7 @@ This is exactly how we implement the interaction between the locator and tags.
 
 
 
-## `Global tag`
+# `Global tag`
 
 
 The WEB and mobileBrowser tag's are the main interpreter containing the set of all tags for interacting with the user interface, which will be described below. You can use third-party link navigation.
