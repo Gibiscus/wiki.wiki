@@ -1568,17 +1568,20 @@ Also, using the tag, you can check the display of the image of some element
 
 ```xml
 
-<input comment="Add email the page" 
-               locatorId="frame.email" 
+ <switchToFrame comment="Open api frame on the site"
+                       locatorId="frame.page">
+
+        <input comment="Add email the page"
+               locatorId="frame.email"
                value="test@gmail.com"/>
-               
-               <clear comment="Clear email" 
-                      locatorId="frame.clear" 
+
+               <clear comment="Clear email"
+                      locatorId="frame.clear"
                       highlight="true"/>
-                      
-                      <click comment="Click button" 
+
+                      <click comment="Click button"
                              locatorId="frame.button"/>
-        
+
         </switchToFrame>
 
 ```
