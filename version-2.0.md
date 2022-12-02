@@ -1565,8 +1565,6 @@ A tag that allows you to freeze the passage of the scenario to perform a certain
       time="1" unit="seconds"/>  - There is a choice: `seconds` or `milliseconds`
 ```
 
-
-
 ***
 
 
@@ -1636,7 +1634,7 @@ A tag that allows you expand the list `dropdown` which supports the function `ho
 ***
 
 ```xml
- <image>
+  <image>
 ```
 
 A tag that allows you to take screenshots full screen
@@ -1658,6 +1656,67 @@ Also, using the tag, you can check the display of the image of some element
 
 
 ***
+
+
+### `native tag's`
+
+>* input
+>* click
+>* assert
+>* wait
+>* clear
+>* image
+
+
+```xml
+ <input>
+```
+
+
+ A tag that executes a command to enter a value in the selected field
+
+
+
+```xml
+ <input comment="Input first name" 
+     `locatorId="ownerRegistration.firstName" 
+ value="Mario"/>`   -  в value -  in value there is the value of entering 'Mario'
+
+```
+
+***
+
+
+```xml
+ <wait>
+```
+
+
+A tag that allows you to freeze the passage of the scenario to perform a certain function that requires a wait. Afterwards, the scenario will run at its normal pace
+
+
+
+```xml
+ <wait comment="Waiting for loading Dashboard page" 
+      time="1" unit="seconds"/>  - There is a choice: `seconds` or `milliseconds`
+```
+
+```xml
+ <clear>
+```
+
+
+ A tag that allows you to clear the entered data in the fields
+
+
+```xml
+ <clear comment="Clear name field"  
+   locatorId="updateProfile.name"/> 
+```
+
+***
+
+
 
 
 ***
