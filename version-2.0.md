@@ -1657,12 +1657,12 @@ Also, using the tag, you can check the display of the image of some element
 
 ### `native tag's`
 
->* input 111
+>* input
 >* click
 >* assert 
->* wait  111
->* clear  111
->* image   111
+>* wait  
+>* clear 
+>* image   
 
 
 ```xml
