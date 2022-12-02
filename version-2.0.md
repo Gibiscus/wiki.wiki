@@ -3371,7 +3371,7 @@ Step:2
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
 
-![locators.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/locators.png)
+![scenario1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/scenario1.png)
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
