@@ -1661,12 +1661,12 @@ Also, using the tag, you can check the display of the image of some element
 
 ### `native tag's`
 
->* input
+>* input 111
 >* click
->* assert
->* wait
->* clear
->* image
+>* assert 
+>* wait  111
+>* clear  111
+>* image   111
 
 
 ```xml
@@ -1680,8 +1680,8 @@ Also, using the tag, you can check the display of the image of some element
 
 ```xml
  <input comment="Input first name" 
-     `locatorId="ownerRegistration.firstName" 
- value="Mario"/>`   -  в value -  in value there is the value of entering 'Mario'
+     `locatorId="native.firstName" 
+ value="Name"/>`   -  в value -  in value there is the value of entering 'Name'
 
 ```
 
@@ -1702,6 +1702,8 @@ A tag that allows you to freeze the passage of the scenario to perform a certain
       time="1" unit="seconds"/>  - There is a choice: `seconds` or `milliseconds`
 ```
 
+***
+
 ```xml
  <clear>
 ```
@@ -1712,13 +1714,55 @@ A tag that allows you to freeze the passage of the scenario to perform a certain
 
 ```xml
  <clear comment="Clear name field"  
-   locatorId="updateProfile.name"/> 
+   locatorId="updateClear.name"/> 
+```
+
+
+***
+
+```xml
+  <image>
+```
+
+A tag that allows you to take screenshots full screen
+> compareWithFullScreen ,
+```xml
+        <image comment="Add screenshot" file="page.png" highlightDifference="true">
+            <compareWithFullScreen/>
+        </image>
+```
+
+Also, using the tag, you can check the display of the image of some element 
+> compareWith locator="image.picture" ,
+```xml
+        <image comment="Compare image" file="picture.png" highlightDifference="true">
+            <compareWith locator="image.picture"/>
+        </image>
 ```
 
 ***
 
+```xml
+<assert>
+
+```
+A tag that allows you to check whether the data is entered or the element is displayed on the page
 
 
+> content  The `id` locator is used or `xpath`
+```xml
+
+ <content>com.todoist:id/view_option_description</content> 
+
+```
+
+```xml
+
+<assert comment="Assert plus element"
+                locatorId="nativeAssert.assertOptions" attribute="resource-id">
+            <content>com.todoist:id/view_option_description</content>
+        </assert>
+```
 
 ***
 
