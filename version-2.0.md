@@ -1138,11 +1138,7 @@ After starting, you will see a message in the terminal, about the successful gen
 ***
 
 
-# `WEB - Scripts`
-
-
-
-## Locators
+# `Locators`
 
 
 Before describing the `WEB` related tags, it is necessary to know how to create a locator and connect it to a scenario
