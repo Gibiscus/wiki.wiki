@@ -1567,7 +1567,8 @@ Also, using the tag, you can check the display of the image of some element
 ```
 A tag that allows you to connect to an external API on the page
 
-> switchToFrame - when a tag is open, the full global tag set can be used with `web` 
+> switchToFrame - when a tag is open, the full global tag set can be used with `web tag's` 
+* After closing the tag, you can continue to use locators inside the page
 
 ```xml
 
