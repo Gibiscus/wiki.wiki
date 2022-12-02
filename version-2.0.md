@@ -3205,6 +3205,8 @@ Step:5
 <mobileBrowser>
 ```
 
+* Open `<mobileBrowser>` tag to configure mobile browser
+
  * The structure of the script file is very simple, the same as a WEB or API test
 
  * It is possible to create several devices in the global config file
@@ -3263,7 +3265,7 @@ Step:6
 ```xml
 <native>
 ```
-
+* Open `<native>` tag to configure mobile application
 
 `<native>` is intended to set configurations of the mobile application part
 
@@ -3324,7 +3326,7 @@ Tags inside mobile application:
 
  * `appActivity` - We use for application **com.todoist.alias.HomeActivityDefault** and you can use another application
 
-Step:5
+Step:7
 
 ```xml
 <integration>
