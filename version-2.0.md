@@ -3145,25 +3145,25 @@ Step:5
    </mobilebrowser>
  ```
   
-  * `<baseUrl>http://10.0.2.2:3000</baseUrl>`- specifies the standard address for connecting the local host
+ > * `<baseUrl>http://10.0.2.2:3000</baseUrl>`- specifies the standard address for connecting the local host
 
-  * `<mobilebrowser enabled="true/false“>`- add the ability to turn on/off all mobilebrowser configurations in general
+ > * `<mobilebrowser enabled="true/false“>`- add the ability to turn on/off all mobilebrowser configurations in general
 
-  * `<appiumServerUrl>`- path to the port where your Appium server is running
+ > * `<appiumServerUrl>`- path to the port where your Appium server is running
 
-  * `<device>`- tag where you specify your emulator/real device information:
+ > * `<device>`- tag where you specify your emulator/real device information:
 
-  * `platformName` - gives you ability to choose android/iOS device
+ > * `platformName` - gives you ability to choose android/iOS device
 
-  * `enable` -  ability to turn on/off your device
+ > * `enable` -  ability to turn on/off your device
 
-  * `udid` - unique identifier of your device, you can get it in terminal
+ > * `udid` - unique identifier of your device, you can get it in terminal
 
-  * `deviceName` - the name of your device, can see it in Android studio or get from terminal
+ > * `deviceName` - the name of your device, can see it in Android studio or get from terminal
 
-  * To connect to a `<mobileBrowser>`- on a local server, you will need to set up a `<baseUrl>`
+ > * To connect to a `<mobileBrowser>`- on a local server, you will need to set up a `<baseUrl>`
 
-  * Which uses the standard `http://10.0.2.2:` and after you need to specify your localhost to which you are connecting
+ > * Which uses the standard `http://10.0.2.2:` and after you need to specify your localhost to which you are connecting
 
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
@@ -3215,25 +3215,25 @@ Tags inside mobile application:
     </native>
  ```
 
- * `<native enabled="true/false“>`- add the ability to turn on/off all native configurations in general
+ > * `<native enabled="true/false“>`- add the ability to turn on/off all native configurations in general
 
- * `<appiumServerUrl>`- path to the port where your Appium server is running
+ > * `<appiumServerUrl>`- path to the port where your Appium server is running
 
  **DEVICE tag where you specify your emulator/real device information:**
  
- * `<device platformName` - gives you ability to choose android/iOS device
+ > * `<device platformName` - gives you ability to choose android/iOS device
 
- * `enable` -  ability to turn on/off your device
+ > * `enable` -  ability to turn on/off your device
 
- * `udid` - unique identifier of your device, you can get it in terminal
+ > * `udid` - unique identifier of your device, you can get it in terminal
 
- * `deviceName` - the name of your device, can see it in Android studio or get from terminal
+ > * `deviceName` - the name of your device, can see it in Android studio or get from terminal
 
   **App you can write here path to your app and Appium will install it for you on current device**
 
- * `appPackage` - We use for application todoist **com.todoist** and you can use another application
+ > * `appPackage` - We use for application todoist **com.todoist** and you can use another application
 
- * `appActivity` - We use for application **com.todoist.alias.HomeActivityDefault** and you can use another application
+ > * `appActivity` - We use for application **com.todoist.alias.HomeActivityDefault** and you can use another application
 
 Step:7
 
