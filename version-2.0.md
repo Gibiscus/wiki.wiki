@@ -1565,8 +1565,9 @@ Also, using the tag, you can check the display of the image of some element
 ```xml
 <switchToFrame>
 ```
+A tag that allows you to connect to an external API on the page
 
-> switchToFrame -
+> switchToFrame - when a tag is open, the full global tag set can be used with `web` 
 
 ```xml
 
