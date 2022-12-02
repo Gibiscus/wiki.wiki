@@ -3197,7 +3197,13 @@ The structure of browser configuration:
 > *  `<edgeOptionsArguments>` - to set arguments
 
 
-***
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+Step:5
+
+```xml
+<mobileBrowser>
+```
 
  * The structure of the script file is very simple, the same as a WEB or API test
 
@@ -3249,8 +3255,14 @@ The structure of browser configuration:
   * Which uses the standard `http://10.0.2.2:` and after you need to specify your localhost to which you are connecting
 
 
-***
-> *  NATIVE config
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+
+Step:6
+
+```xml
+<native>
+```
 
 
 `<native>` is intended to set configurations of the mobile application part
