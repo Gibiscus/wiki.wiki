@@ -1566,6 +1566,8 @@ Also, using the tag, you can check the display of the image of some element
 <switchToFrame>
 ```
 
+> switchToFrame -
+
 ```xml
 
  <switchToFrame comment="Open api frame on the site"
