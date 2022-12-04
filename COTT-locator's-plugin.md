@@ -80,11 +80,19 @@ After successfully deploying the plugin, you need to:
 
 >* Enable Developer mode
 
+![dev-mode.png](https://github.com/Gibiscus/wiki/blob/main/dev-mode.png)
+
 >* Click on `Load unpacked`
+
+![load.png](https://github.com/Gibiscus/wiki/blob/main/load.png)
 
 >* Find the `locator-collector-plugin` folder in the system and pave the path to the `build` folder
 
+![select-plugin.png](https://github.com/Gibiscus/wiki/blob/main/select-plugin.png)
+
 >* Pin COTT plugin
+
+![pin.png](https://github.com/Gibiscus/wiki/blob/main/pin.png)
 
 
 
