@@ -86,7 +86,7 @@ After successfully deploying the plugin, you need to:
 
 ![load.png](https://github.com/Gibiscus/wiki/blob/main/load.png)
 
->* Find the `locator-collector-plugin` folder in the system and pave the path to the `build` folder
+>* Specify the path to the build folder created by the build script, find the `locator-collector-plugin` folder in the system and pave the path to the `build` folder
 
 ![select-plugin.png](https://github.com/Gibiscus/wiki/blob/main/select-plugin.png)
 
@@ -95,6 +95,7 @@ After successfully deploying the plugin, you need to:
 ![pin.png](https://github.com/Gibiscus/wiki/blob/main/pin.png)
 
 
+Close the extensions tab and restart your browser. Now you can extract your pages to XML!
 
 
 
