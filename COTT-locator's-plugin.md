@@ -57,9 +57,9 @@ After successfully cloning the project, you need to UP the plugin from the `mast
 for users using `node version 14.17.0`
 
 
->* `npm i` - Installing NPM packages Runs the NPM install command to install the version of the packages listed in package.json
+>* `npm i` - installing NPM packages Runs the NPM install command to install the version of the packages listed in package.json
 
->* `npm run build` - Deploys the plugin locally on your machine
+>* `npm run build` - deploys the plugin locally on your machine
 
  ➖
 `OR `
@@ -67,9 +67,9 @@ for users using `node version 14.17.0`
 
 for users using a `newer version of node`
 
->* `npm i --legacy-peer-deps` - The command will install the required packages without dependency conflicts
+>* `npm i --legacy-peer-deps` - yhe command will install the required packages without dependency conflicts
 
->* `npm run build` - Deploys the plugin locally on your machine
+>* `npm run build` - deploys the plugin locally on your machine
 
 
 ➖ ➖ ➖ ➖ ➖ ➖ ➖
