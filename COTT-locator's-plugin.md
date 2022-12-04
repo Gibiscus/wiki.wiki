@@ -98,6 +98,22 @@ After successfully deploying the plugin, you need to:
 Close the extensions tab and restart your browser. Now you can extract your pages to XML!
 
 
+***
+
+```sh
+'To see how to install COTT Locator's Plugin, click on the running line'
+```
+
+
+⤵️
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<how+to+install+plugin/>)](https://www.youtube.com/channel/UC5F7ZWCL-hzYz6Sr2zv2MQA)
+
+⤴️
+
+
+***
+
 
 ## Plugin operation
 
