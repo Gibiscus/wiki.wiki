@@ -241,4 +241,6 @@ After collecting the locators, you can immediately use them in your test scenari
 
 ## Compatibility
 
+* MacOs
+* Windows
 
