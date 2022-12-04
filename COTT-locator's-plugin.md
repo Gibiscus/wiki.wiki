@@ -200,6 +200,8 @@ If you use the default `all`, then the default plugin will collect locators in o
 > After saving the generated XML - you get a ready-made set of locators that by default have the structure of the `<locators>` tag - which simplifies the use and speeds up the process
 After collecting the locators, you can immediately use them in your test scenario, without any extra edits
 
+
+
 ![loc.png](https://github.com/Gibiscus/wiki/blob/main/loc.png)
 
 
