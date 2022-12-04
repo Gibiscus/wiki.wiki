@@ -76,9 +76,15 @@ for users using a `newer version of node`
 
 After successfully deploying the plugin, you need to:
 
->*  Then open your chromium-based browser and go to the extensions [[chrome://extensions/].](chrome://extensions/)[chrome://extensions/](https://bitbucket.knubisoft.com/projects/COTT/repos/locator-collector-plugin/null)
+>*  Then open your chromium-based browser and go to the extensions `chrome://extensions/`
 
+>* Enable Developer mode
 
+>* Click on `Load unpacked`
+
+>* Find the `locator-collector-plugin` folder in the system and pave the path to the `build` folder
+
+>* Pin COTT plugin
 
 
 
