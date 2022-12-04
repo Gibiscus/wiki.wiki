@@ -30,9 +30,31 @@ The COTT locator plugin is a tool for collecting locators that will make UI test
 
 
 
+***
+
 
 
 ## Installation
+
+ # How to run COTT Plugin 🚀
+
+Installation requirements:
+
+>* Recommended node version 14.17.0
+>* Windows
+>* MacOs
+>* Google Chrome Browser
+
+
+
+
+* To install the plugin locally, click on [clone plugin](https://bitbucket.knubisoft.com/projects/COTT/repos/locator-collector-plugin/browse)
+
+➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+After successfully cloning the project, you need to up the plugin from the `master` branch by running the following command:
+
+
 
 
 
