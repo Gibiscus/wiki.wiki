@@ -117,6 +117,84 @@ Close the extensions tab and restart your browser. Now you can extract your page
 
 ## Plugin operation
 
+The plugin is an integral part of our COTT as it is based on XML and fully conforms to the XSD schema structure we are using in our test scripts and files for storing locators
+
+Plugin Structure:
+
+* Page Name
+* Page Description
+* Find element by text 
+* Extraction Targets
+* Extraction Area 
+* Extraction Selector
+* Extract button
+* Download XML button
+
+`Page Name` - the plugin detects which page of the site it is on by the URL and automatically substitutes this value into the name - which it uses to create the XML file when it is generated
+
+`Page Description` - This is a required parameter in the structure of the locator.xml file
+If the user did not specify this value when collecting locators, then the plugin will substitute the default value for the description, which can be changed
+
+
+`Find element by text` - The plugin can collect locators by text.
+To do this, you need to specify in this field any text value that is on the current page, and the plugin will collect the locator for all text matches
+
+For a more precise search, we recommend that you specify the full text name of the element you want to collect
+
+
+`Extraction Targets` - a multiselector that distributes the collection of locators by type:
+
+>* `links`
+>* `inputs`
+>* `forms`
+>* `textareas`
+>* `buttons`
+
+It is also possible to select all using the button: `Select all`
+
+_This feature will allow you to more accurately collect locators_
+
+
+
+`Extraction Area ` - has a default value of `all`
+
+This function allows you to split the collecting of locators into certain parts of the page:
+
+>* `header`
+>* `main`
+>* `footer`
+
+
+`Extraction Selector` - has a default value of `all`
+
+This function will allow you to split the search for locators into elements:
+
+>* `id`
+>* `class`
+>* `xpath`
+
+If you use the default `all`, then the default plugin will collect locators in order of precedence from `id` to `xpath`
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## How to collect the first locators
 
 ## Features
