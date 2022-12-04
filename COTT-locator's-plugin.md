@@ -52,7 +52,33 @@ Installation requirements:
 
 ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
-After successfully cloning the project, you need to up the plugin from the `master` branch by running the following command:
+After successfully cloning the project, you need to UP the plugin from the `master` branch by running the following commands in the project terminal:
+
+for users using `node version 14.17.0`
+
+
+>* `npm i` - Installing NPM packages Runs the NPM install command to install the version of the packages listed in package.json
+
+>* `npm run build` - Deploys the plugin locally on your machine
+
+ ➖
+`OR `
+ ➖
+
+for users using a `newer version of node`
+
+>* `npm i --legacy-peer-deps` - The command will install the required packages without dependency conflicts
+
+>* `npm run build` - Deploys the plugin locally on your machine
+
+
+➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+After successfully deploying the plugin, you need to:
+
+>*  Then open your chromium-based browser and go to the extensions [[chrome://extensions/].](chrome://extensions/)[chrome://extensions/](https://bitbucket.knubisoft.com/projects/COTT/repos/locator-collector-plugin/null)
+
+
 
 
 
