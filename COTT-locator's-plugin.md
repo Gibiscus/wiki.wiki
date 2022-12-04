@@ -130,17 +130,27 @@ Plugin Structure:
 * Extract button
 * Download XML button
 
+
+***
+
+
+
 `Page Name` - the plugin detects which page of the site it is on by the URL and automatically substitutes this value into the name - which it uses to create the XML file when it is generated
+
+
+***
 
 `Page Description` - This is a required parameter in the structure of the locator.xml file
 If the user did not specify this value when collecting locators, then the plugin will substitute the default value for the description, which can be changed
 
+***
 
 `Find element by text` - The plugin can collect locators by text.
 To do this, you need to specify in this field any text value that is on the current page, and the plugin will collect the locator for all text matches
 
 For a more precise search, we recommend that you specify the full text name of the element you want to collect
 
+***
 
 `Extraction Targets` - a multiselector that distributes the collection of locators by type:
 
@@ -155,6 +165,7 @@ It is also possible to select all using the button: `Select all`
 _This feature will allow you to more accurately collect locators_
 
 
+***
 
 `Extraction Area ` - has a default value of `all`
 
@@ -164,6 +175,7 @@ This function allows you to split the collecting of locators into certain parts 
 >* `main`
 >* `footer`
 
+***
 
 `Extraction Selector` - has a default value of `all`
 
@@ -175,10 +187,18 @@ This function will allow you to split the search for locators into elements:
 
 If you use the default `all`, then the default plugin will collect locators in order of precedence from `id` to `xpath`
 
+***
 
+`Extract button` - button to apply search by selected filters
 
+***
 
+`Download XML button` - button for downloading the generated XML file with locators
 
+> when you click on this button, the plugin prompts you to choose a location to store the file, which allows you to save the file directly to the project structure, the pages folder where the element locators are stored
+
+> After saving the generated XML - you get a ready-made set of locators that by default have the structure of the `<locators>` tag - which simplifies the use and speeds up the process
+After collecting the locators, you can immediately use them in your test scenario, without any extra edits
 
 
 
