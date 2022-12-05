@@ -3924,7 +3924,7 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
 ## mobileBrowser
 
-With a tag `mobileBrowser` can connect directly to the mobile emulator and use tests in chrome, going to sites to test them
+With a tag `mobileBrowser` can connect directly to the mobile emulator and use tests in chrome, going to sites to test them.
 
 * The structure of the script file is very simple, the same as a WEB or API test
 * All you need to do is open the native tag and you can start writing
