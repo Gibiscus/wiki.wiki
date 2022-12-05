@@ -3931,12 +3931,6 @@ You also have the opportunity to run mobile tests using Appium server and Androi
 
  ![scenarioNative.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/scenarioNative.png)
   
-  **Locators can also be used, they are available in two versions:**
-
- * id 
- * xpath
-
-
 
   ## Using uiautomatorviewer
 
@@ -4015,11 +4009,6 @@ With a tag `mobileBrowser` can connect directly to the mobile emulator and use t
 * To run, only need to specify <baseUrl> and can move on to writing the test
 
 ![mobileBrowser.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/mobileBrowser.png)
-
- **Locators can also be used, they are available in two versions:**
-
- * id 
- * xpath
 
 
   * Set up your docker and specify your local connection settings: `10.0.2.2:yourHost`
