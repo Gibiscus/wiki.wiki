@@ -4043,7 +4043,7 @@ With a tag `mobileBrowser` can connect directly to the mobile emulator and use t
 
 ![mobileConnect.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/mobileConnect.png)
  
-
+* You can look at an example of our created test script
 
 ## Test video mobile browser
 
