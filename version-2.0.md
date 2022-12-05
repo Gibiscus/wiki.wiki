@@ -3943,6 +3943,10 @@ About: mobile settings
 
  * The structure of the script file is very simple, the same as a WEB or API test
  * All you need to do is open the `native` tag and you can start writing
+ * Convenient selection of tags for application testing
+ * Testing any android applications of your choice
+ * Easy connection through the global config file
+ * 
 
  ![scenarioNative.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/scenarioNative.png)
   
@@ -3953,6 +3957,8 @@ About: mobile settings
  * For linux users, you need to enable the feature in order for it to run as an application
 
  ![linuxUser.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/linuxUser.png)
+
+***
 
  Thanks to `uiautomatorviewer` you can select locators by simply clicking on one of the elements, you can also:
 
