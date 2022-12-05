@@ -3933,7 +3933,7 @@ About: mobile settings
  ![serverLoading.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/serverLoading.png)
 
 
- ## Scenario for `<native>` tag
+ ## Scenario for native tag
 
  * The structure of the script file is very simple, the same as a WEB or API test
  * All you need to do is open the `native` tag and you can start writing
@@ -4007,7 +4007,7 @@ About: mobile settings
 
 ***
 
-## mobileBrowser
+## Scenario for mobileBrowser tag
 
 With a tag `mobileBrowser` can connect directly to the mobile emulator and use tests in chrome, going to sites to test them.
 
