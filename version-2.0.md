@@ -1049,6 +1049,8 @@ Inside of integration tag there is a set of integrations out-of-the-box:
 
 # `Locators`
 
+## WEB
+
 
 Before describing the `WEB` related tags, it is necessary to know how to create a locator and connect it to a scenario
 
@@ -1078,14 +1080,19 @@ To create locators you need:
 
 Example ( быстрое видео создания локатора ) Animation
 
+***
+
+## native
 
 
+Available types of locators:
+
+* id
+* xpath
 
 
 
 ***
-
-
 Structure of the tag:
 
 ```xml
