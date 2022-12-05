@@ -107,7 +107,8 @@ Close the extensions tab and restart your browser. Now you can extract your page
 
 ⤵️
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<how+to+install+plugin/>)](https://www.youtube.com/channel/UC5F7ZWCL-hzYz6Sr2zv2MQA)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<how+to+install+plugin/>)]
+(https://www.youtube.com/watch?v=Ei9ILBAag3M)
 
 ⤴️
 
