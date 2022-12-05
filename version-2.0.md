@@ -3953,7 +3953,6 @@ About: mobile settings
 
  ![linuxUser.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/linuxUser.png)
 
-
  Thanks to `uiautomatorviewer` you can select locators by simply clicking on one of the elements, you can also:
 
  * 📂You сan upload saved screenshots from folder.
