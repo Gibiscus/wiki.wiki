@@ -3886,6 +3886,12 @@ About: mobile settings
 
   2. Install the Appium server:  https://github.com/appium/appium-desktop/releases/tag/v1.22.3-4  you can choose the version for Mac OS Windows and Linux
 
+  * Here you can select any host or port connection
+
+  * Pave the path to the SDK folder
+
+  * Choose the `chromeDriver` that suits you in the emulator
+
   * We use the default value host:0.0.0.0
   The default port is 4723, but you can choose another port that is convenient for you
   Need to go to change configuration
