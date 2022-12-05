@@ -1081,18 +1081,6 @@ To create locators you need:
 Example ( быстрое видео создания локатора ) Animation
 
 ***
-
-## native
-
-
-Available types of locators:
-
-* id
-* xpath
-
-
-
-***
 Structure of the tag:
 
 ```xml
@@ -1134,6 +1122,51 @@ This is exactly how we implement the interaction between the locator and tags.
 
 
 > Now let's learn more about all the tags that will help you test the software qualitatively.
+
+***
+
+## native
+
+Before describing the `native` related tags, it is necessary to know how to create a locator and connect it to a scenario
+
+Available types of locators:
+
+* id
+* xpath
+
+
+To create locators you need:
+
+* To create a file with the name of the page or component (e.g:loginPages.xml)
+* Inside loginPages.xml open `<locators>` tag
+* To give a unique name to the locator’s element
+* To set a type of the locator ( id, xpath)
+* Place content in the selected locator
+
+
+
+***
+
+
+## mobileBrowser
+
+Before describing the `mobileBrowser` related tags, it is necessary to know how to create a locator and connect it to a scenario
+
+Available types of locators:
+
+* id
+* xpath
+
+
+To create locators you need:
+
+* To create a file with the name of the page or component (e.g:loginPages.xml)
+* Inside loginPages.xml open `<locators>` tag
+* To give a unique name to the locator’s element
+* To set a type of the locator ( id, xpath,)
+* Place content in the selected locator
+
+
 
 
 
