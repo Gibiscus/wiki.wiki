@@ -3997,7 +3997,7 @@ About: mobile settings
  ![xpathText.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/xpathText.png)
 
 
- ## An example test case can be viewed on our YouTube channel.
+* An example test case can be viewed on our YouTube channel.
 
 ⤵️
 
