@@ -4029,7 +4029,7 @@ With a tag `mobileBrowser` can connect directly to the mobile emulator and use t
 
   * Set up your docker and specify your local connection settings: `10.0.2.2:yourHost`
 
- ![docker.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/docker.png)
+ ![newDocker.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/newDocker.png)
 
 * After connecting, you will be able to access the site specified in your settings.
 
