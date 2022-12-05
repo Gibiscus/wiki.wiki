@@ -4038,6 +4038,8 @@ With a tag `mobileBrowser` can connect directly to the mobile emulator and use t
  ![newDocker.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/newDocker.png)
 
 * After connecting, you will be able to access the site specified in your settings.
+* Here you can use the set of locators from the regular web version
+* Locators are used the same as in the `WEB` is the `id, class, xpath` 
 
 ![mobileConnect.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/mobileConnect.png)
  
