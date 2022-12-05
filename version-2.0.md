@@ -698,6 +698,103 @@ This way we will be able to pass locators that are in the component folder to th
 
 ***
 
+## Initial Folders Structure Generation
+
+It is also possible to easily create folder generation, which will contain the initial data, the script and the configured global config file, for the first test run and also in this folder you can add your own settings so that it does not take time to create new folder configurations
+
+When you select a specific tag, a list of parameters that must be filled in to implement integrations, will be revealed
+
+By automating these tags, you can easily configure your global-config.xml – file by substituting the necessary values for a quick start with the project
+
+After the installation is completed and the global-config.xml file is formed, you can start studying the tags used for testing and writing the first test scenario.
+
+  **There are two convenient options for generating folders:**
+
+* Generate via terminal with command: `java -jar cott-with-dependencies.jar -g=/yourFolder`
+
+* First you need to specify the path to the target file
+
+![targetFile.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/targetFile.png)
+
+* The second step you need to write in the terminal is the command `java -jar cott-with-dependencies.jar -g=/yourFolder`
+
+* After the steps you have taken, a folder is generated
+
+![generateJar.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/generateJar.png)
+
+
+
+* Generation via edit configuration: `-g=/home/admin/IdeaProjects/cott-test-resources/generateFolder`
+
+***
+ To configure, you need to go to edit configuration:
+
+* Now you need to specify the path to the folder. 
+
+
+
+***
+
+
+
+![configuration.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/configuration.png)
+
+
+* by default `-g=/home/admin/IdeaProjects/cott-test-resources/generateFolder`.
+***
+
+![generateConfigation1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/generateConfigation1.png)
+
+
+* The next step is to run `Run'COTTStarter'`
+
+***
+
+![afterClick.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/afterClick.png)
+
+
+After starting, you will see a message in the terminal, about the successful generation of the folder and your created folder will be displayed in the project.
+
+
+***
+
+![generatePage1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/generatePage1.png)
+
+ * After creation, you get a generated created folder with ready-made settings
+
+📁 data 
+
+📑 greating.js
+
+📑 shell-1.sh
+
+🗂 locators
+
+📁 component
+
+📁 pages
+
+📁 report
+
+🗂 scenarios
+
+🗂 default
+
+📑 expected_1.json
+
+📑 scenario.xml
+
+📑 global-config-example.xml
+
+ _**There is also an example for familiarizing the generation of folders**_
+
+⤵️
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+demonstration)](https://www.youtube.com/watch?v=ElZiJv-ZTfU)
+
+⤴️
+
+
 ***
 
 
@@ -947,104 +1044,7 @@ Inside of integration tag there is a set of integrations out-of-the-box:
 
 ***
 
-## Initial Folders Structure Generation
 
-It is also possible to easily create folder generation, which will contain the initial data, the script and the configured global config file, for the first test run and also in this folder you can add your own settings so that it does not take time to create new folder configurations
-
-When you select a specific tag, a list of parameters that must be filled in to implement integrations, will be revealed
-
-By automating these tags, you can easily configure your global-config.xml – file by substituting the necessary values for a quick start with the project
-
-After the installation is completed and the global-config.xml file is formed, you can start studying the tags used for testing and writing the first test scenario.
-
-  **There are two convenient options for generating folders:**
-
-* Generate via terminal with command: `java -jar cott-with-dependencies.jar -g=/yourFolder`
-
-* First you need to specify the path to the target file
-
-![targetFile.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/targetFile.png)
-
-* The second step you need to write in the terminal is the command `java -jar cott-with-dependencies.jar -g=/yourFolder`
-
-* After the steps you have taken, a folder is generated
-
-![generateJar.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/generateJar.png)
-
-
-
-* Generation via edit configuration: `-g=/home/admin/IdeaProjects/cott-test-resources/generateFolder`
-
-***
- To configure, you need to go to edit configuration:
-
-* Now you need to specify the path to the folder. 
-
-
-
-***
-
-
-
-![configuration.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/configuration.png)
-
-
-* by default `-g=/home/admin/IdeaProjects/cott-test-resources/generateFolder`.
-***
-
-![generateConfigation1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/generateConfigation1.png)
-
-
-* The next step is to run `Run'COTTStarter'`
-
-***
-
-![afterClick.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/afterClick.png)
-
-
-After starting, you will see a message in the terminal, about the successful generation of the folder and your created folder will be displayed in the project.
-
-
-***
-
-![generatePage1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/generatePage1.png)
-
- * After creation, you get a generated created folder with ready-made settings
-
-📁 data 
-
-📑 greating.js
-
-📑 shell-1.sh
-
-🗂 locators
-
-📁 component
-
-📁 pages
-
-📁 report
-
-🗂 scenarios
-
-🗂 default
-
-📑 expected_1.json
-
-📑 scenario.xml
-
-📑 global-config-example.xml
-
- _**There is also an example for familiarizing the generation of folders**_
-
-⤵️
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+demonstration)](https://www.youtube.com/watch?v=ElZiJv-ZTfU)
-
-⤴️
-
-
-***
 
 
 # `Locators`
