@@ -10,7 +10,7 @@ In this documentation, you will learn about:
 * 🆙 [How to install COTT locator's plugin ](https://github.com/Gibiscus/wiki/wiki/COTT-locator's-plugin#installation "How to quickly install COTT")
 * 👐🏻 [How easy it is to interact with COTT locator's plugin ](https://github.com/Gibiscus/wiki/wiki/COTT-locator's-plugin#plugin-operation "Convenience and ease to use of COOT")
 * 📁 [How to collect the first list of locators](https://github.com/Gibiscus/wiki/wiki/COTT-locator's-plugin#how-to-collect-the-first-locators "Get started")
-* 🎯 [Features COTT locator's plugin](https://github.com/Gibiscus/wiki/wiki/COTT-locator's-plugin#features "Features")
+* 🎯 [Compatibility](https://github.com/Gibiscus/wiki/wiki/COTT-locator's-plugin#features "Features")
 ***
 
 We all know how laborious the process of collecting locators is.
