@@ -3735,7 +3735,7 @@ COTT supports a set of integrations out-of-the-box that you can use to configure
 
 
 
-<h1 align="center"> How to start mobile test ?📱
+<h1 align="center"> How to start mobile settings ?📱
 
 You also have the opportunity to run mobile tests using Appium server and Android Studio or Xcode. Convenient separation between app testing and mobile browser testing using an emulator . Clearly adding information about devices in the global configuration. using settings global config file
 
