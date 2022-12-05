@@ -3941,8 +3941,6 @@ About: mobile settings
  ![scenarioNative.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/scenarioNative.png)
   
 
-  ## Using uiautomatorviewer
-
  * To interact, you will need to run the file `uiautomatorviewer`
  * The file path is in the Android folder `/home/admin/Android/Sdk/tools/bin`
  * For linux users, you need to enable the feature in order for it to run as an application
