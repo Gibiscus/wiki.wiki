@@ -3928,6 +3928,7 @@ With a tag `mobileBrowser` can connect directly to the mobile emulator and use t
 
 * The structure of the script file is very simple, the same as a WEB or API test
 * All you need to do is open the native tag and you can start writing
+* To run, only need to specify <baseUrl> and can move on to writing the test
 
 ![mobileBrowser.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/mobileBrowser.png)
 
@@ -3936,7 +3937,6 @@ With a tag `mobileBrowser` can connect directly to the mobile emulator and use t
  * id 
  * xpath
 
-  * To run, only need to specify <baseUrl> and can move on to writing the test
 
   * Set up your docker and specify your local connection settings: `10.0.2.2:yourHost`
 
