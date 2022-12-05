@@ -3936,6 +3936,8 @@ With a tag `mobileBrowser` can connect directly to the mobile emulator and use t
  * id 
  * xpath
 
+  * To run, only need to specify <baseUrl> and can move on to writing the test
+
   * Set up your docker and specify your local connection settings: `10.0.2.2:yourHost`
 
  ![docker.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/docker.png)
