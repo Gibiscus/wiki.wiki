@@ -3827,6 +3827,10 @@ About: mobile settings
 * You also have the opportunity to run mobile tests using Appium server and Android Studio or Xcode.
 * Convenient separation between app testing and mobile browser testing using an emulator . 
 * Clearly adding information about devices in the global configuration. using settings global config file.
+* Multiple tags can be used in one test script
+* Using different android emulators in Android Studio
+* Easy setup and use of appium settings
+* Using multiple emulators in one test case when using `global-config-file`
 
 ## Install Android Studio
   > 1. Install Android studio 
