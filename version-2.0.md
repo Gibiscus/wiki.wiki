@@ -1151,7 +1151,7 @@ The tag that executes the ‘click’ command on the selected page element
 
 ```
 
-After the element locatorId= "" - we’re paving the way to the locator we need
+> After the element `locatorId= ""` - we’re paving the way to the locator we need
 
 
 ***
@@ -1196,7 +1196,7 @@ The tag that executes the ‘click’ command on the selected page element
         locatorId="locators.mobileBrowser"/>  - path to desired element
 
 ```
-After the element locatorId= "" - we’re paving the way to the locator we need
+> After the element `locatorId= ""` - we’re paving the way to the locator we need
 
 We already know that all created locators are stored in a folder called: locators, respectively, we enter the name of the folder we need, and then use the unique name of the locator
 
