@@ -1274,6 +1274,7 @@ An example of using the <web> tag:
 >* hovers
 >* image
 >* switchToFrame
+>* hotKey
 
 
 ***
