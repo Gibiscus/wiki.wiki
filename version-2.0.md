@@ -162,7 +162,7 @@ It usually takes 1-3 minutes to launch a site.
   - 🌎 High level of cross-browser 
   - 📷 Screenshot errors fixation of a tested scenario
   - 📦 Consistent and clear tag structure out of the box
-  - 🔀 WEB/API testing, within one test scenario
+  - 🔀 Web/Mobile/API/Db testing, within one test scenario
   - 🔑 Custom authorization
   - 🔌 Ability to work with multiple databases and APIs using aliases
   - 📊 Reporting Tool
