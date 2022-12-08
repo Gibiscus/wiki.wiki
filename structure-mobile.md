@@ -1,5 +1,16 @@
 # Mobile Testing 
 
+## Android local testing
+
+### Native Configuration
+### Web Configuration
+
+
+
+## Android Remote testing
+in progress
+
+
 ## iOs local testing
 
 
@@ -18,15 +29,7 @@ in progress
 
 
 
-## Android local testing
 
-### Native Configuration
-### Web Configuration
-
-
-
-## Android Remote testing
-in progress
 
 
 
