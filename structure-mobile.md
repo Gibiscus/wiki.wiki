@@ -1,31 +1,37 @@
 # Mobile Testing 
 
-## iOs local
+## iOs local testing
 
 
+### Native Configuration
+### Web Configuration
 
-### local Configuration
+
+### remote Configuration
+
+
+## iOs Remote testing
 ### Native
 ### Web
 
-### remote Configuration
-
-
-## iOs Remote
-
-## Android
-
-### local Configuration
-### remote Configuration
 
 
 
 
-Native
-mobileBrowser
+## Android local testing
 
-How to configuration Native
- 
+
+
+
+## Remote testing
+
+
+
+
+
+
+
+
 
 
 
