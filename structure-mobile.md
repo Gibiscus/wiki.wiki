@@ -20,8 +20,6 @@ in progress
 ### Web Configuration
 
 
-### remote Configuration
-in progress
 
 ## iOs Remote testing
 ### In progress
