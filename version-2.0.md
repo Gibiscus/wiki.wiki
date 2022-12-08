@@ -1214,7 +1214,7 @@ Now let's learn more about all the tags that will help you test the software qua
 
 
 
-# `Global tag`
+# `Tag's`
 
 
 The WEB and mobileBrowser tag's are the main interpreter containing the set of all tags for interacting with the user interface, which will be described below. You can use third-party link navigation.
