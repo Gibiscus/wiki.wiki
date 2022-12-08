@@ -1269,7 +1269,7 @@ An example of using the <web> tag:
 >* include
 >* wait
 >* clear
->* closeSecondTab
+>* closeTab
 >* repeat
 >* hovers
 >* image
@@ -1578,13 +1578,13 @@ A tag that allows you to freeze the passage of the scenario to perform a certain
 
 
 ```xml
- <closeSecondTab>
+ <closeTab>
 ```
 
 A tag that allows you to close the current browser tab
 
 ```xml
- <closeSecondTab comment="Check if closing 'second tab' works correctly"/>
+ <closeTab comment="Check if closing 'second tab' works correctly"/>
 ```
 
 
