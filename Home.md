@@ -7,10 +7,19 @@
 
 ***
 
-# [Doc.version 1.0](https://github.com/Gibiscus/wiki/wiki/version-1.0)
+# Versioning
+>* [version 1.0](https://github.com/Gibiscus/wiki/wiki/version-1.0)
+>* [version 2.0](https://github.com/Gibiscus/wiki/wiki/version-2.0)
+
+
+***
+
+
 
 
 In this documentation, you will learn about:
+
+> latest version 2.0
 
 * 🆙 [How to quickly install COTT](https://github.com/Gibiscus/wiki/wiki/version-1.0#installation "How to quickly install COTT")
 * 👐🏻 [Convenience and ease to use of COTT](https://github.com/Gibiscus/wiki/wiki/Ease-to-use "Convenience and ease to use of COOT")
