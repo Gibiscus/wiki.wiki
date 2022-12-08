@@ -1,14 +1,15 @@
 # Mobile Testing 
 
-## iOs 
+## iOs
 
-### local
-### remote
+### local Configuration
+### remote Configuration
 
 
-## Android
-### local
-### remote
+## Android]
+
+### local Configuration
+### remote Configuration
 
 
 
