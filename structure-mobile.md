@@ -8,23 +8,25 @@
 
 
 ### remote Configuration
-
+in progress
 
 ## iOs Remote testing
 ### Native
 ### Web
-
+in progress
 
 
 
 
 ## Android local testing
 
+### Native Configuration
+### Web Configuration
 
 
 
 ## Remote testing
-
+in progress
 
 
 
