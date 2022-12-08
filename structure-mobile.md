@@ -10,6 +10,8 @@
 ## Android Remote testing
 in progress
 
+### In progress
+
 
 ## iOs local testing
 
@@ -22,9 +24,8 @@ in progress
 in progress
 
 ## iOs Remote testing
-### Native
-### Web
-in progress
+### In progress
+
 
 
 
