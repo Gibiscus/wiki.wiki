@@ -7,6 +7,9 @@
 
 ***
 
+# [Doc.version 1.0](https://github.com/Gibiscus/wiki/wiki/version-1.0)
+
+
 In this documentation, you will learn about:
 
 * 🆙 [How to quickly install COTT](https://github.com/Gibiscus/wiki/wiki/version-1.0#installation "How to quickly install COTT")
