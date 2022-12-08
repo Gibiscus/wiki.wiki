@@ -27,9 +27,6 @@ How to configuration Native
 
 
 
-## Remote mobile Testing
 
-Native
-mobileBrowser
 
 
