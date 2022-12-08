@@ -6,7 +6,7 @@
 ### remote Configuration
 
 
-## Android]
+## Android
 
 ### local Configuration
 ### remote Configuration
