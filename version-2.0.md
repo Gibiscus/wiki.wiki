@@ -1675,6 +1675,45 @@ A tag that allows you to connect to an external API on the page
 
 ```
 
+***
+
+```xml
+<hotKey>
+```
+
+A tag responsible for individual keys or their combinations that are on the keyboard
+
+> hotKey - when a tag is open, the full global tag set can be used with `hotKey tag's` 
+* After closing the tag, you can continue to use locators inside the page
+* There is a division of tags without locators and with locators
+> Tags are used with locators
+
+* copy
+* cut
+* past
+* highlight
+
+```xml
+<hotKey comment="Paste the password">
+            <paste comment="Paste the password"
+                   locatorId="hotKey.password"/>
+        </hotKey>
+```
+
+> and the same example without using a locator
+
+* tab
+* space
+* backspace
+* escape
+* enter
+
+```xml
+ <hotKey comment="click enter">
+            <enter comment="click enter"/>
+        </hotKey>
+
+```
 
 ***
 
