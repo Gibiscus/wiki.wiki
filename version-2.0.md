@@ -349,7 +349,7 @@ To compose a test scenario, you only need to set the necessary values ​​​�
 ***
 
 
-### `WEB/API testing, within one test scenario`
+### `Web/Mobile/API/Db testing, within one test scenario`
 
 
 One of the main features of COTT is that within one test scenario with a convenient structure and easy-to-read scripts, we can simultaneously test both `WEB` and perform `REST - API` - testing using a variety of approaches such as Data Driven Testing, Behavior Driven Development, Test Driven Development and others. We can also easily access the database and declare variables.
