@@ -1,7 +1,6 @@
 # About Cost Optimization Testing Tool
 
 
-
 ***
 
 
@@ -188,7 +187,6 @@ COTT can launch testing scripts in such browsers as:
 
 Cross Browser Testing with COTT is easy:
 
-
 > * Convenient cross browser configuration
 > * Launched in 3 modes ( Local, Remote, Docker ) 
 > * `<screenRecording>` ability in Docker
@@ -263,6 +261,7 @@ Advantages:
 * Capturing screenshots in docker
 * Automatic generation in scenario folder
 * Capturing exceptions
+
 
 ➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖➖
 
