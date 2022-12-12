@@ -3,7 +3,11 @@
 ## Android local testing
 
 ### Native Configuration
-### Web Configuration
+### Run native test
+### mobileBrowser Configuration
+### Run mobileBrowser test
+
+
 
 
 
@@ -17,7 +21,7 @@ in progress
 
 
 ### Native Configuration
-### Web Configuration
+### mobileBrowser Configuration
 
 
 
