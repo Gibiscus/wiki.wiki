@@ -509,6 +509,30 @@ Now let's learn more about all the tags that will help you test the software qua
 
 ***
 
+
+> *  MOBILEBROWSER config
+
+
+`<mobileBrowser>` is intended to set configurations of the mobile browser part
+
+When this tag is opened, a list of internal mobile Browser tags appears that must be filled in, to set the configuration.
+Tags inside mobile browser:
+
+```xml
+<baseUrl>
+<appiumServerUrl>
+<deviceSettings>
+<takeScreenshots>
+<elementAutowait>
+<devices>
+<device>
+<udid>
+<deviceName>
+```
+
+
+***
+
 ### Run mobileBrowser test
 
 
