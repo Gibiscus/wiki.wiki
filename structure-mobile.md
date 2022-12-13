@@ -76,6 +76,116 @@ Tags inside mobile application:
 
 ***
 
+
+
+**`native tag's`**
+
+>* input
+>* click
+>* assert 
+>* wait  
+>* clear 
+>* image   
+
+
+```xml
+ <input>
+```
+
+
+ A tag that executes a command to enter a value in the selected field
+
+
+
+```xml
+ <input comment="Input first name" 
+     `locatorId="native.firstName" 
+ value="Name"/>`   -  в value -  in value there is the value of entering 'Name'
+
+```
+
+***
+
+
+```xml
+ <wait>
+```
+
+
+A tag that allows you to freeze the passage of the scenario to perform a certain function that requires a wait. Afterwards, the scenario will run at its normal pace
+
+
+
+```xml
+ <wait comment="Waiting for loading Dashboard page" 
+      time="1" unit="seconds"/>  - There is a choice: `seconds` or `milliseconds`
+```
+
+***
+
+```xml
+ <clear>
+```
+
+
+ A tag that allows you to clear the entered data in the fields
+
+
+```xml
+ <clear comment="Clear name field"  
+   locatorId="updateClear.name"/> 
+```
+
+
+***
+
+```xml
+  <image>
+```
+
+A tag that allows you to take screenshots full screen
+> compareWithFullScreen ,
+```xml
+        <image comment="Add screenshot" file="page.png" highlightDifference="true">
+            <compareWithFullScreen/>
+        </image>
+```
+
+Also, using the tag, you can check the display of the image of some element 
+> compareWith locator="image.picture" ,
+```xml
+        <image comment="Compare image" file="picture.png" highlightDifference="true">
+            <compareWith locator="image.picture"/>
+        </image>
+```
+
+***
+
+```xml
+<assert>
+
+```
+A tag that allows you to check whether the data is entered or the element is displayed on the page
+
+
+> content  The `id` locator is used or `xpath`
+```xml
+
+ <content>com.todoist:id/view_option_description</content> 
+
+```
+
+```xml
+
+<assert comment="Assert plus element"
+                locatorId="nativeAssert.assertOptions" attribute="resource-id">
+            <content>com.todoist:id/view_option_description</content>
+        </assert>
+```
+
+***
+
+
 About: mobile settings
 
 * You also have the opportunity to run mobile tests using Appium server and Android Studio or Xcode.
