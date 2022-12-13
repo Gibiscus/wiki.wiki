@@ -3,7 +3,207 @@
 ## Android local testing
 
 ### Native Configuration
+
+About: mobile settings
+
+* You also have the opportunity to run mobile tests using Appium server and Android Studio or Xcode.
+* Convenient separation between app testing and mobile browser testing using an emulator . 
+* Clearly adding information about devices in the global configuration. using settings global config file.
+* Multiple tags can be used in one test script
+* Using different android emulators in Android Studio
+* Easy setup and use of appium settings
+* Using multiple emulators in one test case when using `global-config-file`
+
+## Install Android Studio
+  > 1. Install Android studio 
+     https://developer.android.com/studio
+   or download Xcode from AppStore)
+
+
+ * Сreate the emulator in Android Studio, choose emulator, example Pixel 6
+
+***
+
+ ![firstAndroidStudio.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/firstAndroidStudio.png)
+
+
+
+ * Next step need choose Android Version
+
+***
+
+ ![secondAndroidStudio.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/secondAndroidStudio.png)
+
+
+
+ * Choose name emulator and click finish
+
+***
+
+ ![thirdAndroidStudio.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/thirdAndroidStudio.png)
+
+ 
+ * After these steps, you will see an emulator with the name you chose
+ * We launch the emulator and download the application from the Play Market or download it from third-party resources
+
+***
+
+ ![oneEmulator.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/oneEmulator.png)
+
+
+
+ * Run the downloaded application and open Logсat
+
+ * Clear logs on the left
+
+ * Enter the command in the search engine **.*android.intent.action.MAIN.***
+
+ * Find in the logs the value **cmp=com** We need this value in the config file 
+
+***
+ 
+ ![androidSettings.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/androidSettings.png)
+
+## Install Appium server 
+
+  2. Install the Appium server:  https://github.com/appium/appium-desktop/releases/tag/v1.22.3-4  you can choose the version for Mac OS Windows and Linux
+
+  * Here you can select any host or port connection
+
+  * Pave the path to the SDK folder
+
+  * Choose the `chromeDriver` that suits you in the emulator
+
+  * We use the default value host:0.0.0.0
+  The default port is 4723, but you can choose another port that is convenient for you
+  Need to go to change configuration
+
+***
+
+![appiumFirst.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/appiumFirst.png)
+
+* Specify the path Android_Home, we need the final path / home / admin / Android / SDK
+
+* This folder can be found after installing Android Studio
+
+* Click after adding the path Save and Restart
+
+***
+
+![appiumSecond.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/appiumSecond.png)
+
+***
+
+**If there is a driver error when launching the emulator for a mobile browser, the following will help you**
+
+* You need to go to the site  https://chromedriver.chromium.org/downloads and download your version of your chrome driver in the emulator
+
+* The downloaded chrome driver needs to be thrown into this path 
+
+ `/home/admin/node_modules/appium/node_modules/appium-chromedriver/chromedriver/linux/chromedriver_linux64_v74.0.3729` 
+
+***
+
+![path.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/path.png)
+
+* Now save your changes `Save As Preset` and your saved config will show up in `Preset`
+
+***
+
+![savePreset.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/savePreset.png)
+
+***
+
+ * After this step we need to download Appium server
+
+***
+
+ ![serverLoading.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/serverLoading.png)
+
+
+ 
 ### Run native test
+
+## Scenario for native tag
+
+ * The structure of the script file is very simple, the same as a WEB or API test
+ * All you need to do is open the `native` tag and you can start writing
+ * Convenient selection of tags for application testing
+ * Testing any android applications of your choice
+ * Easy connection through the global config file
+ * 
+
+ ![scenarioNative.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/scenarioNative.png)
+  
+ **How use uiautomatorviewer**
+
+ * To interact, you will need to run the file `uiautomatorviewer`
+ * The file path is in the Android folder `/home/admin/Android/Sdk/tools/bin`
+ * For linux users, you need to enable the feature in order for it to run as an application
+
+ ![linuxUser.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/linuxUser.png)
+
+***
+
+ Thanks to `uiautomatorviewer` you can select locators by simply clicking on one of the elements, you can also:
+
+ * 📂You сan upload saved screenshots from folder.
+ * 📲You can take a screenshot of the screen, provided that Android Studio is running.
+ * 🗂You can save screenshots in folders
+
+ After launching the emulator and application the Android Studio in `uiautomatorviewer` need to take a screenshot of the device
+
+ ![deviceScreenshot.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/deviceScreenshot.png)
+ 
+ **After taking a screenshot of the screen, you have the opportunity to select locators**
+
+
+ * For `<id>` locator select `resource-id` just need to copy and paste it into the locator
+
+
+ ![locatorId.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/locatorId.png)
+
+ * Example of using resource `<id>` locator:
+
+ ```xml
+     <locator locatorId="name">
+          <id>com.todoist:id/fab</id>
+     </locator>
+
+ ```
+
+ * It is also possible to use `<xpath>` this locator is divided into two types:
+ 
+ 1. Using `//` with `class` with `[@content-desc='name']`.
+
+  ```xml
+    <locator locatorId="name">
+         <xpath>//android.widget.nameClass[@content-desc='name']</xpath>
+    </locator>
+
+  ```
+ ![contentDesc.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/contentDesc.png)
+
+ 2. Using `//` with `class` with `[@text='name']`.
+
+  ```xml
+    <locator locatorId="name">
+         <xpath>//android.widget.nameClass[@text='name']</xpath>
+    </locator>
+  ```
+ ![xpathText.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/xpathText.png)
+
+
+* An example test case can be viewed on our YouTube channel.
+
+⤵️
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+channel/>)](https://www.youtube.com/watch?v=kQzk40y7mrs)
+
+⤴️
+
+***
+
 ### mobileBrowser Configuration
 ### Run mobileBrowser test
 
