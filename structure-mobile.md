@@ -533,6 +533,493 @@ Tags inside mobile browser:
 
 ***
 
+`Tag's`
+
+
+The mobileBrowser tag's are the main interpreter containing the set of all tags for interacting with the user interface, which will be described below. You can use third-party link navigation.
+
+Tag's usage example:
+
+
+An example of using the <mobileBrowser> tag:
+
+```xml
+ <mobileBrowser comment="Start web scripts">
+        
+        <wait comment="Wait for visualize a click"
+              time="5" unit="seconds"/>
+        
+        <click comment="Log in email the mobile browser" 
+               locatorId="mobileBrowser.email"/>
+
+    </mobileBrowser>
+```
+
+***
+
+
+
+ **`mobileBrowser tag`**
+
+>* click
+>* input
+>* dropDown
+>* navigate
+>* assert
+>* scrollTo
+>* scroll
+>* javascript
+>* include
+>* wait
+>* clear
+>* closeTab
+>* repeat
+>* hovers
+>* image
+>* switchToFrame
+>* hotKey
+
+
+***
+
+
+
+
+
+```xml
+ <input>
+```
+
+
+ A tag that executes a command to enter a value in the selected field
+
+
+
+```xml
+ <input comment="Input first name" 
+     `locatorId="ownerRegistration.firstName" 
+ value="Mario"/>`   -  в value -  in value there is the value of entering 'Mario'
+
+```
+
+
+Also, using the  `<input>` tag, we have the opportunity to insert an image file of the desired format (for example, add an account photo)
+
+To implement this function, the desired image must be located in the same folder as your test scenario, for example, in a folder called _scenario_
+
+```xml
+<input comment="Add profile photo" 
+     locatorId="userPhoto.addProfilePhotoButton" -  selected element of interaction
+  value="file:Firmino.jpg"/>   -  Inside of `value` we’re indicating that we want to insert a file using `file:` , after that we enter the name of the file (which is located in the scenario folder)
+
+i.e. Firmino.jpg.
+```
+
+
+
+***
+
+
+```xml
+ <DropDown>
+```
+
+Tag of interaction with `select` function
+
+< This tag is used for `select` and `deselect` function, with the ability to interact with multiselect
+
+
+1. Select One Value 
+
+> Selects one value from the list
+
+```xml
+   <dropDown comment="Select 'Country'" locatorId="registration.country">
+            <oneValue type="select" by="text" value="Spain"/>
+        </dropDown>
+```
+
+
+2. deSelect One Values
+
+> Drops one value from the list
+
+
+```xml
+   <dropDown comment="Deselect 'Country'" locatorId="registration.country">
+            <oneValue type="deselect" by="text" value="Spain"/>
+        </dropDown>
+```
+
+Параметр `by= ""` - parameter offers a choice of interaction:
+* text
+* value
+* index
+
+
+
+3. Deselect All Values
+
+> Drops all values from the list
+
+```xml
+<dropDown comment="Deselect all values'" locatorId="registration.country">
+            <allValues type="deselect"/>
+        </dropDown>
+```
+
+
+
+
+***
+
+
+
+```xml
+<navigate>
+```
+A tag that allows you to navigate through WEB pages using a `URL`
+
+
+> To use, you only need to add the path to the desired page, as by default your base URL will be used, which is specified in the configuration settings.
+
+
+It’s got 3 commands:
+
+* to
+* back
+* reload
+
+
+ 1.NavigateTo
+
+> Navigation to the page mentioned in path=""
+
+```xml
+ <navigate comment="Go to register account page" 
+                  command="to" 
+                  path="/registerAccount"/>  - path URL
+```
+
+
+2. NavigateBack
+
+> Return to the previous page of the scenario
+
+```xml
+<navigate comment="Go to register account page"
+                  command="back"/>
+```
+
+
+3. NavigateReload
+
+> Reloading the current scenario page
+
+```xml
+<navigate comment="Go to register account page"
+                  command="reload"/>
+```
+
+
+
+***
+
+```xml
+<assert>
+```
+
+The tag that allows you to confirm:
+
+That the previous action led to the desired result
+
+* Example:
+> You used the `<navigateBack>` - tag to return to the previous page
+
+To confirm the execution of this function, the `<assert>` tag is used
+
+
+As a confirmation, you will need to create element’s `locatorId` of the needed page and forward it to the `<assert>` tag
+
+
+```xml
+ <assert comment="Verify that the transition to the previous page was successful" 
+       locatorId="billing.billingPositiveAssert"  - the name of element locator of the needed page
+           attribute="id">    - attribute choice ( type, autocomplete, name, placeholder )
+           <content>
+                   register_profile-photo_input    - the element itself 
+          </content>
+  </assert>
+```
+
+
+***
+
+
+```xml
+<scrollTo>
+```
+A tag that allows you to scroll the page to a specific element
+
+
+
+```xml
+ <scrollTo comment="Scroll to element" 
+                  locatorId="footer.registerButton"/>
+```
+
+
+***
+
+
+```xml
+<scroll>
+```
+
+> Scroll Up or Down by `pixel`
+* value="" - takes default value in pixels
+
+```xml
+    <scroll comment="Scroll Down" value="1024" direction="down" measure="pixel" type="page"/>
+
+    <scroll comment="Scroll UP" value="976" direction="down" measure="pixel" type="page"/>
+```
+
+
+>Scroll Up or Down by `percent`
+* value="" - has a maximum value of 100 (when scrolling as a percentage)
+
+```xml
+    <scroll comment="Scroll Down in percent" value="60" direction="down" measure="percent" type="page"/>
+
+    <scroll comment="Scroll Up in percent" value="80" direction="up" measure="percent" type="page"/>
+```
+
+
+
+***
+
+
+```xml
+<javascript>
+```
+
+The tag that calls the code that is in the folder 'javascript'
+
+```xml
+<javascript comment="Apply javascript function" file="function.js"/>
+```
+
+
+
+
+***
+
+
+
+
+
+```xml
+ <include>
+```
+
+
+ A tag that allows you to run a ‘scenario inside a scenario’ (often used to bundle different scenarios)
+
+
+> Implemented by passing the path to the scenario, which is located in a specific folder
+
+
+> The beginning of the path always starts with the `scenarios` folder, since all folders with created scenarios must be stored in this folder
+
+
+
+```xml
+ <include comment="Add scenario for login to the system"
+       scenario="/nameOfScenarioFolderWithSlash"/> - a path to the scenario you need to launch
+```
+
+
+
+
+
+***
+
+
+```xml
+ <wait>
+```
+
+
+A tag that allows you to freeze the passage of the scenario to perform a certain function that requires a wait. Afterwards, the scenario will run at its normal pace
+
+
+
+```xml
+ <wait comment="Waiting for loading Dashboard page" 
+      time="1" unit="seconds"/>  - There is a choice: `seconds` or `milliseconds`
+```
+
+***
+
+
+```xml
+ <clear>
+```
+
+
+ A tag that allows you to clear the entered data in the fields
+
+
+```xml
+ <clear comment="Clear name field"  
+   locatorId="updateProfile.name"/> 
+```
+
+
+***
+
+
+```xml
+ <closeTab>
+```
+
+A tag that allows you to close the current browser tab
+
+```xml
+ <closeTab comment="Check if closing 'second tab' works correctly"/>
+```
+
+
+
+***
+
+```xml
+ <repeat>
+```
+
+
+A tag that allows you to repeat any action used in the tags above
+
+> Used both inside and outside the `WEB` tag
+
+
+```xml
+   <repeat comment="Repeat action" times="5">  - the number of repetitions 
+          <click comment="Click on 'Send button'"
+            locatorId="locator.clickButton"/>
+  </repeat>`
+```
+
+
+***
+
+```xml
+ <hovers>
+```
+
+A tag that allows you expand the list `dropdown` which supports the function `hover` 
+```xml
+        <hovers comment="Open dropdown list with 'hover' function">
+            <hover comment="Open drop down 'Novels' tab" locatorId="locator.novels"/>
+        </hovers>
+```
+
+
+***
+
+```xml
+  <image>
+```
+
+A tag that allows you to take screenshots full screen
+> compareWithFullScreen ,
+```xml
+        <image comment="Add screenshot" file="page.png" highlightDifference="true">
+            <compareWithFullScreen/>
+        </image>
+```
+
+Also, using the tag, you can check the display of the image of some element 
+> compareWith locator="image.picture" ,
+```xml
+        <image comment="Compare image" file="picture.png" highlightDifference="true">
+            <compareWith locator="image.picture"/>
+        </image>
+```
+
+***
+
+```xml
+<switchToFrame>
+```
+A tag that allows you to connect to an external API on the page
+
+> switchToFrame - when a tag is open, the full global tag set can be used with `web tag's` 
+* After closing the tag, you can continue to use locators inside the page
+
+```xml
+
+ <switchToFrame comment="Open api frame on the site"
+                       locatorId="frame.page">
+
+        <input comment="Add email the page"
+               locatorId="frame.email"
+               value="test@gmail.com"/>
+
+               <clear comment="Clear email"
+                      locatorId="frame.clear"
+                      highlight="true"/>
+
+                      <click comment="Click button"
+                             locatorId="frame.button"/>
+
+        </switchToFrame>
+
+```
+
+***
+
+```xml
+<hotKey>
+```
+
+A tag responsible for individual keys or their combinations that are on the keyboard
+
+> hotKey - when a tag is open, the full global tag set can be used with `hotKey tag's` 
+* After closing the tag, you can continue to use locators inside the page
+* There is a division of tags without locators and with locators
+> Tags are used with locators
+
+* copy
+* cut
+* past
+* highlight
+
+```xml
+<hotKey comment="Paste the password">
+            <paste comment="Paste the password"
+                   locatorId="hotKey.password"/>
+        </hotKey>
+```
+
+> and the same example without using a locator
+
+* tab
+* space
+* backspace
+* escape
+* enter
+
+```xml
+ <hotKey comment="click enter">
+            <enter comment="click enter"/>
+        </hotKey>
+
+```
+
+***
+
 ### Run mobileBrowser test
 
 
