@@ -4,6 +4,53 @@
 
 ### Native Configuration
 
+
+
+Before describing the `native` related tags, it is necessary to know how to create a locator and connect it to a scenario
+
+Available types of locators:
+
+* id
+* xpath
+
+
+To create locators you need:
+
+* To create a file with the name of the page or component (e.g:native.xml)
+* Inside native.xml open `<locators>` tag
+* To give a unique name to the locator’s element
+* To set a type of the locator ( id, xpath)
+* Place content in the selected locator
+
+
+Structure of the tag:
+
+```xml
+
+<locator locatorId="native">   - a unique name of the locator
+      <id>com.google:id/btn_welcome_email)</id>   - selected value of interaction
+ </locator>
+```
+
+Do you wonder how there is a connection between the locator and tags?
+
+Let's demonstrate the locator connection using the tag <clear>
+
+The tag that executes the ‘click’ command on the selected page element
+
+```xml
+
+     <click comment = "Clear 'login' the application"  - a comment of the action performed
+        locatorId="locators.native"/>  - path to desired element
+
+```
+
+> After the element `locatorId= ""` - we’re paving the way to the locator we need
+
+
+***
+
+
 About: mobile settings
 
 * You also have the opportunity to run mobile tests using Appium server and Android Studio or Xcode.
