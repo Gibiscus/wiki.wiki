@@ -453,6 +453,62 @@ About: mobile settings
 ***
 
 ### mobileBrowser Configuration
+
+mobileBrowser
+
+Before describing the `mobileBrowser` related tags, it is necessary to know how to create a locator and connect it to a scenario
+
+Available types of locators:
+
+* id
+* xpath
+
+
+To create locators you need:
+
+* To create a file with the name of the page or component (e.g:loginPages.xml)
+* Inside mobileBrowser.xml open `<locators>` tag
+* To give a unique name to the locator’s element
+* To set a type of the locator ( id, xpath,)
+* Place content in the selected locator
+
+
+Structure of the tag:
+
+```xml
+<locator locatorId="mobileBrowser">   - a unique name of the locator
+      <xpath>//android.widget.ImageView[@content-desc='More options']</xpath>   - selected value of interaction
+ </locator>
+
+```
+Do you wonder how there is a connection between the locator and tags?
+
+Let's demonstrate the locator connection using the tag <click>
+
+The tag that executes the ‘click’ command on the selected page element
+
+```xml
+
+     <click comment = "Click on 'Login' button"  - a comment of the action performed
+        locatorId="locators.mobileBrowser"/>  - path to desired element
+
+```
+> After the element `locatorId= ""` - we’re paving the way to the locator we need
+
+We already know that all created locators are stored in a folder called: locators, respectively, we enter the name of the folder we need, and then use the unique name of the locator
+
+In our case it is:
+
+* WEB
+* native
+* mobileBrowser
+
+This is exactly how we implement the interaction between the locator and tags.
+
+Now let's learn more about all the tags that will help you test the software qualitatively.
+
+***
+
 ### Run mobileBrowser test
 
 
