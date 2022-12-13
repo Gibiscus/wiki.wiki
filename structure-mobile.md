@@ -208,6 +208,40 @@ About: mobile settings
 ### Run mobileBrowser test
 
 
+With a tag `mobileBrowser` can connect directly to the mobile emulator and use tests in chrome, going to sites to test them.
+
+* The structure of the script file is very simple, the same as a WEB or API test
+* Connect any android emulator
+* Using any version of chrome using `chromedriver`
+* All you need to do is open the `mobileBrowser` tag in the `global-config` and you can start writing
+* To run, only need to specify <baseUrl> and can move on to writing the test
+* Using API, WEB and database validation in one scenario
+
+![mobileBrowser.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/mobileBrowser.png)
+
+
+  * Set up your docker and specify your local connection settings: `10.0.2.2:yourHost`
+
+ ![newDocker.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/newDocker.png)
+
+* After connecting, you will be able to access the site specified in your settings.
+* Here you can use the set of locators from the regular web version
+* Locators are used the same as in the `WEB` is the `id, class, xpath` 
+
+![mobileConnect.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/mobileConnect.png)
+ 
+* You can look at an example of our created test script
+
+## Test video mobile browser
+
+⤵️
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+channel/>)](https://www.youtube.com/watch?v=oW6sciYYAN4)
+
+⤴️
+
+
+
 
 
 
