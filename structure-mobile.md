@@ -14,7 +14,7 @@ About: mobile settings
 * Easy setup and use of appium settings
 * Using multiple emulators in one test case when using `global-config-file`
 
-## Install Android Studio
+ **Install Android Studio**
   > 1. Install Android studio 
      https://developer.android.com/studio
    or download Xcode from AppStore)
@@ -64,7 +64,7 @@ About: mobile settings
  
  ![androidSettings.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/androidSettings.png)
 
-## Install Appium server 
+ **Install Appium server** 
 
   2. Install the Appium server:  https://github.com/appium/appium-desktop/releases/tag/v1.22.3-4  you can choose the version for Mac OS Windows and Linux
 
@@ -232,7 +232,7 @@ With a tag `mobileBrowser` can connect directly to the mobile emulator and use t
  
 * You can look at an example of our created test script
 
-## Test video mobile browser
+**Test video mobile browser**
 
 ⤵️
 
