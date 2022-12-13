@@ -48,8 +48,33 @@ The tag that executes the ‘click’ command on the selected page element
 > After the element `locatorId= ""` - we’re paving the way to the locator we need
 
 
-***
 
+***
+> *  NATIVE config
+
+
+`<native>` is intended to set configurations of the mobile application part
+
+When this tag is opened, a list of internal mobile application tags appears that must be filled in, to set the configuration.
+Tags inside mobile application:
+
+```xml
+<appiumServerUrl>
+<deviceSettings>
+<takeScreenshots>
+<elementAutowait>
+<devices>
+<device>
+<udid>
+<deviceName>
+<appPackage>
+<appActivity>
+```
+* Ability to run different applications on any emulators
+
+* It is possible to create several devices in the global config file
+
+***
 
 About: mobile settings
 
