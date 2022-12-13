@@ -86,6 +86,10 @@ Tags inside mobile application:
 >* wait  
 >* clear 
 >* image   
+>* dragAndDrop
+>* refresh
+>* scrollTo
+>* swipe
 
 
 ```xml
