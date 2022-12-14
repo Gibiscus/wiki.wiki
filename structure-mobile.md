@@ -2,7 +2,7 @@
 
 ## Android local testing
 
-* You also have the opportunity to run mobile tests using Appium server and Android Studio or Xcode.
+* You also have the opportunity to run mobile tests using Appium server and Android Studio 
 * Convenient separation between app testing and mobile browser testing using an emulator . 
 * Clearly adding information about devices in the global configuration. using settings global config file.
 * Multiple tags can be used in one test script
