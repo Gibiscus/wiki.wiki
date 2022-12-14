@@ -58,6 +58,8 @@ The tag that executes the ‘click’ command on the selected page element
 When this tag is opened, a list of internal mobile application tags appears that must be filled in, to set the configuration.
 Tags inside mobile application:
 
+***
+
 ```xml
 <appiumServerUrl>
 <deviceSettings>
@@ -188,6 +190,88 @@ A tag that allows you to check whether the data is entered or the element is dis
 ```
 
 ***
+
+
+
+
+
+
+```xml
+<dranAndDrop>
+
+```
+A tag that allows you to check by clicking on an object and dragging it to another location
+
+
+```xml
+
+<dragAndDrop comment="Drag and drop action"
+                     fromLocatorId="nativeDrag.dragFirst"
+                     toLocatorId="nativeDrag.dropSecond"/>
+
+```
+***
+
+
+```xml
+<scrollTo>
+
+```
+A tag that allows you to check if you scroll to the selected object locator
+
+
+```xml
+
+<scrollTo comment="Scroll the element"
+                  locatorId="nativeScroll.data"/>
+
+```
+
+***
+
+```xml
+<scroll>
+
+```
+A tag that allows you to check whether the page is scrolled by the specified parameter with the selected locator
+
+
+```xml
+
+<scroll comment="Scroll the element"
+                type="page" value="50"
+                locator="nativeScroll.scroll"/>
+
+```
+
+***
+
+
+```xml
+<scroll>
+
+```
+A tag that allows you to check whether the device swipe left or right
+
+
+```xml
+
+<swipe comment="Swipe on the left"
+               direction="left"/>
+
+```
+
+
+
+
+
+
+
+
+
+
+***
+
 
 ```xml
 <native>
