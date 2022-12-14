@@ -276,7 +276,7 @@ About: mobile settings
 
 ***
 
- ![androidSetting](https://github.com/Gibiscus/wiki/blob/main/data_version_2/androidSetting)
+ ![androidStudio.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/androidStudio.png)
 
 
 
@@ -284,7 +284,7 @@ About: mobile settings
 
 ***
 
- ![secondAndroidStudio.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/secondAndroidStudio.png)
+ ![androidStudio1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/androidStudio1.png)
 
 
 
@@ -292,7 +292,7 @@ About: mobile settings
 
 ***
 
- ![thirdAndroidStudio.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/thirdAndroidStudio.png)
+ ![androidStudio2.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/androidStudio2.png)
 
  
  * After these steps, you will see an emulator with the name you chose
@@ -300,7 +300,7 @@ About: mobile settings
 
 ***
 
- ![oneEmulator.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/oneEmulator.png)
+ ![emulators.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/emulators.png)
 
 
 
@@ -314,7 +314,7 @@ About: mobile settings
 
 ***
  
- ![androidSettings.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/androidSettings.png)
+ ![itentAction.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/itentAction.png)
 
  **Install Appium server** 
 
@@ -332,7 +332,7 @@ About: mobile settings
 
 ***
 
-![appiumFirst.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/appiumFirst.png)
+![appiumSettings.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/appiumSettings.png)
 
 * Specify the path Android_Home, we need the final path / home / admin / Android / SDK
 
@@ -342,7 +342,7 @@ About: mobile settings
 
 ***
 
-![appiumSecond.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/appiumSecond.png)
+![home.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/home.png)
 
 ***
 
@@ -356,13 +356,13 @@ About: mobile settings
 
 ***
 
-![path.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/path.png)
+![byPath.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/byPath.png)
 
 * Now save your changes `Save As Preset` and your saved config will show up in `Preset`
 
 ***
 
-![savePreset.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/savePreset.png)
+![presets.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/presets.png)
 
 ***
 
@@ -370,7 +370,7 @@ About: mobile settings
 
 ***
 
- ![serverLoading.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/serverLoading.png)
+ ![AppuimStart.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/AppuimStart.png)
 
 
  
@@ -383,9 +383,8 @@ About: mobile settings
  * Convenient selection of tags for application testing
  * Testing any android applications of your choice
  * Easy connection through the global config file
- * 
 
- ![scenarioNative.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/scenarioNative.png)
+ ![nativeTag.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/nativeTag.png)
   
  **How use uiautomatorviewer**
 
@@ -405,7 +404,7 @@ About: mobile settings
 
  After launching the emulator and application the Android Studio in `uiautomatorviewer` need to take a screenshot of the device
 
- ![deviceScreenshot.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/deviceScreenshot.png)
+ ![avtomatorUI.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/avtomatorUI.png)
  
  **After taking a screenshot of the screen, you have the opportunity to select locators**
 
@@ -413,7 +412,7 @@ About: mobile settings
  * For `<id>` locator select `resource-id` just need to copy and paste it into the locator
 
 
- ![locatorId.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/locatorId.png)
+ ![recourseID.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/recourseID.png)
 
  * Example of using resource `<id>` locator:
 
@@ -434,7 +433,7 @@ About: mobile settings
     </locator>
 
   ```
- ![contentDesc.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/contentDesc.png)
+ ![classWithContentDesc.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/classWithContentDesc.png)
 
  2. Using `//` with `class` with `[@text='name']`.
 
@@ -443,7 +442,7 @@ About: mobile settings
          <xpath>//android.widget.nameClass[@text='name']</xpath>
     </locator>
   ```
- ![xpathText.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/xpathText.png)
+ ![textWithClass.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/textWithClass.png)
 
 
 * An example test case can be viewed on our YouTube channel.
