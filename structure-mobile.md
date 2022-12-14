@@ -2,6 +2,8 @@
 
 ## Android local testing
 
+With easy setup and connection, you can use mobile testing using emulators or a mobile browser:
+
 * You also have the option to run mobile tests using Appium server and Android Studio.
 * Convenient separation between app testing and mobile browser testing using an emulator . 
 * Clearly adding information about devices in the global configuration. using settings global config file.
