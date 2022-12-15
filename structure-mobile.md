@@ -65,7 +65,7 @@ Tags inside mobile application:
 
  **DEVICE tag where you specify your emulator/real device information:**
  
- > * `<device platformName` - gives you ability to choose android/iOS device
+ > * `<device platformName` - gives you ability to choose android device
 
  > * `enable` -  ability to turn on/off your device
 
