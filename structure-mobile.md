@@ -557,6 +557,30 @@ The tag that executes the ‘click’ command on the selected page element
 
 ### mobileBrowser Configuration
 
+
+> *  MOBILEBROWSER config
+
+
+`<mobileBrowser>` is intended to set configurations of the mobile browser part
+
+When this tag is opened, a list of internal mobile Browser tags appears that must be filled in, to set the configuration.
+Tags inside mobile browser:
+
+```xml
+<baseUrl>
+<appiumServerUrl>
+<deviceSettings>
+<takeScreenshots>
+<elementAutowait>
+<devices>
+<device>
+<udid>
+<deviceName>
+```
+
+
+***
+
 mobileBrowser
 
 Before describing the `mobileBrowser` related tags, it is necessary to know how to create a locator and connect it to a scenario
@@ -609,30 +633,6 @@ In our case it is:
 This is exactly how we implement the interaction between the locator and tags.
 
 Now let's learn more about all the tags that will help you test the software qualitatively.
-
-***
-
-
-> *  MOBILEBROWSER config
-
-
-`<mobileBrowser>` is intended to set configurations of the mobile browser part
-
-When this tag is opened, a list of internal mobile Browser tags appears that must be filled in, to set the configuration.
-Tags inside mobile browser:
-
-```xml
-<baseUrl>
-<appiumServerUrl>
-<deviceSettings>
-<takeScreenshots>
-<elementAutowait>
-<devices>
-<device>
-<udid>
-<deviceName>
-```
-
 
 ***
 
