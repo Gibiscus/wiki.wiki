@@ -550,6 +550,39 @@ Tags inside mobile browser:
 <deviceName>
 ```
 
+* Ability to run different applications on any emulators
+
+* It is possible to create several devices in the global config file
+
+ ```xml
+<mobilebrowser enabled="true">
+        <baseUrl>http://10.0.2.2:4000</baseUrl>
+        <deviceSettings>
+            <takeScreenshots enable="false"/>
+            <elementAutowait seconds="300"/>
+            <devices>
+                <device platformName="android" enabled="true">
+                    <udid>emulator-5554</udid>
+                    <deviceName>Pixel 5 API 29</deviceName>
+                </device>
+            </devices>
+        </deviceSettings>
+    </mobilebrowser>
+ ```
+
+ > * `<mobilebrowser enabled="true/false“>`- add the ability to turn on/off all native configurations in general
+
+ > * `<baseUrl>`- specify the path to your local port
+
+ **DEVICE tag where you specify your emulator/real device information:**
+ 
+ > * `<device platformName` - gives you ability to choose android device
+
+ > * `enable` -  ability to turn on/off your device
+
+ > * `udid` - unique identifier of your device, you can get it in terminal
+
+ > * `deviceName` - the name of your device, can see it in Android studio or get from terminal
 
 ***
 
