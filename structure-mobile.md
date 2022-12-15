@@ -37,6 +37,9 @@ Tags inside mobile application:
 <appPackage>
 <appActivity>
 ```
+
+***
+
 * Ability to run different applications on any emulators
 
 * It is possible to create several devices in the global config file
@@ -549,6 +552,8 @@ Tags inside mobile browser:
 <udid>
 <deviceName>
 ```
+
+***
 
 * Ability to run different applications on any emulators
 
