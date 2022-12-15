@@ -18,34 +18,6 @@ With easy setup and connection, you can use mobile testing using emulators or a 
 > *  NATIVE config
 
 
-`<native>` is intended to set configurations of the mobile application part
-
-When this tag is opened, a list of internal mobile application tags appears that must be filled in, to set the configuration.
-Tags inside mobile application:
-
-***
-
-```xml
-<appiumServerUrl>
-<deviceSettings>
-<takeScreenshots>
-<elementAutowait>
-<devices>
-<device>
-<udid>
-<deviceName>
-<appPackage>
-<appActivity>
-```
-* Ability to run different applications on any emulators
-
-* It is possible to create several devices in the global config file
-
-***
-
-```xml
-<native>
-```
 * Open `<native>` tag to configure mobile application
 
 `<native>` is intended to set configurations of the mobile application part
