@@ -34,7 +34,7 @@ An example of using the tag:
 
 ```
 
-**`native tag's`**
+`native tag's`
 
 >* input
 >* click
