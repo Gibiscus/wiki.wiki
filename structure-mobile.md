@@ -109,7 +109,7 @@ Tags inside mobile application:
 
 ***
 
-The NATIVE tag are the main interpreter containing the set of all tags for interacting with the user interface, which will be described below. You can use third-party link navigation.
+The `NATIVE` tag are the main interpreter containing the set of all tags for interacting with the user interface, which will be described below. You can use third-party link navigation.
 
 Tag's usage example:
 
