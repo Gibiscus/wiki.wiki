@@ -37,7 +37,7 @@ An example of using the tag:
 ***
 
 
- **native tag's**
+ **NATIVE TAG'S**
 
 >* input
 >* click
