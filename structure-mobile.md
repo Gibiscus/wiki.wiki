@@ -215,7 +215,7 @@ A tag that allows you to check whether the device swipe left or right
 
 ```
 
-
+***
 
 
 Before describing the `native` related tags, it is necessary to know how to create a locator and connect it to a scenario
