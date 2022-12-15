@@ -14,6 +14,7 @@ With easy setup and connection, you can use mobile testing using emulators or a 
 
 ### Native Configuration
 
+The NATIVE tag are the main interpreter containing the set of all tags for interacting with the user interface, which will be described below. You can use third-party link navigation.
 
 **`native tag's`**
 
