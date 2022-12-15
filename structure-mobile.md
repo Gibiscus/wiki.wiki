@@ -1106,10 +1106,10 @@ A tag responsible for individual keys or their combinations that are on the keyb
 * There is a division of tags without locators and with locators
 > Tags are used with locators
 
-* copy
-* cut
-* past
-* highlight
+* copy - Allows you to copy the selected item
+* cut - Allows you to cut the selected element
+* past - Allows you to insert the selected element
+* highlight - Allows you to highlight the selected element
 
 ```xml
 <hotKey comment="Paste the password">
@@ -1120,11 +1120,11 @@ A tag responsible for individual keys or their combinations that are on the keyb
 
 > and the same example without using a locator
 
-* tab
-* space
-* backspace
-* escape
-* enter
+* tab - Allows you to move to the next line
+* space - Allows for a space on the current line
+* backspace - Allows you to delete the current character on the page
+* escape - Allows you to click on escape
+* enter - Allows you to click on enter
 
 ```xml
  <hotKey comment="click enter">
