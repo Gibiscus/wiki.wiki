@@ -20,6 +20,20 @@ Tag's usage example:
 
 An example of using the tag:
 
+```xml
+
+<native comment="Start running tests in mobile app">
+
+        <wait comment="wait 5 sec"
+              time="5"/>
+
+        <click comment="Click 'Continue with email' the page"
+               locatorId="native.chooseContinue"/>
+
+</native>
+
+```
+
 **`native tag's`**
 
 >* input
