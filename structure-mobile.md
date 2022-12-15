@@ -32,11 +32,10 @@ An example of using the tag:
 
 </native>
 
+```
 
 ***
 
-
-```
 
  **native tag's**
 
