@@ -12,6 +12,8 @@ With easy setup and connection, you can use mobile testing using emulators or a 
 * Easy setup and use of appium settings
 * Using multiple emulators in one test case when using `global-config-file`
 
+***
+
 ### Native Configuration
 
 
