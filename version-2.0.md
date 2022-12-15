@@ -1104,6 +1104,7 @@ An example of using the <web> tag:
 >* wait
 >* clear
 >* closeTab
+>* dragAndDrop
 >* repeat
 >* hovers
 >* image
@@ -1422,6 +1423,28 @@ A tag that allows you to close the current browser tab
 ```
 
 
+
+***
+
+A tag that allows you to check by clicking on an object and dragging it to another location
+
+
+```xml
+
+<dragAndDrop comment="Drag and drop action"
+                     fromLocatorId="nativeDrag.dragFirst"
+                     toLocatorId="nativeDrag.dropSecond"/>
+
+```
+It is also possible to upload any file to the site
+
+```xml
+
+<dragAndDrop comment="added image" toLocatorId="dragAndDrop.image" dropFile="true">
+            <filePath>/home/bohdan/image.jpg</filePath>
+        </dragAndDrop>
+
+```
 
 ***
 
