@@ -364,7 +364,12 @@ The tag that executes the ‘click’ command on the selected page element
 
 ***
 
- **Install Android Studio**
+ 
+
+ 
+### Run native test
+
+**Install Android Studio**
   > 1. Install Android studio 
      https://developer.android.com/studio
    or download Xcode from AppStore)
@@ -470,9 +475,6 @@ The tag that executes the ‘click’ command on the selected page element
 
  ![AppuimStart.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/AppuimStart.png)
 
-
- 
-### Run native test
 
 ## Scenario for native tag
 
