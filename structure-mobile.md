@@ -15,81 +15,6 @@ With easy setup and connection, you can use mobile testing using emulators or a 
 ### Native Configuration
 
 
-
-Before describing the `native` related tags, it is necessary to know how to create a locator and connect it to a scenario
-
-Available types of locators:
-
-* id
-* xpath
-
-
-To create locators you need:
-
-* To create a file with the name of the page or component (e.g:native.xml)
-* Inside native.xml open `<locators>` tag
-* To give a unique name to the locator’s element
-* To set a type of the locator ( id, xpath)
-* Place content in the selected locator
-
-
-Structure of the tag:
-
-```xml
-
-<locator locatorId="native">   - a unique name of the locator
-      <id>com.google:id/btn_welcome_email)</id>   - selected value of interaction
- </locator>
-```
-
-Do you wonder how there is a connection between the locator and tags?
-
-Let's demonstrate the locator connection using the tag <clear>
-
-The tag that executes the ‘click’ command on the selected page element
-
-```xml
-
-     <click comment = "Clear 'login' the application"  - a comment of the action performed
-        locatorId="locators.native"/>  - path to desired element
-
-```
-
-> After the element `locatorId= ""` - we’re paving the way to the locator we need
-
-
-
-***
-> *  NATIVE config
-
-
-`<native>` is intended to set configurations of the mobile application part
-
-When this tag is opened, a list of internal mobile application tags appears that must be filled in, to set the configuration.
-Tags inside mobile application:
-
-***
-
-```xml
-<appiumServerUrl>
-<deviceSettings>
-<takeScreenshots>
-<elementAutowait>
-<devices>
-<device>
-<udid>
-<deviceName>
-<appPackage>
-<appActivity>
-```
-* Ability to run different applications on any emulators
-
-* It is possible to create several devices in the global config file
-
-***
-
-
-
 **`native tag's`**
 
 >* input
@@ -270,6 +195,84 @@ A tag that allows you to check whether the device swipe left or right
                direction="left"/>
 
 ```
+
+
+
+
+Before describing the `native` related tags, it is necessary to know how to create a locator and connect it to a scenario
+
+Available types of locators:
+
+* id
+* xpath
+
+
+To create locators you need:
+
+* To create a file with the name of the page or component (e.g:native.xml)
+* Inside native.xml open `<locators>` tag
+* To give a unique name to the locator’s element
+* To set a type of the locator ( id, xpath)
+* Place content in the selected locator
+
+
+Structure of the tag:
+
+```xml
+
+<locator locatorId="native">   - a unique name of the locator
+      <id>com.google:id/btn_welcome_email)</id>   - selected value of interaction
+ </locator>
+```
+
+Do you wonder how there is a connection between the locator and tags?
+
+Let's demonstrate the locator connection using the tag <clear>
+
+The tag that executes the ‘click’ command on the selected page element
+
+```xml
+
+     <click comment = "Clear 'login' the application"  - a comment of the action performed
+        locatorId="locators.native"/>  - path to desired element
+
+```
+
+> After the element `locatorId= ""` - we’re paving the way to the locator we need
+
+
+
+***
+> *  NATIVE config
+
+
+`<native>` is intended to set configurations of the mobile application part
+
+When this tag is opened, a list of internal mobile application tags appears that must be filled in, to set the configuration.
+Tags inside mobile application:
+
+***
+
+```xml
+<appiumServerUrl>
+<deviceSettings>
+<takeScreenshots>
+<elementAutowait>
+<devices>
+<device>
+<udid>
+<deviceName>
+<appPackage>
+<appActivity>
+```
+* Ability to run different applications on any emulators
+
+* It is possible to create several devices in the global config file
+
+***
+
+
+
 
 
 
