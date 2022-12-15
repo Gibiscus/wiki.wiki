@@ -672,7 +672,7 @@ An example of using the <mobileBrowser> tag:
 
 
 
- **`mobileBrowser tag`**
+ **mobileBrowser tag**
 
 >* click
 >* input
