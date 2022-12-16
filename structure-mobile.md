@@ -277,7 +277,7 @@ A tag that allows you to check whether the page is scrolled by the specified par
 
 
 ```xml
-<scroll>
+<swipe>
 
 ```
 A tag that allows you to check whether the device swipe left or right
