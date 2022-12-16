@@ -221,7 +221,12 @@ A tag that allows you to check whether the data is entered or the element is dis
 ***
 
 
-
+We use B3C setting for these tags, at the moment it only supports android 11 and 12 in the emulator:
+> * dragAndDrop
+> * scrollTo
+> * scroll
+> * swipe
+> * refresh
 
 
 
