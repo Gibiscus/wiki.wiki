@@ -638,8 +638,6 @@ We already know that all created locators are stored in a folder called: locator
 
 In our case it is:
 
-* WEB
-* native
 * mobileBrowser
 
 This is exactly how we implement the interaction between the locator and tags.
