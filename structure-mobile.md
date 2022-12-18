@@ -467,6 +467,91 @@ The tag that executes the ‘click’ command on the selected page element
  * Testing any android applications of your choice
  * Easy connection through the global config file
 
+# Create WEB test-script
+
+Step:1
+
+> * Create a folder with the name of the test scenario inside the `scenarios` folder
+
+> * Create a file `scenario.xml` inside of the folder
+
+![webScript.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/webScript.png)
+
+
+***
+
+Step:2
+
+> * Open `locators` folder
+
+> * Create a file called `WEB` page in the format: `registration.xml`
+
+> * Inside the created file - open the `<page>` tag - fill in the data
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+
+![scenario1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/scenario1.png)
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+> *  Open the tag `<locators>` 
+
+> *  Create the necessary number of locators 
+
+
+***
+
+
+Step:3
+
+> * Open the created file `scenario.xml`
+
+> * Open `<scenario>` tag
+
+> * Populate the list of dropdown tags
+
+
+![tagsList.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/tagsList.png)
+
+
+
+```xml
+ <description>
+```
+*  A description of the tested scenario
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+```xml
+<name>
+```
+
+* A name of the tested scenario
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+
+```xml
+<tags>
+```
+
+* Setting the tag written in `global-config-file.xml` ( _To run the scenario by tags_ )
+
+
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+⤵️⤵️⤵️
+
+
+
+> * Open up `WEB` tag in `scenario.xml` and start writing your tested scenario
+
+
+![openWebTags.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/openWebTags.png)
+
+
  ![nativeTag.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/nativeTag.png)
   
  **How use uiautomatorviewer**
