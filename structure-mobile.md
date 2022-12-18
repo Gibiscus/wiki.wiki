@@ -458,6 +458,7 @@ The tag that executes the ‘click’ command on the selected page element
 
  ![AppuimStart.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/AppuimStart.png)
 
+***
 
 ## Scenario for native tag
 
@@ -466,8 +467,6 @@ The tag that executes the ‘click’ command on the selected page element
  * Convenient selection of tags for application testing
  * Testing any android applications of your choice
  * Easy connection through the global config file
-
-# Create WEB test-script
 
 Step:1
 
@@ -546,13 +545,15 @@ Step:3
 
 
 
-> * Open up `WEB` tag in `scenario.xml` and start writing your tested scenario
+> * Open up `native` tag in `scenario.xml` and start writing your tested scenario
 
 
 ![openWebTags.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/openWebTags.png)
 
 
  ![nativeTag.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/nativeTag.png)
+
+***
   
  **How use uiautomatorviewer**
 
