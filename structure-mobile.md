@@ -1242,7 +1242,7 @@ Step:1
 
 > * Create a file `scenario.xml` inside of the folder
 
-![webScript.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/webScript.png)
+![mobileBrowser.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/mobileBrowser.png)
 
 
 ***
@@ -1258,7 +1258,7 @@ Step:2
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
 
-![scenario1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/scenario1.png)
+![mobileBrowserLocator.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/mobileBrowserLocator.png)
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
@@ -1279,7 +1279,7 @@ Step:3
 > * Populate the list of dropdown tags
 
 
-![tagsList.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/tagsList.png)
+![mobileBrowserScenario.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/mobileBrowserScenario.png)
 
 
 
@@ -1316,14 +1316,12 @@ Step:3
 > * Open up `mobileBrowser` tag in `scenario.xml` and start writing your tested scenario
 
 
-![openWebTags.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/openWebTags.png)
+![mobileBrowserTags.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/mobileBrowserTags.png)
 
 
- ![nativeTag.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/nativeTag.png)
+
 
 ***
-
-![mobileBrowser.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/mobileBrowser.png)
 
 
   * Set up your docker and specify your local connection settings: `10.0.2.2:yourHost`
