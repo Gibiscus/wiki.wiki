@@ -474,7 +474,7 @@ Step:1
 
 > * Create a file `scenario.xml` inside of the folder
 
-![webScript.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/webScript.png)
+![nativeFolder.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/nativeFolder.png)
 
 
 ***
@@ -490,7 +490,7 @@ Step:2
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
 
-![scenario1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/scenario1.png)
+![nativeLocators.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/nativeLocators.png)
 
  ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
 
@@ -511,7 +511,7 @@ Step:3
 > * Populate the list of dropdown tags
 
 
-![tagsList.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/tagsList.png)
+![native.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/native.png)
 
 
 
@@ -548,10 +548,9 @@ Step:3
 > * Open up `native` tag in `scenario.xml` and start writing your tested scenario
 
 
-![openWebTags.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/openWebTags.png)
+![nativeScenario.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/nativeScenario.png)
 
 
- ![nativeTag.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/nativeTag.png)
 
 ***
   
