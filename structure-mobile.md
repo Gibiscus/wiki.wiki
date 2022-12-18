@@ -483,7 +483,7 @@ Step:2
 
 > * Open `locators` folder
 
-> * Create a file called `WEB` page in the format: `registration.xml`
+> * Create a file called `native` page in the format: `registration.xml`
 
 > * Inside the created file - open the `<page>` tag - fill in the data
 
@@ -1236,6 +1236,93 @@ With a tag `mobileBrowser` can connect directly to the mobile emulator and use t
 * All you need to do is open the `mobileBrowser` tag in the `global-config` and you can start writing
 * To run, only need to specify <baseUrl> and can move on to writing the test
 * Using API, WEB and database validation in one scenario
+
+Step:1
+
+> * Create a folder with the name of the test scenario inside the `scenarios` folder
+
+> * Create a file `scenario.xml` inside of the folder
+
+![webScript.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/webScript.png)
+
+
+***
+
+Step:2
+
+> * Open `locators` folder
+
+> * Create a file called `mobileBrowser` page in the format: `registration.xml`
+
+> * Inside the created file - open the `<page>` tag - fill in the data
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+
+![scenario1.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/scenario1.png)
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+> *  Open the tag `<locators>` 
+
+> *  Create the necessary number of locators 
+
+
+***
+
+
+Step:3
+
+> * Open the created file `scenario.xml`
+
+> * Open `<scenario>` tag
+
+> * Populate the list of dropdown tags
+
+
+![tagsList.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/tagsList.png)
+
+
+
+```xml
+ <description>
+```
+*  A description of the tested scenario
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+```xml
+<name>
+```
+
+* A name of the tested scenario
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+
+```xml
+<tags>
+```
+
+* Setting the tag written in `global-config-file.xml` ( _To run the scenario by tags_ )
+
+
+
+ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖ ➖
+
+⤵️⤵️⤵️
+
+
+
+> * Open up `mobileBrowser` tag in `scenario.xml` and start writing your tested scenario
+
+
+![openWebTags.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/openWebTags.png)
+
+
+ ![nativeTag.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/nativeTag.png)
+
+***
 
 ![mobileBrowser.png](https://github.com/Gibiscus/wiki/blob/main/data_version_2/mobileBrowser.png)
 
