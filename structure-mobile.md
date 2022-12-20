@@ -305,6 +305,24 @@ A tag that allows you to check whether the device swipe left or right
 
 A tag that allows data to be changed in another open window, inside the tag, you can use tags that are used in the mobile browser and on the web.
 
+>* click
+>* input
+>* dropDown
+>* navigate
+>* assert
+>* scrollTo
+>* scroll
+>* javascript
+>* include
+>* wait
+>* clear
+>* closeTab
+>* repeat
+>* hovers
+>* image
+>* switchToFrame
+>* hotKey
+
 ```xml
 <webView comment="Open webView the page">
             
