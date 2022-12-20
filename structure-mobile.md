@@ -121,6 +121,7 @@ An example of using the tag:
 >* refresh
 >* scrollTo
 >* swipe
+>* webView
 
 
 ```xml
@@ -295,6 +296,27 @@ A tag that allows you to check whether the device swipe left or right
                direction="left"/>
 
 ```
+
+***
+
+```xml
+<webView>
+```
+
+A tag that allows data to be changed in another open window, inside the tag, you can use tags that are used in the mobile browser and on the web.
+
+```xml
+<webView comment="Open webView the page">
+            
+            <input comment="Input 'test' name"
+                   locatorId="webView.txt"
+                   value="test"/>
+
+        </webView>
+
+```
+
+
 
 ***
 
