@@ -269,6 +269,9 @@ A tag that allows you to check if you scroll to the selected object locator
 <scroll>
 
 ```
+
+***
+
 A tag that allows you to check whether the page is scrolled by the specified parameter with the selected locator
 
 
@@ -297,6 +300,20 @@ A tag that allows you to check whether the device swipe left or right
 
 ```
 
+***
+
+```xml
+<refresh>
+```
+
+The tag that allows you to refresh the page
+
+```xml
+
+<refresh comment="Refresh the page"/>
+
+        <wait comment="wait 5 second" time="5"/>
+```
 ***
 
 ```xml
