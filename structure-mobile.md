@@ -320,7 +320,7 @@ The tag that allows you to refresh the page
 <webView>
 ```
 
-A tag that allows data to be changed in another open window, inside the tag, you can use tags that are used in the mobile browser and on the web.
+A tag that allows data to be changed in another open window, inside the tag hybred app, you can use tags that are used in the mobile browser and on the web.
 
 >* click
 >* input
