@@ -10,21 +10,28 @@ To test websockets, you need to add <websocket> to the config in the <integratio
         </websockets>
  </integrations> ```
 
-When comand <websocket> opened you should have arguments 
+When command <websocket> opened you should have arguments 
 * api alias="myAlias" -  Alias of websocket config what you add in config 
 * url="https://Link of the resource.com/" - Link of the resource you want to subscribe to
 * enabled="false/true" - Gives the ability to enable or disable the given config
 * stomp="false/true" - Specify true or false depending on whether the resource you are subscribe to uses stomp protocol
 
-## Standart (Without useng stomp protocol) websocket comand in scenario  
+## Standart (Without useng stomp protocol) websocket command in scenario  
 
-To interact with a websocket - The main (parent) comand in which all commands are executed, 
+To interact with a websocket - The main (parent) command in which all commands are executed, 
 The disconnect argument specifies whether to disconnect the connection after closing the main tag (default disconnect="true")
 The alias argument is the same as in websocket integration config.     
 
 Inside main command <websocket>...</websocket> command you can use commands:
-* ```<receive comment="Check there are no other messages">
-            <message>[]</message>
+
+* Receive use to checking the receipt of messages from the server. The command have arguments 
+ comment="Your comment" - which used to comment your command.
+ count="1" - Indicates the number of first messages that you want to compare.
+ timeoutMillis="3000" - The maximum time to wait before receiving a message, specified in milliseconds.
+ <message>[]</message> - massage what you will get from server or File where will be massage what you will get from server <file>expected_25.json</file> 
+
+```<receive comment="Check there are no other messages" count="1" timeoutMillis="3000">
+            <message>[]</message> 
         </receive> 
          ```
 
