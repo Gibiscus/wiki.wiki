@@ -1,7 +1,7 @@
-#  Websocket testing  #
-## Required config ##
+#  Websocket testing  
+## Required config 
 
-To test websockets, you need to add <websocket> to the config in the <integration> tag
+To test websockets, you need to add <websocket> to the config in the <integration> 
    
 ``` <integrations>
         <websockets>
@@ -10,17 +10,92 @@ To test websockets, you need to add <websocket> to the config in the <integratio
         </websockets>
  </integrations> ```
 
-When tag <websocket> opened you should add 
-* api alias="myAlias" Your alias
-* url="https://Link of the resource.com/" - Link of the resource you want to connect to
-* enabled="false/true" нужно будет уточнить
-* stomp="false/true" - Specify true or false depending on whether the resource you are connecting to uses stomp
+When comand <websocket> opened you should have arguments 
+* api alias="myAlias" -  Alias of websocket config what you add in config 
+* url="https://Link of the resource.com/" - Link of the resource you want to subscribe to
+* enabled="false/true" - Gives the ability to enable or disable the given config
+* stomp="false/true" - Specify true or false depending on whether the resource you are subscribe to uses stomp protocol
 
-## Websocket tag in scenario ##
+## Standart (Without useng stomp protocol) websocket comand in scenario  
 
-To interact with a websocket - The main (parent) tag in which all commands are executed, The disconnect argument specifies whether to disconnect the connection after closing the main tag (default disconnect="true")
-The alias argument is the same as for all integrations
-for one particular websocket connection,if the resource you want to connect to uses a stomp, open the <stomp> tag inside the <websocket> tag
+To interact with a websocket - The main (parent) comand in which all commands are executed, 
+The disconnect argument specifies whether to disconnect the connection after closing the main tag (default disconnect="true")
+The alias argument is the same as in websocket integration config.     
+
+Inside main command <websocket>...</websocket> command you can use commands:
+* ```<receive comment="Check there are no other messages">
+            <message>[]</message>
+        </receive> 
+         ```
+
+
+
+
+```  <websocket comment="Send and receive messages via websocket" alias="TESTER" disconnect="true">
+
+        <receive comment="Check there are no other messages">
+            <message>[]</message>
+        </receive>
+
+        <send comment="Send 'subscribe' message">
+            <message>
+                {
+                "event" : "subscribe",
+                "pair" : [ "XBT/EUR" ],
+                "subscription" : { "name" : "ticker"}
+                }
+            </message>
+        
+       </send>
+        
+       <receive comment="Receive 'subscription response' message" count="1">
+            <file>expected_25.json</file>
+       </receive>
+    </websocket> ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+------------------------------------------------
 
  >* <websocket comment="Connect to stomp websocket api" alias="TESTER" disconnect="false">
         <stomp>
