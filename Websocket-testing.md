@@ -3,12 +3,12 @@
 
 To test websockets, you need to add <websocket> to the config in the <integration> 
    
-``` <integrations>
+ <integrations>
         <websockets>
             <api alias="TESTER" url="ws://localhost:8080/ws-app" enabled="true" stomp="true"/>
             <api alias="DISABLED" url="http://example" enabled="true" stomp="false"/>
         </websockets>
- </integrations> ```
+ </integrations> 
 
 When command <websocket> opened you should have arguments 
 * api alias="myAlias" -  Alias of websocket config what you add in config 
