@@ -1,7 +1,7 @@
 #  Websocket testing  
 ## Required config 
 
-To test websockets, you need to add <websocket> to the config in the <integration> 
+To test websockets, you need to add <websocket> to the config in the `<integration>`
    
 ```
 <integrations>
@@ -89,19 +89,24 @@ If the resource you want to test against uses the Stomp protocol, all commands i
 
 * Subscribe used to subscribe to a specific topic from which you want to receive messages The command have arguments:
  > * `comment="Your comment"` - which used to comment your command.
- > * `topic=" "` - Here you write the topic from which you want to receive messages.
+ > * `topic=" "` - Here you specify the topic from which you want to receive messages.
 
 ```
  <subscribe comment="Subscribe to topic" topic="/topic/server"/>
 ```
-
-
-
-
-
-
-
-
+* Receive command use to checking the receipt of messages from the server. The command have arguments: 
+ > * `comment="Your comment"` - Which used to comment your command.
+ > * `topic="/topic/ping"` - Here you specify the topic from which you want to receive messages.
+ > * `count="1" - Indicates` the number of first messages that you want to compare.
+ > * `timeoutMillis="3000"` - The maximum time to wait before receiving a message, specified in milliseconds.
+ > * `<message>[]</message>`- Massage what you will get from server or File where will be massage what you will get from server 
+     `<file>expected_28.json</file>` 
+ 
+```
+<receive comment="Receive 'ping response' message" topic="/topic/ping" count="1" timeoutMillis="100">
+      <message>[{"value" : "ping message"}]</message>
+ </receive>
+```
 
 
 
