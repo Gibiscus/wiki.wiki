@@ -107,12 +107,18 @@ If the resource you want to test against uses the Stomp protocol, all commands i
       <message>[{"value" : "ping message"}]</message>
  </receive>
 ```
+* Send command you use to send message to server. The command have arguments: 
+ > * `comment="Your comment"` - Which used to comment your command.
+ > * `endpoint="/app/ping"` - Here you specify the endpoint where you want to send messages.
+ > * `<message>[]</message>` - Massage what you will send to  server or File where will send massage what you will get from server 
+     <file>expected_35.json</file>
 
-
-
-
-
-
+```
+ <send comment="Send 'ping' message" endpoint="/app/ping">
+          <message>ping message</message>
+ </send>
+```
+* Sample script for testing websockets of reresource what use stomp protocol:
 ```
   <websocket comment="Connect to stomp websocket api" alias="TESTER" disconnect="false">
         <stomp>
@@ -130,30 +136,3 @@ If the resource you want to test against uses the Stomp protocol, all commands i
         </stomp>
     </websocket>
 ```
- **You have a choice of three types of websocket interaction :**
- 
- > * `<subscribe comment="" topic=""/>` - Used to connect to a specific topic from which you want to receive messages
-
- > * `<receive comment="Some comment to this tag" timeoutMillis="300" count="1" topic="topic/ping">
-                <message>My massage</message>
-            </receive>`
-Used to get information from a resource, <receive> has :
-`timeoutMillis=" "` -The timeoutMillis argument is the maximum number of milliseconds
-if necessary, it is necessary to wait to receive the declared one
-number of messages (default timeoutMillis="5000")
-
-`count=" "` - With it you can set how many messages from the server you want to receive
-
-`topic=" "` - Here you write the topic from which you want to receive messages
-
-`<message>My massage</message>` - Here you specify the message that you should receive from the server, this can also be done using the tag 
-
-`<file>expected_13.json</file>` inside which you specify the message received from the server
-
- > * ` <send comment="Send 'ping' message" endpoint="/app/ping">
-                <message>ping message</message>
-            </send>` 
-
-Used to send a message to the server
-`endpoint="/app/ping"` - Specify the endpoint to which we will contact
-`<message>ping message</message>` - You use this to send a message to the server, you can also do this using the file `<file>body_12.json</file>`
