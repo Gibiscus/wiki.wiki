@@ -91,6 +91,10 @@ If the resource you want to test against uses the Stomp protocol, all commands i
  > * `comment="Your comment"` - which used to comment your command.
  > * `topic=" "` - Here you write the topic from which you want to receive messages.
 
+```
+ <subscribe comment="Subscribe to topic" topic="/topic/server"/>
+```
+
 
 
 
@@ -107,6 +111,7 @@ If the resource you want to test against uses the Stomp protocol, all commands i
 ```
   <websocket comment="Connect to stomp websocket api" alias="TESTER" disconnect="false">
         <stomp>
+
             <subscribe comment="Subscribe to topic" topic="/topic/server"/>
 
             <receive comment="Receive 'server periodic' messages" topic="/topic/server" count="3">
