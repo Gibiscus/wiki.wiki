@@ -54,7 +54,7 @@ Inside main command <websocket>...</websocket> command you can use commands:
         
        </send>
 ```
-
+* Sample script for testing web sockets:
 
 ```  
 <websocket comment="Send and receive messages via websocket" alias="TESTER" disconnect="true">
@@ -79,36 +79,6 @@ Inside main command <websocket>...</websocket> command you can use commands:
        </receive>
     </websocket> 
 ```
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
