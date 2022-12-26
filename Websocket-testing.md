@@ -27,10 +27,10 @@ The alias argument is the same as in websocket integration config.
 Inside main command <websocket>...</websocket> command you can use commands:
 
 * Receive use to checking the receipt of messages from the server. The command have arguments 
- comment="Your comment" - which used to comment your command.
- count="1" - Indicates the number of first messages that you want to compare.
- timeoutMillis="3000" - The maximum time to wait before receiving a message, specified in milliseconds.
- <message>[]</message> - massage what you will get from server or File where will be massage what you will get from server <file>expected_25.json</file> 
+ > *  comment="Your comment" - which used to comment your command.
+ > *  count="1" - Indicates the number of first messages that you want to compare.
+ > * timeoutMillis="3000" - The maximum time to wait before receiving a message, specified in milliseconds.
+ > * <message>[]</message> - massage what you will get from server or File where will be massage what you will get from server <file>expected_25.json</file> 
 
 ```<receive comment="Check there are no other messages" count="1" timeoutMillis="3000">
             <message>[]</message> 
