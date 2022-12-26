@@ -24,7 +24,7 @@ To interact with a websocket - The main (parent) command in which all commands a
 The disconnect argument specifies whether to disconnect the connection after closing the main tag (default disconnect="true")
 The alias argument is the same as in websocket integration config.     
 
-Inside main command <websocket>...</websocket> command you can use commands:
+Inside main command `<websocket>...</websocket>` command you can use commands:
 
 * Receive command use to checking the receipt of messages from the server. The command have arguments: 
  > *  comment="Your comment" - which used to comment your command.
