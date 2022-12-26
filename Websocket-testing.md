@@ -32,7 +32,8 @@ Inside main command <websocket>...</websocket> command you can use commands:
  > * timeoutMillis="3000" - The maximum time to wait before receiving a message, specified in milliseconds.
  > * <message>[]</message> - massage what you will get from server or File where will be massage what you will get from server <file>expected_25.json</file> 
 
-```<receive comment="Check there are no other messages" count="1" timeoutMillis="3000">
+      ```
+       <receive comment="Check there are no other messages" count="1" timeoutMillis="3000">
             <message>[]</message> 
         </receive> 
          ```
