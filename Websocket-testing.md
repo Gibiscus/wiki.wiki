@@ -93,8 +93,8 @@ Inside main command <websocket>...</websocket> command you can use commands:
 
 
 ------------------------------------------------
-
- >* <websocket comment="Connect to stomp websocket api" alias="TESTER" disconnect="false">
+```
+  <websocket comment="Connect to stomp websocket api" alias="TESTER" disconnect="false">
         <stomp>
             <subscribe comment="Subscribe to topic" topic="/topic/server"/>
 
@@ -108,7 +108,7 @@ Inside main command <websocket>...</websocket> command you can use commands:
             
         </stomp>
     </websocket>
-
+```
  **You have a choice of three types of websocket interaction :**
  
  > * `<subscribe comment="" topic=""/>` - Used to connect to a specific topic from which you want to receive messages
