@@ -51,8 +51,7 @@ Inside main command <websocket>...</websocket> command you can use commands:
                 "event" : "start"
                 }
             </message>
-        
-       </send>
+</send>
 ```
 * Sample script for testing web sockets:
 
