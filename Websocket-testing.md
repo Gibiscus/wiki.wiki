@@ -1,7 +1,7 @@
 ## Required config 🔧 
 ***
 
-To test websockets, you need to add <websocket> to the config in the `<integration>`
+To test websockets, you need to add <websocket> to the config in the `<integration>`. Integration is a command located in the global.config.file structure which is responsible for integration settings.
    
 ```xml
 <integrations>
