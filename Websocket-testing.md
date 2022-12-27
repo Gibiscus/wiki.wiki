@@ -2,7 +2,7 @@
 
 To test websockets, you need to add <websocket> to the config in the `<integration>`
    
-```
+```xml
 <integrations>
         <websockets>
             <api alias="TESTER" url="ws://localhost:8080/ws-app" enabled="true" stomp="true"/>
@@ -37,7 +37,7 @@ Inside main command `<websocket>...</websocket>` command you can use commands:
 
  > * `<message>[]</message>`- Massage what you will get from server or File where will be massage what you will get from server `<file>expected_25.json</file>` 
 
-```
+```xml
 <receive comment="Check there are no other messages" count="1" timeoutMillis="3000">
    <message>[]</message> 
 </receive> 
@@ -50,7 +50,7 @@ Inside main command `<websocket>...</websocket>` command you can use commands:
      <file>expected_35.json</file> 
  
 
-```
+```xml
 <send comment="Send 'subscribe' message">
             <message>
                 {
@@ -61,7 +61,7 @@ Inside main command `<websocket>...</websocket>` command you can use commands:
 ```
 * Sample script for testing web sockets:
 
-```  
+```xml
 <websocket comment="Send and receive messages via websocket" alias="TESTER" disconnect="true">
 
         <receive comment="Check there are no other messages">
@@ -98,7 +98,7 @@ If the resource you want to test against uses the Stomp protocol, all commands i
 
  > * `topic=" "` - Here you specify the topic from which you want to receive messages.
 
-```
+```xml
  <subscribe comment="Subscribe to topic" topic="/topic/server"/>
 ```
 * Receive command use to checking the receipt of messages from the server. The command have arguments: 
@@ -113,7 +113,7 @@ If the resource you want to test against uses the Stomp protocol, all commands i
  > * `<message>[]</message>`- Massage what you will get from server or File where will be massage what you will get from server 
      `<file>expected_28.json</file>` 
  
-```
+```xml
 <receive comment="Receive 'ping response' message" topic="/topic/ping" count="1" timeoutMillis="100">
       <message>[{"value" : "ping message"}]</message>
  </receive>
@@ -126,13 +126,13 @@ If the resource you want to test against uses the Stomp protocol, all commands i
  > * `<message>[]</message>` - Massage what you will send to  server or File where will send massage what you will get from server 
      <file>expected_35.json</file>
 
-```
+```xml
  <send comment="Send 'ping' message" endpoint="/app/ping">
           <message>ping message</message>
  </send>
 ```
 * Sample script for testing websockets of reresource what use stomp protocol:
-```
+```xml
   <websocket comment="Connect to stomp websocket api" alias="TESTER" disconnect="false">
         <stomp>
 
