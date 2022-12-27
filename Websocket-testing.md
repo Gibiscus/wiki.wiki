@@ -86,6 +86,14 @@ Inside main command `<websocket>...</websocket>` command you can use commands:
        </receive>
     </websocket> 
 ```
+
+***
+
+⤵️
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+demonstration)](https://www.youtube.com/watch?v=Y5PoWW3Nl-c)
+
+⤴️
 ------------------------------------------------
 ## Scenario for resource what use stomp protocol
 
@@ -155,3 +163,10 @@ If the resource you want to test against uses the Stomp protocol, all commands i
         </stomp>
     </websocket>
 ```
+***
+
+⤵️
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+demonstration)](https://www.youtube.com/watch?v=z3NDzOebvqs)
+
+⤴️
