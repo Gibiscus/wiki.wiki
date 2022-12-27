@@ -1,5 +1,15 @@
 ## Required config 🔧 
 
+* An example of Websocket testing can be viewed on our YouTube channel.
+
+⤵️
+
+[![Typing SVG](https://www.youtube.com/@knubisoft_cott)
+
+⤴️
+
+***
+
 To test websockets, you need to add <websocket> to the config in the `<integration>`
    
 ```xml
