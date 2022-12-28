@@ -364,6 +364,11 @@ A tag that allows you to interact with default buttons on android
 >* home
 >* overview
 
+```xml
+<navigate comment="Use navigate button home"
+                  destination="home"/>
+```
+
 
 
 ***
