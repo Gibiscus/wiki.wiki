@@ -122,6 +122,7 @@ An example of using the tag:
 >* scrollTo
 >* swipe
 >* webView
+>* navigate
 
 
 ```xml
@@ -350,6 +351,18 @@ A tag that allows data to be changed in another open window, inside the tag hybr
         </webView>
 
 ```
+
+***
+
+```xml
+<navigate>
+```
+
+A tag that allows you to interact with default buttons on android
+
+>* back
+>* home
+>* overview
 
 
 
