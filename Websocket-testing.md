@@ -94,6 +94,7 @@ Inside main command `<websocket>...</websocket>` command you can use commands:
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+demonstration)](https://www.youtube.com/watch?v=Y5PoWW3Nl-c)
 
 ⤴️
+
 ------------------------------------------------
 ## Scenario for resource what use stomp protocol
 
