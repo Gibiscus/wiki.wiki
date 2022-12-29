@@ -3473,10 +3473,6 @@ COTT supports a set of integrations out-of-the-box that you can use to configure
 
 
 
-## IntelliJ IDEA
-
-
-
 
 ***
 
