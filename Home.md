@@ -22,7 +22,7 @@ Learn more about the latest version of COTT:
 * 🆙 [How to quickly install COTT](https://github.com/Gibiscus/wiki/wiki/version-1.0#installation "How to quickly install COTT")
 * 👐🏻 [Convenience and ease to use of COTT](https://github.com/Gibiscus/wiki/wiki/Ease-to-use "Convenience and ease to use of COOT")
 * 📱 [Mobile Testing with COTT](https://github.com/Gibiscus/wiki/wiki/version-2.0#mobile-testing)
-* 🆙 [Locators plugin COTT](https://github.com/Gibiscus/wiki/wiki/COTT-locator's-plugin)
+* 🆙 [Locators plugin COTT](https://github.com/Gibiscus/wiki/wiki/COTT-locator's-plugin#about-plugin)
 * 🎯 [Features COTT](https://github.com/Gibiscus/wiki/wiki/Features "Features")
 * 📁 [How to write your first test script](https://github.com/Gibiscus/wiki/wiki/Getting-Started "Get started")
 * 📊 [How to view reports easily](https://github.com/Gibiscus/wiki/wiki/version-2.0#reporting-tool--)
