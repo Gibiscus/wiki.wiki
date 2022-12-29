@@ -24,7 +24,7 @@ Learn more about the latest version of COTT:
 * 📱 [Mobile Testing with COTT](https://github.com/Gibiscus/wiki/wiki/version-2.0#mobile-testing)
 * 🆙 [Locators plugin COTT](https://github.com/Gibiscus/wiki/wiki/COTT-locator's-plugin#about-plugin)
 * 🎯 [Features COTT](https://github.com/Gibiscus/wiki/wiki/version-2.0#features)
-* 📁 [How to write your first test script](https://github.com/Gibiscus/wiki/wiki/Getting-Started "Get started")
+* 📁 [How to write your first test script](https://github.com/Gibiscus/wiki/wiki/version-2.0#lets-write-the-first-test-script-in-cott--)
 * 📊 [How to view reports easily](https://github.com/Gibiscus/wiki/wiki/version-2.0#reporting-tool--)
 * 🔄 [Websocket testing](https://github.com/Gibiscus/wiki/wiki/version-2.0#websocket-testing)
 * 🔗 [Unlimited integration COTT](https://github.com/Gibiscus/wiki/wiki/version-2.0#unlimited-integrations "Integrations")
