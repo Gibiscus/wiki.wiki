@@ -21,6 +21,13 @@ When command <websocket> opened you should have arguments
 
 * `stomp="false/true"` - Specify true or false depending on whether the resource you are subscribe to uses stomp protocol
 
+
+
+***
+
+***
+
+
 ## Standart (Without useng stomp protocol) websocket command in scenario  
 
 To interact with a websocket - The main (parent) command in which all commands are executed, 
@@ -44,6 +51,10 @@ Inside main command `<websocket>...</websocket>` command you can use commands:
 
  > * `<message>[]</message>`- Massage what you will get from server or File where will be massage what you will get from server `<file>expected_25.json</file>` 
 
+
+***
+
+
 ```xml
 <send comment="Send 'subscribe' message">
             <message>
@@ -55,11 +66,18 @@ Inside main command `<websocket>...</websocket>` command you can use commands:
        </send>
 ```
 
+
+
+
 * Send command you use to send message to server. The command have arguments: 
  > * `comment="Your comment"` - Which used to comment your command.
 
  > * `<message>[]</message>` - Massage what you will send to  server or File where will send massage what you will get from server 
      <file>expected_35.json</file> 
+
+
+***
+
  
 * Sample script for testing web sockets:
 
@@ -171,3 +189,4 @@ If the resource you want to test against uses the Stomp protocol, all commands i
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&lines=<navigate+to+YouTube+demonstration)](https://www.youtube.com/watch?v=z3NDzOebvqs)
 
 ⤴️
+***
