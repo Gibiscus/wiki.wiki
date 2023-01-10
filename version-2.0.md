@@ -514,6 +514,7 @@ As you can imagine, we can automate the testing for a given project structure.
 * Redis
 * AWS (S3, SES, SQS)
 * Sendgrid
+* graphQL
 
 
 
