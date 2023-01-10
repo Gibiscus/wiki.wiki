@@ -982,6 +982,7 @@ Inside of integration tag there is a set of integrations out-of-the-box:
 <sendgrid>
 <ses>
 <sqs>
+<graphQl>
 ```
 
 
