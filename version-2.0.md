@@ -1961,7 +1961,6 @@ Database interaction tags:
 
 > * ElasticSearch
 
-
 ```xml
 <elasticsearch>
 ```
@@ -1981,6 +1980,24 @@ Database interaction tags:
 
 ***
 
+### `Data request`:
+
+> * graphQL
+
+
+```xml
+<graphqlIntegration>
+```
+
+```xml
+
+<graphqlIntegration>
+            <api alias="graphql" url="https://rickandmortyapi.com" enabled="true"/>
+        </graphqlIntegration
+
+```
+
+***
 ***
 
 
