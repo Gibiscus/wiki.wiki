@@ -85,11 +85,12 @@ docker build . -t {image-name}
 
 1. Click on Add Configuration...
 
-![add_configuration.png](https://github.com/KnubisoftOfficial/cost-optimization-testing-tool/blob/master/docs/images/add_configuration.png)
+![add_configuration.png](https://github.com/Gibiscus/wiki/blob/main/add_configuration.png)
 
 2. Click on Add new, then select Application
 
-![add_new_application.png](https://github.com/KnubisoftOfficial/cost-optimization-testing-tool/blob/master/docs/images/add_new_application.png)
+![add_new_application.png](https://github.com/Gibiscus/wiki/blob/main/add_new_application.png)
+
 
 3. Enter the settings as in the screenshot, input your own values for
    
@@ -99,13 +100,13 @@ docker build . -t {image-name}
 
    {your-working-directory} (usually this is the root of the project, should already be set by default)
 
-![settings.png](https://github.com/KnubisoftOfficial/cost-optimization-testing-tool/blob/master/docs/images/settings.png)
+![settings.png](https://github.com/Gibiscus/wiki/blob/main/settings.png)
 
 4. Сlick Apply + OK
 
 5. Run the COTT
 
-![run.png](https://github.com/KnubisoftOfficial/cost-optimization-testing-tool/blob/master/docs/images/run.png)
+![run.png](https://github.com/Gibiscus/wiki/blob/main/run.png)
 
 - Opportunity 2:
 
