@@ -85,7 +85,7 @@ docker build . -t {image-name}
 
 1. Click on Add Configuration...
 
-![add_configuration.png](https://github.com/KnubisoftOfficial/cost-optimization-testing-tool/blob/master/docs/images/add_configuration.png)
+![add_configuration.png](https://github.com/Gibiscus/wiki/blob/main/add_configuration.png)
 
 2. Click on Add new, then select Application
 
